@@ -1,0 +1,119 @@
+{
+ "sample_rate": 48000,
+ "loops": {
+  "fridge_loop": {
+   "start": 0,
+   "end": 384000,
+   "crossfade_s": 0.5,
+   "law": "linear"
+  },
+  "rain_csound_loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "power"
+  },
+  "rain_supercollider_loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "power"
+  },
+  "wind_csound_loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "power"
+  },
+  "wind_supercollider_loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "power"
+  },
+  "drone_loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "linear"
+  },
+  "calm_flute": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "calm_piano": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "calm_strings": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "calm_cello": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "calm_mix": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "tension_strings": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "tension_ostinato": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "tension_horn": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "tension_pulse": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "tension_dread": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "tension_mix": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  }
+ },
+ "adaptive": {
+  "tension": {
+   "bpm": 96,
+   "bar_samples": 120000,
+   "levels": [
+    [
+     "strings",
+     "dread"
+    ],
+    [
+     "ostinato"
+    ],
+    [
+     "pulse"
+    ],
+    [
+     "horn"
+    ]
+   ],
+   "switch_on": "bar line",
+   "gain": "unity; stems already share the mix gain"
+  }
+ }
+}

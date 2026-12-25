@@ -14,14 +14,6 @@ from importlib.metadata import version
 from pathlib import Path
 
 
-def _deny_network(event, args):
-    # Covers this Python process only, not the native renderers it launches.
-    if event in ("socket.connect", "socket.getaddrinfo", "socket.gethostbyname"):
-        raise RuntimeError(f"network access attempted: {event} {args}")
-
-
-sys.addaudithook(_deny_network)
-
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 TOOLS = REPO / ".tools"

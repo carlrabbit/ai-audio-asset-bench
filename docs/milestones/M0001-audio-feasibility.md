@@ -1,7 +1,7 @@
 # Milestone — Audio authoring feasibility and technology selection
 
 **ID:** M0001
-**State:** ready
+**State:** implementing
 **Type:** investigation
 
 ## Implementation responsibility
@@ -72,4 +72,4 @@ Documentation evidence reviewed 2026-12-25; durable provenance in docs/research/
 
 ## Completion note
 
-Pending.
+Not complete. 2026-12-25: implementation delivered for planner and human review. AC-01–AC-10 and AC-12 have evidence; AC-11 awaits the owner's listening verdicts in [ACCEPTANCE.md](../../listening/m0001/ACCEPTANCE.md). Report: [M0001 findings](../research/2026-12-25-m0001-findings.md).
