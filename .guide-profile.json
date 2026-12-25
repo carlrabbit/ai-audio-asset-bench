@@ -21,7 +21,7 @@
   "repositoryRole": "capability-provider",
   "maturityStage": "exploration",
   "executionModel": {
-    "baselineImplementationModel": "unselected-pending-planner-review",
+    "baselineImplementationModel": "autonomous AI executor on local Windows 11 with shell and repository access",
     "defaultImplementationMode": "ai-executed",
     "documentationSync": "separate-pass",
     "releaseReadiness": "separate-pass",
