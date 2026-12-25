@@ -1,0 +1,3 @@
+# Engineering
+
+M0001 targets the owner's local Windows 11 development environment. Use isolated Python environments and repository-local or user-approved tool provisioning; no administrator changes, CI or cloud processing. Network access is allowed for initial dependency acquisition only. Record versions, hashes where practical, licenses and invocation instructions. Do not redistribute third-party assets without permission. Prefer real offline render/analysis checks over mocked integrations. No permanent language, package distribution or engineering command interface is selected. Keep generated evidence reviewable; avoid committing installers or large dependency caches.
