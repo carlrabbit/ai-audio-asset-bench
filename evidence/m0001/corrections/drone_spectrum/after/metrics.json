@@ -1,0 +1,50 @@
+{
+ "drone_loop": {
+  "frames": 768000,
+  "seconds": 16.0,
+  "channels": 2,
+  "peak_dbfs": [
+   -11.4,
+   -10.56
+  ],
+  "rms_dbfs": [
+   -25.42,
+   -25.39
+  ],
+  "dc_offset": [
+   -1e-06,
+   -1e-06
+  ],
+  "clip_runs": [
+   0,
+   0
+  ],
+  "flat_top_runs": [
+   0,
+   0
+  ],
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [],
+  "click_times_s": [],
+  "onsets": 216,
+  "centroid_hz": 788.6,
+  "peak_hz": 27.5,
+  "band_energy": {
+   "below_200": 0.3371,
+   "200_2k": 0.5398,
+   "2k_8k": 0.1231,
+   "above_8k": 0.0
+  },
+  "integrated_lufs": -23.0,
+  "true_peak_dbfs": -10.6,
+  "stereo_correlation": 0.608,
+  "loop": {
+   "boundary_step_ratio": 0.185,
+   "seam_level_change_db": 0.12,
+   "seam_level_change_percentile": 22.6,
+   "seam_click": false,
+   "seam_curvature_ratio": 0.13
+  }
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "cases": [
+  {
+   "case": "single_channel_clipping",
+   "injected_defect": "left channel +9.5 dB then hard clip",
+   "detector": "clip_runs per channel",
+   "clean": [
+    0,
+    0
+   ],
+   "injected": [
+    3988,
+    0
+   ],
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "a mono downmix peaks at -2.5 dBFS and would not show it"
+  },
+  {
+   "case": "clipped_then_attenuated",
+   "injected_defect": "clipping followed by -6 dB",
+   "detector": "flat_top_runs per channel",
+   "clean": [
+    0,
+    0
+   ],
+   "injected": [
+    3988,
+    0
+   ],
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "clip_runs alone reports [0, 0]"
+  },
+  {
+   "case": "opposite_polarity",
+   "injected_defect": "right = -left",
+   "detector": "stereo_correlation",
+   "clean": 1.0,
+   "injected": -1.0,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "per-channel RMS [-9.03, -9.03] dBFS stays correct; mono downmix RMS is -240.0 dBFS"
+  },
+  {
+   "case": "silence_dropout",
+   "injected_defect": "300 ms zeroed at 5 s",
+   "detector": "internal_silences",
+   "clean": [],
+   "injected": [
+    [
+     5.0,
+     0.3
+    ]
+   ],
+   "quiet_on_clean": true,
+   "fires_on_injected": true
+  },
+  {
+   "case": "dropout_edges",
+   "injected_defect": "same dropout",
+   "detector": "click_times_s",
+   "clean": [],
+   "injected": [
+    5.3
+   ],
+   "quiet_on_clean": true,
+   "fires_on_injected": true
+  },
+  {
+   "case": "mid_file_splice",
+   "injected_defect": "1234 samples removed at 4 s",
+   "detector": "click_times_s",
+   "clean": [],
+   "injected": [
+    4.0
+   ],
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "smooth material can hide a splice; see the measured value"
+  },
+  {
+   "case": "dc_step",
+   "injected_defect": "+0.2 step from 6 s to the end",
+   "detector": "click_times_s",
+   "clean": [],
+   "injected": [
+    6.0
+   ],
+   "quiet_on_clean": true,
+   "fires_on_injected": true
+  },
+  {
+   "case": "loop_cut_off_cycle",
+   "injected_defect": "loop end moved 1/7 s earlier",
+   "detector": "seam_curvature_ratio",
+   "clean": 0.13,
+   "injected": 1.96,
+   "quiet_on_clean": true,
+   "fires_on_injected": true
+  },
+  {
+   "case": "loop_cut_off_cycle",
+   "injected_defect": "loop end moved 1/7 s earlier",
+   "detector": "boundary_step_ratio",
+   "clean": 0.185,
+   "injected": 1.524,
+   "quiet_on_clean": true,
+   "fires_on_injected": true
+  },
+  {
+   "case": "loop_end_jump",
+   "injected_defect": "ramp leaves a 0.15 step at the loop point",
+   "detector": "seam_curvature_ratio",
+   "clean": 0.13,
+   "injected": 5.74,
+   "quiet_on_clean": true,
+   "fires_on_injected": true
+  },
+  {
+   "case": "loop_end_jump",
+   "injected_defect": "ramp leaves a 0.15 step at the loop point",
+   "detector": "boundary_step_ratio",
+   "clean": 0.185,
+   "injected": 5.086,
+   "quiet_on_clean": true,
+   "fires_on_injected": true
+  },
+  {
+   "case": "stem_offset_pulse_480",
+   "injected_defect": "pulse stem delayed 480 samples (10 ms)",
+   "detector": "onset lag change against score, ms",
+   "clean": 0.0,
+   "injected": 9.33,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "passes only if within 3 ms of the injected delay; onset contrast 911.24"
+  },
+  {
+   "case": "stem_offset_pulse_480_reference",
+   "injected_defect": "same shift",
+   "detector": "sample lag against reference render",
+   "clean": 0,
+   "injected": 480,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "regression check only: needs a known-good earlier render"
+  },
+  {
+   "case": "stem_offset_pulse_2400",
+   "injected_defect": "pulse stem delayed 2400 samples (50 ms)",
+   "detector": "onset lag change against score, ms",
+   "clean": 0.0,
+   "injected": 49.33,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "passes only if within 3 ms of the injected delay; onset contrast 911.24"
+  },
+  {
+   "case": "stem_offset_pulse_2400_reference",
+   "injected_defect": "same shift",
+   "detector": "sample lag against reference render",
+   "clean": 0,
+   "injected": 2400,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "regression check only: needs a known-good earlier render"
+  },
+  {
+   "case": "stem_offset_piano_480",
+   "injected_defect": "piano stem delayed 480 samples (10 ms)",
+   "detector": "onset lag change against score, ms",
+   "clean": 0.0,
+   "injected": 9.33,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "passes only if within 3 ms of the injected delay; onset contrast 5.62"
+  },
+  {
+   "case": "stem_offset_piano_480_reference",
+   "injected_defect": "same shift",
+   "detector": "sample lag against reference render",
+   "clean": 0,
+   "injected": 480,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "regression check only: needs a known-good earlier render"
+  },
+  {
+   "case": "stem_offset_piano_2400",
+   "injected_defect": "piano stem delayed 2400 samples (50 ms)",
+   "detector": "onset lag change against score, ms",
+   "clean": 0.0,
+   "injected": 49.33,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "passes only if within 3 ms of the injected delay; onset contrast 5.62"
+  },
+  {
+   "case": "stem_offset_piano_2400_reference",
+   "injected_defect": "same shift",
+   "detector": "sample lag against reference render",
+   "clean": 0,
+   "injected": 2400,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "regression check only: needs a known-good earlier render"
+  },
+  {
+   "case": "stem_offset_strings_480",
+   "injected_defect": "strings stem delayed 480 samples (10 ms)",
+   "detector": "onset lag change against score, ms",
+   "clean": 0.0,
+   "injected": -12.0,
+   "quiet_on_clean": true,
+   "fires_on_injected": false,
+   "note": "passes only if within 3 ms of the injected delay; onset contrast 1.59"
+  },
+  {
+   "case": "stem_offset_strings_480_reference",
+   "injected_defect": "same shift",
+   "detector": "sample lag against reference render",
+   "clean": 0,
+   "injected": 480,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "regression check only: needs a known-good earlier render"
+  },
+  {
+   "case": "stem_offset_strings_2400",
+   "injected_defect": "strings stem delayed 2400 samples (50 ms)",
+   "detector": "onset lag change against score, ms",
+   "clean": 0.0,
+   "injected": 28.0,
+   "quiet_on_clean": true,
+   "fires_on_injected": false,
+   "note": "passes only if within 3 ms of the injected delay; onset contrast 1.59"
+  },
+  {
+   "case": "stem_offset_strings_2400_reference",
+   "injected_defect": "same shift",
+   "detector": "sample lag against reference render",
+   "clean": 0,
+   "injected": 2400,
+   "quiet_on_clean": true,
+   "fires_on_injected": true,
+   "note": "regression check only: needs a known-good earlier render"
+  },
+  {
+   "case": "stem_truncated",
+   "injected_defect": "horn stem loses its last 64 samples",
+   "detector": "frame count against score",
+   "clean": 960000,
+   "injected": 959936,
+   "quiet_on_clean": true,
+   "fires_on_injected": true
+  }
+ ],
+ "detected": 22,
+ "missed": [
+  "stem_offset_strings_480 / onset lag change against score, ms",
+  "stem_offset_strings_2400 / onset lag change against score, ms"
+ ],
+ "false_alarms_on_controls": [],
+ "click_detector_on_intended_transients": {
+  "door_open": 2,
+  "door_close": 2,
+  "footstep_wood_1": 2,
+  "footstep_wood_2": 3,
+  "footstep_wood_3": 4,
+  "footstep_wood_4": 2,
+  "footstep_gravel_1": 2,
+  "footstep_gravel_2": 1,
+  "footstep_gravel_3": 1,
+  "footstep_metal_1": 2,
+  "footstep_metal_2": 2,
+  "footstep_metal_3": 2,
+  "footstep_metal_4": 2,
+  "glass_csound": 14,
+  "glass_supercollider": 14,
+  "tension_pulse": 20,
+  "tension_mix": 20
+ }
+}

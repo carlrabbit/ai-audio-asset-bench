@@ -1,0 +1,316 @@
+{
+  "windows": "10.0.26300",
+  "versions": {
+    "python": "3.13.18",
+    "csound": "6.18 (double samples) Nov 23 2022",
+    "sclang": "3.14.1 (Built from tag 'Version-3.14.1' [426edf6])",
+    "scsynth": "3.14.1 (Built from tag 'Version-3.14.1' [426edf6])",
+    "fluidsynth": "2.6.4",
+    "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+    "librosa": "1.1.0",
+    "music21": "10.5.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "soxr": "1.2.0",
+    "numba": "0.68.1",
+    "matplotlib": "3.11.2"
+  },
+  "renders": {
+    "csound": {
+      "rate": 48000,
+      "frames": 48000,
+      "channels": 2,
+      "pcm_sha256": "641d2c4f0371b61048d51e7dc01f53c88b1b888acd7e68881692c978121b5b8e",
+      "librosa_peak": 0.299804,
+      "librosa_mean_rms": 0.14797,
+      "ffmpeg_integrated_lufs": "-13.3",
+      "ffmpeg_true_peak_dbfs": "-8.8",
+      "repeat_pcm_identical": true
+    },
+    "supercollider": {
+      "rate": 48000,
+      "frames": 48064,
+      "channels": 2,
+      "pcm_sha256": "89113c954b90f400eb50d111af32aece2e41ffc454f11dfc3617a74c37d43b12",
+      "librosa_peak": 0.298131,
+      "librosa_mean_rms": 0.143564,
+      "ffmpeg_integrated_lufs": "-13.5",
+      "ffmpeg_true_peak_dbfs": "-9.0",
+      "repeat_pcm_identical": true
+    },
+    "fluidsynth": {
+      "rate": 48000,
+      "frames": 233472,
+      "channels": 2,
+      "pcm_sha256": "19005a3baf4a0d702a49eab90ee356e2d5ed8ffe0056d8306a1fd62bb165d281",
+      "librosa_peak": 0.053747,
+      "librosa_mean_rms": 0.006874,
+      "ffmpeg_integrated_lufs": "-34.0",
+      "ffmpeg_true_peak_dbfs": "-24.3",
+      "repeat_pcm_identical": true
+    }
+  },
+  "invocations": [
+    [
+      "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+      "-d",
+      "-W",
+      "-3",
+      "-o",
+      "<repo>\\build\\preflight\\csound-1.wav",
+      "<repo>\\provisioning\\preflight\\tone.csd"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-nostats",
+      "-i",
+      "<repo>\\build\\preflight\\csound-1.wav",
+      "-af",
+      "ebur128=peak=true",
+      "-f",
+      "null",
+      "-"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-y",
+      "-i",
+      "<repo>\\build\\preflight\\csound-1.wav",
+      "-lavfi",
+      "showspectrumpic=s=640x360",
+      "-frames:v",
+      "1",
+      "<repo>\\build\\preflight\\csound-1.ffmpeg.png"
+    ],
+    [
+      "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+      "-d",
+      "-W",
+      "-3",
+      "-o",
+      "<repo>\\build\\preflight\\csound-2.wav",
+      "<repo>\\provisioning\\preflight\\tone.csd"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-nostats",
+      "-i",
+      "<repo>\\build\\preflight\\csound-2.wav",
+      "-af",
+      "ebur128=peak=true",
+      "-f",
+      "null",
+      "-"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-y",
+      "-i",
+      "<repo>\\build\\preflight\\csound-2.wav",
+      "-lavfi",
+      "showspectrumpic=s=640x360",
+      "-frames:v",
+      "1",
+      "<repo>\\build\\preflight\\csound-2.ffmpeg.png"
+    ],
+    [
+      "<repo>\\.tools\\supercollider\\SuperCollider\\sclang.exe",
+      "-l",
+      "<repo>\\build\\preflight\\sclang_conf.yaml",
+      "<repo>\\provisioning\\preflight\\score.scd"
+    ],
+    [
+      "<repo>\\.tools\\supercollider\\SuperCollider\\scsynth.exe",
+      "-N",
+      "<repo>\\build\\preflight\\supercollider-1.osc",
+      "_",
+      "<repo>\\build\\preflight\\supercollider-1.wav",
+      "48000",
+      "WAV",
+      "int24",
+      "-o",
+      "2"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-nostats",
+      "-i",
+      "<repo>\\build\\preflight\\supercollider-1.wav",
+      "-af",
+      "ebur128=peak=true",
+      "-f",
+      "null",
+      "-"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-y",
+      "-i",
+      "<repo>\\build\\preflight\\supercollider-1.wav",
+      "-lavfi",
+      "showspectrumpic=s=640x360",
+      "-frames:v",
+      "1",
+      "<repo>\\build\\preflight\\supercollider-1.ffmpeg.png"
+    ],
+    [
+      "<repo>\\.tools\\supercollider\\SuperCollider\\sclang.exe",
+      "-l",
+      "<repo>\\build\\preflight\\sclang_conf.yaml",
+      "<repo>\\provisioning\\preflight\\score.scd"
+    ],
+    [
+      "<repo>\\.tools\\supercollider\\SuperCollider\\scsynth.exe",
+      "-N",
+      "<repo>\\build\\preflight\\supercollider-2.osc",
+      "_",
+      "<repo>\\build\\preflight\\supercollider-2.wav",
+      "48000",
+      "WAV",
+      "int24",
+      "-o",
+      "2"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-nostats",
+      "-i",
+      "<repo>\\build\\preflight\\supercollider-2.wav",
+      "-af",
+      "ebur128=peak=true",
+      "-f",
+      "null",
+      "-"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-y",
+      "-i",
+      "<repo>\\build\\preflight\\supercollider-2.wav",
+      "-lavfi",
+      "showspectrumpic=s=640x360",
+      "-frames:v",
+      "1",
+      "<repo>\\build\\preflight\\supercollider-2.ffmpeg.png"
+    ],
+    [
+      "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+      "-ni",
+      "-q",
+      "-r",
+      "48000",
+      "-T",
+      "wav",
+      "-O",
+      "s24",
+      "-F",
+      "<repo>\\build\\preflight\\fluidsynth-1.wav",
+      "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+      "<repo>\\build\\preflight\\fluidsynth-1.mid"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-nostats",
+      "-i",
+      "<repo>\\build\\preflight\\fluidsynth-1.wav",
+      "-af",
+      "ebur128=peak=true",
+      "-f",
+      "null",
+      "-"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-y",
+      "-i",
+      "<repo>\\build\\preflight\\fluidsynth-1.wav",
+      "-lavfi",
+      "showspectrumpic=s=640x360",
+      "-frames:v",
+      "1",
+      "<repo>\\build\\preflight\\fluidsynth-1.ffmpeg.png"
+    ],
+    [
+      "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+      "-ni",
+      "-q",
+      "-r",
+      "48000",
+      "-T",
+      "wav",
+      "-O",
+      "s24",
+      "-F",
+      "<repo>\\build\\preflight\\fluidsynth-2.wav",
+      "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+      "<repo>\\build\\preflight\\fluidsynth-2.mid"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-nostats",
+      "-i",
+      "<repo>\\build\\preflight\\fluidsynth-2.wav",
+      "-af",
+      "ebur128=peak=true",
+      "-f",
+      "null",
+      "-"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-y",
+      "-i",
+      "<repo>\\build\\preflight\\fluidsynth-2.wav",
+      "-lavfi",
+      "showspectrumpic=s=640x360",
+      "-frames:v",
+      "1",
+      "<repo>\\build\\preflight\\fluidsynth-2.ffmpeg.png"
+    ],
+    [
+      "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+      "--version"
+    ],
+    [
+      "<repo>\\.tools\\supercollider\\SuperCollider\\sclang.exe",
+      "-v"
+    ],
+    [
+      "<repo>\\.tools\\supercollider\\SuperCollider\\scsynth.exe",
+      "-v"
+    ],
+    [
+      "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+      "--version"
+    ],
+    [
+      "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+      "-version"
+    ]
+  ]
+}

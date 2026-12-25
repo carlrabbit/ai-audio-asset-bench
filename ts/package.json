@@ -1,0 +1,10 @@
+{
+  "name": "m0001-bun-comparison",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tonejs/midi": "2.0.28",
+    "fft.js": "4.0.4",
+    "wavefile": "11.0.0"
+  }
+}

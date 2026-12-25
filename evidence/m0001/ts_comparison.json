@@ -1,0 +1,386 @@
+{
+ "bun": "1.4.5",
+ "csound": "\\csound\\build\\Release\\csound.exe",
+ "fluidsynth": "\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+ "renders": {
+  "glass": {
+   "pcm_identical_ts_vs_python": true,
+   "output_intact": true,
+   "analysis": {
+    "frames_equal": true,
+    "channels_equal": true,
+    "max_peak_delta": 0,
+    "max_rms_delta": 2.7755575615628914e-16,
+    "spectral_peak_hz": [
+     4445.075208200051,
+     4445.075208200051
+    ],
+    "spectral_peak_delta_hz": 0
+   },
+   "pcm_identical_to_main_build": true
+  },
+  "calm": {
+   "pcm_identical_ts_vs_python": true,
+   "output_intact": true,
+   "analysis": {
+    "frames_equal": true,
+    "channels_equal": true,
+    "max_peak_delta": 0,
+    "max_rms_delta": 6.473988012345444e-15,
+    "spectral_peak_hz": [
+     219.68564563166294,
+     219.68564563166294
+    ],
+    "spectral_peak_delta_hz": 0
+   }
+  }
+ },
+ "midi": {
+  "calm_full": {
+   "notes": 243,
+   "channels": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "parse_equal_to_python": {
+    "ppq": true,
+    "tempos_bpm": true,
+    "programs": true,
+    "time_signatures": true,
+    "key_signatures": true,
+    "notes": true
+   },
+   "roundtrip_equal": {
+    "ppq": true,
+    "tempos_bpm": true,
+    "programs": true,
+    "time_signatures": true,
+    "key_signatures": true,
+    "notes": true
+   },
+   "roundtrip_bytes_identical": false,
+   "roundtrip_render_pcm_identical": true
+  },
+  "tension_full": {
+   "notes": 201,
+   "channels": [
+    0,
+    1,
+    3,
+    9,
+    2
+   ],
+   "parse_equal_to_python": {
+    "ppq": true,
+    "tempos_bpm": true,
+    "programs": true,
+    "time_signatures": true,
+    "key_signatures": true,
+    "notes": true
+   },
+   "roundtrip_equal": {
+    "ppq": true,
+    "tempos_bpm": true,
+    "programs": true,
+    "time_signatures": true,
+    "key_signatures": true,
+    "notes": true
+   },
+   "roundtrip_bytes_identical": false,
+   "roundtrip_render_pcm_identical": true
+  }
+ },
+ "synthetic": {
+  "sine": {
+   "ts_reads_python": {
+    "frames": 96000,
+    "channels": 2,
+    "rate": 48000,
+    "peak": [
+     0.5,
+     0.5
+    ],
+    "rms": [
+     0.3535533905026529,
+     0.3535533905026529
+    ],
+    "spectral_peak_hz": 997.0111476626789
+   },
+   "python_reads_ts": {
+    "frames_equal": true,
+    "channels_equal": true,
+    "max_peak_delta": 0,
+    "max_rms_delta": 3.857186792188827e-10,
+    "spectral_peak_hz": [
+     997.0111476626789,
+     997.011147662647
+    ],
+    "spectral_peak_delta_hz": 3.1946001399774104e-11
+   },
+   "pcm_identical": false,
+   "sine_peak_error_hz": 0.011147662678922643
+  },
+  "opposite": {
+   "ts_reads_python": {
+    "frames": 96000,
+    "channels": 2,
+    "rate": 48000,
+    "peak": [
+     0.5,
+     0.5
+    ],
+    "rms": [
+     0.3535533905026529,
+     0.3535533905026544
+    ],
+    "spectral_peak_hz": 997.0111476626789
+   },
+   "python_reads_ts": {
+    "frames_equal": true,
+    "channels_equal": true,
+    "max_peak_delta": 0,
+    "max_rms_delta": 3.857186792188827e-10,
+    "spectral_peak_hz": [
+     997.0111476626789,
+     997.011147662647
+    ],
+    "spectral_peak_delta_hz": 3.1946001399774104e-11
+   },
+   "pcm_identical": false,
+   "sine_peak_error_hz": 0.011147662678922643
+  },
+  "clip_left": {
+   "ts_reads_python": {
+    "frames": 96000,
+    "channels": 2,
+    "rate": 48000,
+    "peak": [
+     1,
+     0.5
+    ],
+    "rms": [
+     0.837966912028168,
+     0.3535533905026529
+    ],
+    "spectral_peak_hz": 997.0111476621839
+   },
+   "python_reads_ts": {
+    "frames_equal": true,
+    "channels_equal": true,
+    "max_peak_delta": 0,
+    "max_rms_delta": 3.857186792188827e-10,
+    "spectral_peak_hz": [
+     997.0111476621839,
+     997.0111476622101
+    ],
+    "spectral_peak_delta_hz": 2.6147972675971687e-11
+   },
+   "pcm_identical": false,
+   "sine_peak_error_hz": null
+  }
+ },
+ "failures": {
+  "csound_syntax_error": {
+   "exit_code": 1,
+   "signal": null,
+   "stderr_bytes": 401,
+   "stdout_bytes": 9,
+   "last_message": [
+    "Stopping on parser failure",
+    "cannot compile orchestra",
+    "end of score.\t\t   overall amps:",
+    "1 errors in performance"
+   ],
+   "output_file_left_behind": false,
+   "seconds": 0.09
+  },
+  "csound_missing_sample": {
+   "exit_code": 1,
+   "signal": null,
+   "stderr_bytes": 577,
+   "stdout_bytes": 410,
+   "last_message": [
+    "INIT ERROR in instr 1 (opcode diskin2) line 8: diskin2: no such file.wav: failed to open file (No Error.)",
+    " from file <repo>\\build\\ts\\path with spaces (and parentheses)\\missing_sample.csd (1), - note deleted.  i1 had 1 init errors",
+    "end of score.\t\t   overall amps:",
+    "1 errors in performance"
+   ],
+   "output_file_left_behind": true,
+   "seconds": 0.09
+  },
+  "fluidsynth_missing_midi": {
+   "exit_code": 255,
+   "signal": null,
+   "stderr_bytes": 168,
+   "stdout_bytes": 0,
+   "last_message": [
+    "Parameter '<repo>\\build\\ts\\path with spaces (and parentheses)\\absent.mid' not a SoundFont or MIDI file or error occurred identifying it."
+   ],
+   "output_file_left_behind": false,
+   "seconds": 0.31
+  },
+  "fluidsynth_missing_soundfont": {
+   "exit_code": 255,
+   "signal": null,
+   "stderr_bytes": 168,
+   "stdout_bytes": 0,
+   "last_message": [
+    "Parameter '<repo>\\build\\ts\\path with spaces (and parentheses)\\absent.sf2' not a SoundFont or MIDI file or error occurred identifying it."
+   ],
+   "output_file_left_behind": false,
+   "seconds": 0.14
+  },
+  "ffmpeg_missing_input": {
+   "exit_code": 254,
+   "signal": null,
+   "stderr_bytes": 247,
+   "stdout_bytes": 0,
+   "last_message": [
+    "[in#0 @ 000001f07489bc80] Error opening input: No such file or directory",
+    "Error opening input file <repo>\\build\\ts\\path with spaces (and parentheses)\\absent.wav.",
+    "Error opening input files: No such file or directory"
+   ],
+   "output_file_left_behind": null,
+   "seconds": 0.08
+  },
+  "timeout_kill": {
+   "exit_code": 143,
+   "signal": "SIGTERM",
+   "stderr_bytes": 620,
+   "stdout_bytes": 0,
+   "last_message": [
+    "  Stream #0:0: Audio: pcm_s16le, 44100 Hz, stereo, s16, 1411 kb/s",
+    "    Metadata:",
+    "      encoder         : Lavc62.28.104 pcm_s16le",
+    "size=N/A time=00:00:00.99 bitrate=N/A speed=1.95x elapsed=0:00:00.51    \rsize=N/A time=00:00:01.50 bitrate=N/A speed=1.49x elapsed=0:00:01.01"
+   ],
+   "output_file_left_behind": null,
+   "seconds": 1.52
+  }
+ },
+ "unicode_paths": {
+  "inside_ansi_codepage": {
+   "csound": {
+    "exit_code": 0,
+    "written": true
+   },
+   "fluidsynth": {
+    "exit_code": 0,
+    "written": true
+   },
+   "ffmpeg": {
+    "exit_code": 0,
+    "written": true
+   }
+  },
+  "outside_ansi_codepage": {
+   "csound": {
+    "exit_code": 1,
+    "written": false
+   },
+   "fluidsynth": {
+    "exit_code": 0,
+    "written": true
+   },
+   "ffmpeg": {
+    "exit_code": 0,
+    "written": true
+   }
+  }
+ },
+ "runtime_seconds_five_runs": {
+  "bun_wavefile": [
+   5.996745200000005,
+   6.985968200000003,
+   6.3958852999999944,
+   5.9931198000000006,
+   6.020236700000009
+  ],
+  "bun_typed_reader": [
+   1.628882700000002,
+   1.7532621,
+   1.646299199999994,
+   1.6331964000000008,
+   1.6568801999999996
+  ],
+  "python": [
+   2.335964599999999,
+   2.364821299999996,
+   2.373752800000002,
+   2.3191505999999937,
+   2.3052769999999874
+  ]
+ },
+ "runtime_median_seconds": {
+  "bun_wavefile": 6.02,
+  "bun_typed_reader": 1.646,
+  "python": 2.336
+ },
+ "typed_reader_matches_python": {
+  "glass": {
+   "frames_equal": true,
+   "channels_equal": true,
+   "max_peak_delta": 0,
+   "max_rms_delta": 2.7755575615628914e-16,
+   "spectral_peak_hz": [
+    4445.075208200051,
+    4445.075208200051
+   ],
+   "spectral_peak_delta_hz": 0
+  },
+  "calm": {
+   "frames_equal": true,
+   "channels_equal": true,
+   "max_peak_delta": 0,
+   "max_rms_delta": 6.473988012345444e-15,
+   "spectral_peak_hz": [
+    219.68564563166294,
+    219.68564563166294
+   ],
+   "spectral_peak_delta_hz": 0
+  }
+ },
+ "dependencies": {
+  "typescript": {
+   "@tonejs/midi": {
+    "version": "2.0.28",
+    "license": "MIT",
+    "bytes": 287668,
+    "license_file": "LICENSE.md"
+   },
+   "array-flatten": {
+    "version": "3.0.0",
+    "license": "MIT",
+    "bytes": 20089,
+    "license_file": "LICENSE"
+   },
+   "fft.js": {
+    "version": "4.0.4",
+    "license": "MIT",
+    "bytes": 22390,
+    "license_file": null
+   },
+   "midi-file": {
+    "version": "1.2.4",
+    "license": "MIT",
+    "bytes": 47239,
+    "license_file": "LICENSE.md"
+   },
+   "wavefile": {
+    "version": "11.0.0",
+    "license": "MIT",
+    "bytes": 311007,
+    "license_file": "LICENSE"
+   }
+  },
+  "python_site_packages_used_by_twin_bytes": {
+   "numpy": 24266567,
+   "soundfile.py": 67278,
+   "_soundfile_data": 2391255,
+   "music21": 91156129
+  },
+  "bun_executable_bytes": 115378776
+ }
+}

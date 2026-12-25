@@ -1,0 +1,5 @@
+librosa
+music21
+matplotlib
+soundfile
+numpy

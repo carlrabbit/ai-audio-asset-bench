@@ -1,0 +1,834 @@
+[
+ {
+  "experiment": 1,
+  "kind": "oneshot",
+  "tool": "csound",
+  "seed": 11,
+  "source": "experiments/01_door/door.csd",
+  "id": "door_open",
+  "file": "door_open.wav",
+  "sample_rate": 48000,
+  "frames": 144000,
+  "export_gain_db": 19.93,
+  "level_target": [
+   "peak",
+   -3.0
+  ],
+  "pcm_sha256": "76d7c4c7064f75050c5210a08fcb86a293e3416dfcfb731fe2fc0ae527cea674"
+ },
+ {
+  "experiment": 1,
+  "kind": "oneshot",
+  "tool": "csound",
+  "seed": 11,
+  "source": "experiments/01_door/door.csd",
+  "id": "door_close",
+  "file": "door_close.wav",
+  "sample_rate": 48000,
+  "frames": 105616,
+  "export_gain_db": 6.84,
+  "level_target": [
+   "peak",
+   -3.0
+  ],
+  "pcm_sha256": "0cba76cb6227425a1bc867fb1addd31d25dc49222819ade8d552046ccf4cebcc"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 102,
+  "surface": "wood",
+  "variant": 1,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_wood_1",
+  "file": "footstep_wood_1.wav",
+  "sample_rate": 48000,
+  "frames": 13973,
+  "export_gain_db": 23.62,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "b1a58aa917c676300fb8e5f41cfc60de25a55b6d56d46cc9884da1d79ada5334"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 203,
+  "surface": "wood",
+  "variant": 2,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_wood_2",
+  "file": "footstep_wood_2.wav",
+  "sample_rate": 48000,
+  "frames": 14550,
+  "export_gain_db": 23.62,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "6a2afda6e0ba6eb5e4075d33c94f1abc86c633fbb3a7c3af842c8a08847470bd"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 304,
+  "surface": "wood",
+  "variant": 3,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_wood_3",
+  "file": "footstep_wood_3.wav",
+  "sample_rate": 48000,
+  "frames": 13724,
+  "export_gain_db": 23.62,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "c6ef7088f57fad78ccd905d3e7eb8284f287f0c255123948f2875242a1f434b8"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 405,
+  "surface": "wood",
+  "variant": 4,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_wood_4",
+  "file": "footstep_wood_4.wav",
+  "sample_rate": 48000,
+  "frames": 13418,
+  "export_gain_db": 23.62,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "b6344c0a54daad66977b1c74e566c6d5efecb586940057d5522752cb9ba027ca"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 103,
+  "surface": "gravel",
+  "variant": 1,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_gravel_1",
+  "file": "footstep_gravel_1.wav",
+  "sample_rate": 48000,
+  "frames": 9542,
+  "export_gain_db": 14.82,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "7836bbf9416e38ef5875d922a968d67b81f3c4d00ddfe6f574baa7a44df7f567"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 204,
+  "surface": "gravel",
+  "variant": 2,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_gravel_2",
+  "file": "footstep_gravel_2.wav",
+  "sample_rate": 48000,
+  "frames": 8111,
+  "export_gain_db": 14.82,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "a9416d68496560de7d309c792399dd088d7aeaf225865b4947d9cf0c8943ef38"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 305,
+  "surface": "gravel",
+  "variant": 3,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_gravel_3",
+  "file": "footstep_gravel_3.wav",
+  "sample_rate": 48000,
+  "frames": 8355,
+  "export_gain_db": 14.82,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "0c87e1cccad31de7e498a825fb30386a2c9a5922f21305e9c91fd853c9ff07fe"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 406,
+  "surface": "gravel",
+  "variant": 4,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_gravel_4",
+  "file": "footstep_gravel_4.wav",
+  "sample_rate": 48000,
+  "frames": 8275,
+  "export_gain_db": 14.82,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "a58fa559ed8c417bc83cc76122db8dcb7a23f2ee65990ad1750f29516cc5dcb4"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 104,
+  "surface": "metal",
+  "variant": 1,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_metal_1",
+  "file": "footstep_metal_1.wav",
+  "sample_rate": 48000,
+  "frames": 38085,
+  "export_gain_db": 26.81,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "9c370d447128a9306dd04424c31bda7b1a960280392309fc65d54d057afe81b8"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 205,
+  "surface": "metal",
+  "variant": 2,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_metal_2",
+  "file": "footstep_metal_2.wav",
+  "sample_rate": 48000,
+  "frames": 36838,
+  "export_gain_db": 26.81,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "adca786a0cf34c39cfcec575889fcfe065530aa48916e1027438786856b44f38"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 306,
+  "surface": "metal",
+  "variant": 3,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_metal_3",
+  "file": "footstep_metal_3.wav",
+  "sample_rate": 48000,
+  "frames": 37651,
+  "export_gain_db": 26.81,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "e04c6ff9dee20bfd3d7ddd0a4a22237c3ba61d6c92197c428492c9f07deab44e"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 407,
+  "surface": "metal",
+  "variant": 4,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_metal_4",
+  "file": "footstep_metal_4.wav",
+  "sample_rate": 48000,
+  "frames": 33238,
+  "export_gain_db": 26.81,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "c03a248fdae1cd2a563df75ea25311df7215f22567d15ef522b920f9ba0e5c11"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 105,
+  "surface": "snow",
+  "variant": 1,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_snow_1",
+  "file": "footstep_snow_1.wav",
+  "sample_rate": 48000,
+  "frames": 10508,
+  "export_gain_db": 16.69,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "8b5191a0a385143a160fc313263604a22ab9eb45cff9bb82c2405db9f9fce110"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 206,
+  "surface": "snow",
+  "variant": 2,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_snow_2",
+  "file": "footstep_snow_2.wav",
+  "sample_rate": 48000,
+  "frames": 11020,
+  "export_gain_db": 16.69,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "2677938b76ec15265cf268e7750c30e126b77d676b07429ce2c4217ab54369dd"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 307,
+  "surface": "snow",
+  "variant": 3,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_snow_3",
+  "file": "footstep_snow_3.wav",
+  "sample_rate": 48000,
+  "frames": 10534,
+  "export_gain_db": 16.69,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "d4299cd58ece501272f5a9c35c066b97ca88b077d8bf29e05bc6e4a09c86f149"
+ },
+ {
+  "experiment": 2,
+  "kind": "oneshot",
+  "tool": "csound+samples",
+  "seed": 408,
+  "surface": "snow",
+  "variant": 4,
+  "source": "experiments/02_footsteps/{components,compose}.csd",
+  "id": "footstep_snow_4",
+  "file": "footstep_snow_4.wav",
+  "sample_rate": 48000,
+  "frames": 10957,
+  "export_gain_db": 16.69,
+  "level_target": [
+   "peak",
+   -4.0
+  ],
+  "pcm_sha256": "3486d9c6adb2dfbc56ab620b5dc95ff23c468e211885fbc851c632ef4607b9bd"
+ },
+ {
+  "experiment": 3,
+  "kind": "oneshot",
+  "tool": "csound",
+  "seed": 31,
+  "source": "experiments/03_glass/glass.csd",
+  "id": "glass_csound",
+  "file": "glass_csound.wav",
+  "sample_rate": 48000,
+  "frames": 120000,
+  "export_gain_db": 4.52,
+  "level_target": [
+   "peak",
+   -3.0
+  ],
+  "pcm_sha256": "2ec22b533607f713a77a3f0dc971bac532bd688fdb8cbd19c49c9cd9599f1b12"
+ },
+ {
+  "experiment": 3,
+  "kind": "oneshot",
+  "tool": "supercollider",
+  "seed": 31,
+  "source": "experiments/03_glass/glass.scd",
+  "id": "glass_supercollider",
+  "file": "glass_supercollider.wav",
+  "sample_rate": 48000,
+  "frames": 120000,
+  "export_gain_db": 1.9,
+  "level_target": [
+   "peak",
+   -3.0
+  ],
+  "pcm_sha256": "7f2b09f2ce0f63da3fd07deb672b7b2c3d71f9691579cdd98a66cb9512d73883"
+ },
+ {
+  "experiment": 4,
+  "kind": "loop",
+  "tool": "csound",
+  "seed": 41,
+  "loop": {
+   "start": 0,
+   "end": 384000,
+   "crossfade_s": 0.5,
+   "law": "linear"
+  },
+  "source": "experiments/04_fridge/fridge.csd",
+  "id": "fridge_loop",
+  "file": "fridge_loop.wav",
+  "sample_rate": 48000,
+  "frames": 384000,
+  "export_gain_db": -1.5,
+  "level_target": [
+   "lufs",
+   -26.0
+  ],
+  "pcm_sha256": "fc62f592b6e22c2d1aecd3b95d99e15d232c3756f57ddd321165f45215207238"
+ },
+ {
+  "experiment": 5,
+  "kind": "loop",
+  "tool": "csound",
+  "seed": 51,
+  "loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "power"
+  },
+  "source": "experiments/05_weather/weather.csd",
+  "id": "rain_csound_loop",
+  "file": "rain_csound_loop.wav",
+  "sample_rate": 48000,
+  "frames": 768000,
+  "export_gain_db": 6.2,
+  "level_target": [
+   "lufs",
+   -23.0
+  ],
+  "pcm_sha256": "09de38acbd885e5f64b0231d2be6bbf0e72cfa94ca14a8aac0314fe41a22de73"
+ },
+ {
+  "experiment": 5,
+  "kind": "loop",
+  "tool": "supercollider",
+  "seed": 51,
+  "loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "power"
+  },
+  "source": "experiments/05_weather/weather.scd",
+  "id": "rain_supercollider_loop",
+  "file": "rain_supercollider_loop.wav",
+  "sample_rate": 48000,
+  "frames": 768000,
+  "export_gain_db": -0.8,
+  "level_target": [
+   "lufs",
+   -23.0
+  ],
+  "pcm_sha256": "6ced018146c5d043e27dea83691a2b35f635fe61db9c146b9b656a6f95655534"
+ },
+ {
+  "experiment": 5,
+  "kind": "loop",
+  "tool": "csound",
+  "seed": 52,
+  "loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "power"
+  },
+  "source": "experiments/05_weather/weather.csd",
+  "id": "wind_csound_loop",
+  "file": "wind_csound_loop.wav",
+  "sample_rate": 48000,
+  "frames": 768000,
+  "export_gain_db": 9.7,
+  "level_target": [
+   "lufs",
+   -23.0
+  ],
+  "pcm_sha256": "e12693b57bc8c6aa71b753a683dcc107c289024be72dcab0621a31be7ca55668"
+ },
+ {
+  "experiment": 5,
+  "kind": "loop",
+  "tool": "supercollider",
+  "seed": 52,
+  "loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "power"
+  },
+  "source": "experiments/05_weather/weather.scd",
+  "id": "wind_supercollider_loop",
+  "file": "wind_supercollider_loop.wav",
+  "sample_rate": 48000,
+  "frames": 768000,
+  "export_gain_db": 1.8,
+  "level_target": [
+   "lufs",
+   -23.0
+  ],
+  "pcm_sha256": "aa11ac8e67cfcede85b4108620c144209537648a478876aff139ace0770a0785"
+ },
+ {
+  "experiment": 6,
+  "kind": "loop",
+  "tool": "csound",
+  "seed": 61,
+  "loop": {
+   "start": 0,
+   "end": 768000,
+   "crossfade_s": 1.0,
+   "law": "linear"
+  },
+  "source": "experiments/06_drone/drone.csd",
+  "id": "drone_loop",
+  "file": "drone_loop.wav",
+  "sample_rate": 48000,
+  "frames": 768000,
+  "export_gain_db": 0.7,
+  "level_target": [
+   "lufs",
+   -23.0
+  ],
+  "pcm_sha256": "d69100918f1be4687d2065135354df19c535af490df224316129369597328298"
+ },
+ {
+  "experiment": 7,
+  "kind": "loop",
+  "bpm": 72,
+  "bars": 16,
+  "title": "Lantern Water",
+  "loop": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/07_calm/score.py",
+  "export_gain_db": 8.5,
+  "level_target": [
+   "lufs",
+   -20.0
+  ],
+  "sample_rate": 48000,
+  "frames": 2560000,
+  "id": "calm_flute",
+  "file": "calm_flute.wav",
+  "stem": "flute",
+  "tool": "fluidsynth",
+  "tail": {
+   "rendered_frames": 2616320,
+   "wrapped_tail_frames": 56320,
+   "peak_in_last_100ms_of_render": 3.2112727785715835e-05
+  },
+  "pcm_sha256": "13b14093e4afaa7c1855e239f5c1d6cdd1115f52789eaf463235d2a4530a704c"
+ },
+ {
+  "experiment": 7,
+  "kind": "loop",
+  "bpm": 72,
+  "bars": 16,
+  "title": "Lantern Water",
+  "loop": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/07_calm/score.py",
+  "export_gain_db": 8.5,
+  "level_target": [
+   "lufs",
+   -20.0
+  ],
+  "sample_rate": 48000,
+  "frames": 2560000,
+  "id": "calm_piano",
+  "file": "calm_piano.wav",
+  "stem": "piano",
+  "tool": "fluidsynth",
+  "tail": {
+   "rendered_frames": 2696192,
+   "wrapped_tail_frames": 136192,
+   "peak_in_last_100ms_of_render": 0.0
+  },
+  "pcm_sha256": "084cfa15e92619cb505fa191f027d9c4f9ae8910257fbefbfaeedd204521bccd"
+ },
+ {
+  "experiment": 7,
+  "kind": "loop",
+  "bpm": 72,
+  "bars": 16,
+  "title": "Lantern Water",
+  "loop": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/07_calm/score.py",
+  "export_gain_db": 8.5,
+  "level_target": [
+   "lufs",
+   -20.0
+  ],
+  "sample_rate": 48000,
+  "frames": 2560000,
+  "id": "calm_strings",
+  "file": "calm_strings.wav",
+  "stem": "strings",
+  "tool": "fluidsynth",
+  "tail": {
+   "rendered_frames": 2719232,
+   "wrapped_tail_frames": 159232,
+   "peak_in_last_100ms_of_render": 4.893938967143186e-06
+  },
+  "pcm_sha256": "49a8a3809e5007c87992f83955b965e0940f97459807e8b41afa16e82d34cdbf"
+ },
+ {
+  "experiment": 7,
+  "kind": "loop",
+  "bpm": 72,
+  "bars": 16,
+  "title": "Lantern Water",
+  "loop": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/07_calm/score.py",
+  "export_gain_db": 8.5,
+  "level_target": [
+   "lufs",
+   -20.0
+  ],
+  "sample_rate": 48000,
+  "frames": 2560000,
+  "id": "calm_cello",
+  "file": "calm_cello.wav",
+  "stem": "cello",
+  "tool": "fluidsynth",
+  "tail": {
+   "rendered_frames": 2696192,
+   "wrapped_tail_frames": 136192,
+   "peak_in_last_100ms_of_render": 5.425322910923569e-06
+  },
+  "pcm_sha256": "5563dfe1148d8b27ed03e939ee0b84a008b0df7a325f09075c36006ecc40157b"
+ },
+ {
+  "experiment": 7,
+  "kind": "loop",
+  "bpm": 72,
+  "bars": 16,
+  "title": "Lantern Water",
+  "loop": {
+   "start": 0,
+   "end": 2560000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/07_calm/score.py",
+  "export_gain_db": 8.5,
+  "level_target": [
+   "lufs",
+   -20.0
+  ],
+  "sample_rate": 48000,
+  "frames": 2560000,
+  "id": "calm_mix",
+  "file": "calm_mix.wav",
+  "stem": "mix",
+  "tool": "mix",
+  "tail": null,
+  "pcm_sha256": "1e74eac76563e0dc521d431a588b1360b86483b62a8310ba361bbb0259c0b579"
+ },
+ {
+  "experiment": 8,
+  "kind": "loop",
+  "bpm": 96,
+  "bars": 8,
+  "title": "Under the Floor",
+  "loop": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/08_tension/score.py",
+  "export_gain_db": 7.9,
+  "level_target": [
+   "lufs",
+   -18.0
+  ],
+  "sample_rate": 48000,
+  "frames": 960000,
+  "id": "tension_strings",
+  "file": "tension_strings.wav",
+  "stem": "strings",
+  "tool": "fluidsynth",
+  "tail": {
+   "rendered_frames": 1108992,
+   "wrapped_tail_frames": 148992,
+   "peak_in_last_100ms_of_render": 7.934787572594359e-06
+  },
+  "pcm_sha256": "7b23bc25ab458900fbc6878e5481fe122ec46ba738a53addd322a0a21100a3a1"
+ },
+ {
+  "experiment": 8,
+  "kind": "loop",
+  "bpm": 96,
+  "bars": 8,
+  "title": "Under the Floor",
+  "loop": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/08_tension/score.py",
+  "export_gain_db": 7.9,
+  "level_target": [
+   "lufs",
+   -18.0
+  ],
+  "sample_rate": 48000,
+  "frames": 960000,
+  "id": "tension_ostinato",
+  "file": "tension_ostinato.wav",
+  "stem": "ostinato",
+  "tool": "fluidsynth",
+  "tail": {
+   "rendered_frames": 1086464,
+   "wrapped_tail_frames": 126464,
+   "peak_in_last_100ms_of_render": 2.6742060072137974e-05
+  },
+  "pcm_sha256": "6e14b0ae06e143920f175f95806fb415c8ee60be76d146a94d9d6b4bc604204d"
+ },
+ {
+  "experiment": 8,
+  "kind": "loop",
+  "bpm": 96,
+  "bars": 8,
+  "title": "Under the Floor",
+  "loop": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/08_tension/score.py",
+  "export_gain_db": 7.9,
+  "level_target": [
+   "lufs",
+   -18.0
+  ],
+  "sample_rate": 48000,
+  "frames": 960000,
+  "id": "tension_horn",
+  "file": "tension_horn.wav",
+  "stem": "horn",
+  "tool": "fluidsynth",
+  "tail": {
+   "rendered_frames": 1086464,
+   "wrapped_tail_frames": 126464,
+   "peak_in_last_100ms_of_render": 4.7851694398559635e-05
+  },
+  "pcm_sha256": "eecd9b29bf2dd5bec20fe9a393adadd3278c1b34d23d1a4f49eef36b13c71ed2"
+ },
+ {
+  "experiment": 8,
+  "kind": "loop",
+  "bpm": 96,
+  "bars": 8,
+  "title": "Under the Floor",
+  "loop": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/08_tension/score.py",
+  "export_gain_db": 7.9,
+  "level_target": [
+   "lufs",
+   -18.0
+  ],
+  "sample_rate": 48000,
+  "frames": 960000,
+  "id": "tension_pulse",
+  "file": "tension_pulse.wav",
+  "stem": "pulse",
+  "tool": "csound",
+  "tail": {
+   "rendered_frames": 1008000,
+   "wrapped_tail_frames": 48000,
+   "peak_in_last_100ms_of_render": 0.0
+  },
+  "pcm_sha256": "507942593d383b6903a76afb952d42d971bcf36ebdde4ada24a5119626baa0bf"
+ },
+ {
+  "experiment": 8,
+  "kind": "loop",
+  "bpm": 96,
+  "bars": 8,
+  "title": "Under the Floor",
+  "loop": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/08_tension/score.py",
+  "export_gain_db": 7.9,
+  "level_target": [
+   "lufs",
+   -18.0
+  ],
+  "sample_rate": 48000,
+  "frames": 960000,
+  "id": "tension_dread",
+  "file": "tension_dread.wav",
+  "stem": "dread",
+  "tool": "csound",
+  "tail": {
+   "rendered_frames": 1008000,
+   "wrapped_tail_frames": 48000,
+   "peak_in_last_100ms_of_render": 0.0
+  },
+  "pcm_sha256": "58ecdd80fb5555afe965fcda7622ca4691484c829f768c8e6e5db2a05a23a8d3"
+ },
+ {
+  "experiment": 8,
+  "kind": "loop",
+  "bpm": 96,
+  "bars": 8,
+  "title": "Under the Floor",
+  "loop": {
+   "start": 0,
+   "end": 960000,
+   "method": "tail wrapped onto loop start"
+  },
+  "source": "experiments/08_tension/score.py",
+  "export_gain_db": 7.9,
+  "level_target": [
+   "lufs",
+   -18.0
+  ],
+  "sample_rate": 48000,
+  "frames": 960000,
+  "id": "tension_mix",
+  "file": "tension_mix.wav",
+  "stem": "mix",
+  "tool": "mix",
+  "tail": null,
+  "pcm_sha256": "14d1a5fe65606971b7049d246cdbd2e21b494abafd1daee36cc978a43607dce5"
+ }
+]

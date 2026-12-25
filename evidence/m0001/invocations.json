@@ -1,0 +1,2003 @@
+[
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\door_open.wav",
+   "--omacro:SEED=11",
+   "--omacro:OPEN=1",
+   "--smacro:SEED=11",
+   "--smacro:OPEN=1",
+   "<repo>\\experiments\\01_door\\door.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.12
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\door_close.wav",
+   "--omacro:SEED=11",
+   "--smacro:SEED=11",
+   "<repo>\\experiments\\01_door\\door.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.103
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_1_1.wav",
+   "--omacro:SEED=1101",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.8",
+   "--smacro:SEED=1101",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.8",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.081
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_1_2.wav",
+   "--omacro:SEED=1102",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.8",
+   "--smacro:SEED=1102",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.8",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.081
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_1_3.wav",
+   "--omacro:SEED=1103",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.8",
+   "--smacro:SEED=1103",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.8",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.075
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_1_1.wav",
+   "--omacro:SEED=1201",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=1201",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.074
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_1_2.wav",
+   "--omacro:SEED=1202",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=1202",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.071
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_1_3.wav",
+   "--omacro:SEED=1203",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=1203",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.077
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_1_4.wav",
+   "--omacro:SEED=1204",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=1204",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.08
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_1_5.wav",
+   "--omacro:SEED=1205",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=1205",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.072
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_1_6.wav",
+   "--omacro:SEED=1206",
+   "--omacro:SURFACE=1",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=1206",
+   "--smacro:SURFACE=1",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.074
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_2_1.wav",
+   "--omacro:SEED=2101",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=2101",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.076
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_2_2.wav",
+   "--omacro:SEED=2102",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=2102",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.085
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_2_3.wav",
+   "--omacro:SEED=2103",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=2103",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.076
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_2_1.wav",
+   "--omacro:SEED=2201",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=2201",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.074
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_2_2.wav",
+   "--omacro:SEED=2202",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=2202",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.077
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_2_3.wav",
+   "--omacro:SEED=2203",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=2203",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.077
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_2_4.wav",
+   "--omacro:SEED=2204",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=2204",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.079
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_2_5.wav",
+   "--omacro:SEED=2205",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=2205",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.073
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_2_6.wav",
+   "--omacro:SEED=2206",
+   "--omacro:SURFACE=2",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=2206",
+   "--smacro:SURFACE=2",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.078
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_3_1.wav",
+   "--omacro:SEED=3101",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=2.0",
+   "--smacro:SEED=3101",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=2.0",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.09
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_3_2.wav",
+   "--omacro:SEED=3102",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=2.0",
+   "--smacro:SEED=3102",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=2.0",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.088
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_3_3.wav",
+   "--omacro:SEED=3103",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=2.0",
+   "--smacro:SEED=3103",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=2.0",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.093
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_3_1.wav",
+   "--omacro:SEED=3201",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=3201",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.079
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_3_2.wav",
+   "--omacro:SEED=3202",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=3202",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.081
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_3_3.wav",
+   "--omacro:SEED=3203",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=3203",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.07
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_3_4.wav",
+   "--omacro:SEED=3204",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=3204",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.08
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_3_5.wav",
+   "--omacro:SEED=3205",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=3205",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.085
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_3_6.wav",
+   "--omacro:SEED=3206",
+   "--omacro:SURFACE=3",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=3206",
+   "--smacro:SURFACE=3",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.082
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_4_1.wav",
+   "--omacro:SEED=4101",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=4101",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.089
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_4_2.wav",
+   "--omacro:SEED=4102",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=4102",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.076
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\heel_4_3.wav",
+   "--omacro:SEED=4103",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=1",
+   "--omacro:LENGTH=0.3",
+   "--smacro:SEED=4103",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=1",
+   "--smacro:LENGTH=0.3",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.089
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_4_1.wav",
+   "--omacro:SEED=4201",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=4201",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.083
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_4_2.wav",
+   "--omacro:SEED=4202",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=4202",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.076
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_4_3.wav",
+   "--omacro:SEED=4203",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=4203",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.076
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_4_4.wav",
+   "--omacro:SEED=4204",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=4204",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.075
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_4_5.wav",
+   "--omacro:SEED=4205",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=4205",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.077
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\components\\grain_4_6.wav",
+   "--omacro:SEED=4206",
+   "--omacro:SURFACE=4",
+   "--omacro:KIND=2",
+   "--omacro:LENGTH=0.1",
+   "--smacro:SEED=4206",
+   "--smacro:SURFACE=4",
+   "--smacro:KIND=2",
+   "--smacro:LENGTH=0.1",
+   "<repo>\\experiments\\02_footsteps\\components.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.09
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_wood_1.wav",
+   "--omacro:SEED=102",
+   "--omacro:SURFACE=1",
+   "--omacro:LENGTH=1.0",
+   "--smacro:SEED=102",
+   "--smacro:SURFACE=1",
+   "--smacro:LENGTH=1.0",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.09
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_wood_2.wav",
+   "--omacro:SEED=203",
+   "--omacro:SURFACE=1",
+   "--omacro:LENGTH=1.0",
+   "--smacro:SEED=203",
+   "--smacro:SURFACE=1",
+   "--smacro:LENGTH=1.0",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.079
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_wood_3.wav",
+   "--omacro:SEED=304",
+   "--omacro:SURFACE=1",
+   "--omacro:LENGTH=1.0",
+   "--smacro:SEED=304",
+   "--smacro:SURFACE=1",
+   "--smacro:LENGTH=1.0",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.085
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_wood_4.wav",
+   "--omacro:SEED=405",
+   "--omacro:SURFACE=1",
+   "--omacro:LENGTH=1.0",
+   "--smacro:SEED=405",
+   "--smacro:SURFACE=1",
+   "--smacro:LENGTH=1.0",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.086
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_gravel_1.wav",
+   "--omacro:SEED=103",
+   "--omacro:SURFACE=2",
+   "--omacro:LENGTH=0.6",
+   "--smacro:SEED=103",
+   "--smacro:SURFACE=2",
+   "--smacro:LENGTH=0.6",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.097
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_gravel_2.wav",
+   "--omacro:SEED=204",
+   "--omacro:SURFACE=2",
+   "--omacro:LENGTH=0.6",
+   "--smacro:SEED=204",
+   "--smacro:SURFACE=2",
+   "--smacro:LENGTH=0.6",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.105
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_gravel_3.wav",
+   "--omacro:SEED=305",
+   "--omacro:SURFACE=2",
+   "--omacro:LENGTH=0.6",
+   "--smacro:SEED=305",
+   "--smacro:SURFACE=2",
+   "--smacro:LENGTH=0.6",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.095
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_gravel_4.wav",
+   "--omacro:SEED=406",
+   "--omacro:SURFACE=2",
+   "--omacro:LENGTH=0.6",
+   "--smacro:SEED=406",
+   "--smacro:SURFACE=2",
+   "--smacro:LENGTH=0.6",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.092
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_metal_1.wav",
+   "--omacro:SEED=104",
+   "--omacro:SURFACE=3",
+   "--omacro:LENGTH=2.3",
+   "--smacro:SEED=104",
+   "--smacro:SURFACE=3",
+   "--smacro:LENGTH=2.3",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.101
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_metal_2.wav",
+   "--omacro:SEED=205",
+   "--omacro:SURFACE=3",
+   "--omacro:LENGTH=2.3",
+   "--smacro:SEED=205",
+   "--smacro:SURFACE=3",
+   "--smacro:LENGTH=2.3",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.097
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_metal_3.wav",
+   "--omacro:SEED=306",
+   "--omacro:SURFACE=3",
+   "--omacro:LENGTH=2.3",
+   "--smacro:SEED=306",
+   "--smacro:SURFACE=3",
+   "--smacro:LENGTH=2.3",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.09
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_metal_4.wav",
+   "--omacro:SEED=407",
+   "--omacro:SURFACE=3",
+   "--omacro:LENGTH=2.3",
+   "--smacro:SEED=407",
+   "--smacro:SURFACE=3",
+   "--smacro:LENGTH=2.3",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.093
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_snow_1.wav",
+   "--omacro:SEED=105",
+   "--omacro:SURFACE=4",
+   "--omacro:LENGTH=0.6",
+   "--smacro:SEED=105",
+   "--smacro:SURFACE=4",
+   "--smacro:LENGTH=0.6",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.109
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_snow_2.wav",
+   "--omacro:SEED=206",
+   "--omacro:SURFACE=4",
+   "--omacro:LENGTH=0.6",
+   "--smacro:SEED=206",
+   "--smacro:SURFACE=4",
+   "--smacro:LENGTH=0.6",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.134
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_snow_3.wav",
+   "--omacro:SEED=307",
+   "--omacro:SURFACE=4",
+   "--omacro:LENGTH=0.6",
+   "--smacro:SEED=307",
+   "--smacro:SURFACE=4",
+   "--smacro:LENGTH=0.6",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.105
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\footstep_snow_4.wav",
+   "--omacro:SEED=408",
+   "--omacro:SURFACE=4",
+   "--omacro:LENGTH=0.6",
+   "--smacro:SEED=408",
+   "--smacro:SURFACE=4",
+   "--smacro:LENGTH=0.6",
+   "<repo>\\experiments\\02_footsteps\\compose.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release",
+   "SSDIR": "<repo>\\build\\m0001\\components"
+  },
+  "seconds": 0.117
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\glass_csound.wav",
+   "--omacro:SEED=31",
+   "--smacro:SEED=31",
+   "<repo>\\experiments\\03_glass\\glass.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.127
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\supercollider\\SuperCollider\\sclang.exe",
+   "-l",
+   "<repo>\\build\\m0001\\sclang_conf.yaml",
+   "<repo>\\experiments\\03_glass\\glass.scd"
+  ],
+  "env": {
+   "BENCH_OSC": "<repo>\\build\\m0001\\raw\\glass_supercollider.osc",
+   "BENCH_SEED": "31"
+  },
+  "seconds": 1.704
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\supercollider\\SuperCollider\\scsynth.exe",
+   "-N",
+   "<repo>\\build\\m0001\\raw\\glass_supercollider.osc",
+   "_",
+   "<repo>\\build\\m0001\\raw\\glass_supercollider.wav",
+   "48000",
+   "WAV",
+   "float",
+   "-o",
+   "2"
+  ],
+  "env": {},
+  "seconds": 0.267
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\fridge.wav",
+   "--omacro:SEED=41",
+   "--smacro:SEED=41",
+   "<repo>\\experiments\\04_fridge\\fridge.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.331
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+   "-hide_banner",
+   "-nostats",
+   "-i",
+   "<repo>\\build\\m0001\\raw\\fridge_loop.staged.wav",
+   "-af",
+   "ebur128=peak=true",
+   "-f",
+   "null",
+   "-"
+  ],
+  "env": {},
+  "seconds": 0.15
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\rain_csound.wav",
+   "--omacro:SEED=51",
+   "--omacro:RAIN=1",
+   "--smacro:SEED=51",
+   "--smacro:RAIN=1",
+   "<repo>\\experiments\\05_weather\\weather.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.612
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+   "-hide_banner",
+   "-nostats",
+   "-i",
+   "<repo>\\build\\m0001\\raw\\rain_csound_loop.staged.wav",
+   "-af",
+   "ebur128=peak=true",
+   "-f",
+   "null",
+   "-"
+  ],
+  "env": {},
+  "seconds": 0.208
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\supercollider\\SuperCollider\\sclang.exe",
+   "-l",
+   "<repo>\\build\\m0001\\sclang_conf.yaml",
+   "<repo>\\experiments\\05_weather\\weather.scd"
+  ],
+  "env": {
+   "BENCH_OSC": "<repo>\\build\\m0001\\raw\\rain_supercollider.osc",
+   "BENCH_SEED": "51",
+   "BENCH_LAYER": "rain"
+  },
+  "seconds": 1.581
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\supercollider\\SuperCollider\\scsynth.exe",
+   "-N",
+   "<repo>\\build\\m0001\\raw\\rain_supercollider.osc",
+   "_",
+   "<repo>\\build\\m0001\\raw\\rain_supercollider.wav",
+   "48000",
+   "WAV",
+   "float",
+   "-o",
+   "2"
+  ],
+  "env": {},
+  "seconds": 0.324
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+   "-hide_banner",
+   "-nostats",
+   "-i",
+   "<repo>\\build\\m0001\\raw\\rain_supercollider_loop.staged.wav",
+   "-af",
+   "ebur128=peak=true",
+   "-f",
+   "null",
+   "-"
+  ],
+  "env": {},
+  "seconds": 0.185
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\wind_csound.wav",
+   "--omacro:SEED=52",
+   "--smacro:SEED=52",
+   "<repo>\\experiments\\05_weather\\weather.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.313
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+   "-hide_banner",
+   "-nostats",
+   "-i",
+   "<repo>\\build\\m0001\\raw\\wind_csound_loop.staged.wav",
+   "-af",
+   "ebur128=peak=true",
+   "-f",
+   "null",
+   "-"
+  ],
+  "env": {},
+  "seconds": 0.202
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\supercollider\\SuperCollider\\sclang.exe",
+   "-l",
+   "<repo>\\build\\m0001\\sclang_conf.yaml",
+   "<repo>\\experiments\\05_weather\\weather.scd"
+  ],
+  "env": {
+   "BENCH_OSC": "<repo>\\build\\m0001\\raw\\wind_supercollider.osc",
+   "BENCH_SEED": "52",
+   "BENCH_LAYER": "wind"
+  },
+  "seconds": 1.397
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\supercollider\\SuperCollider\\scsynth.exe",
+   "-N",
+   "<repo>\\build\\m0001\\raw\\wind_supercollider.osc",
+   "_",
+   "<repo>\\build\\m0001\\raw\\wind_supercollider.wav",
+   "48000",
+   "WAV",
+   "float",
+   "-o",
+   "2"
+  ],
+  "env": {},
+  "seconds": 0.249
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+   "-hide_banner",
+   "-nostats",
+   "-i",
+   "<repo>\\build\\m0001\\raw\\wind_supercollider_loop.staged.wav",
+   "-af",
+   "ebur128=peak=true",
+   "-f",
+   "null",
+   "-"
+  ],
+  "env": {},
+  "seconds": 0.182
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\drone.wav",
+   "--omacro:SEED=61",
+   "--smacro:SEED=61",
+   "<repo>\\experiments\\06_drone\\drone.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.593
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+   "-hide_banner",
+   "-nostats",
+   "-i",
+   "<repo>\\build\\m0001\\raw\\drone_loop.staged.wav",
+   "-af",
+   "ebur128=peak=true",
+   "-f",
+   "null",
+   "-"
+  ],
+  "env": {},
+  "seconds": 0.178
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+   "-ni",
+   "-q",
+   "-f",
+   "NUL",
+   "-r",
+   "48000",
+   "-g",
+   "0.5",
+   "-C",
+   "0",
+   "-o",
+   "synth.reverb.room-size=0.55",
+   "-o",
+   "synth.reverb.level=0.6",
+   "-T",
+   "wav",
+   "-O",
+   "float",
+   "-F",
+   "<repo>\\build\\m0001\\raw\\07_calm_flute.wav",
+   "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+   "<repo>\\build\\m0001\\midi\\07_calm_flute.mid"
+  ],
+  "env": {},
+  "seconds": 0.559
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+   "-ni",
+   "-q",
+   "-f",
+   "NUL",
+   "-r",
+   "48000",
+   "-g",
+   "0.5",
+   "-C",
+   "0",
+   "-o",
+   "synth.reverb.room-size=0.55",
+   "-o",
+   "synth.reverb.level=0.6",
+   "-T",
+   "wav",
+   "-O",
+   "float",
+   "-F",
+   "<repo>\\build\\m0001\\raw\\07_calm_piano.wav",
+   "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+   "<repo>\\build\\m0001\\midi\\07_calm_piano.mid"
+  ],
+  "env": {},
+  "seconds": 0.776
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+   "-ni",
+   "-q",
+   "-f",
+   "NUL",
+   "-r",
+   "48000",
+   "-g",
+   "0.5",
+   "-C",
+   "0",
+   "-o",
+   "synth.reverb.room-size=0.55",
+   "-o",
+   "synth.reverb.level=0.6",
+   "-T",
+   "wav",
+   "-O",
+   "float",
+   "-F",
+   "<repo>\\build\\m0001\\raw\\07_calm_strings.wav",
+   "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+   "<repo>\\build\\m0001\\midi\\07_calm_strings.mid"
+  ],
+  "env": {},
+  "seconds": 0.73
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+   "-ni",
+   "-q",
+   "-f",
+   "NUL",
+   "-r",
+   "48000",
+   "-g",
+   "0.5",
+   "-C",
+   "0",
+   "-o",
+   "synth.reverb.room-size=0.55",
+   "-o",
+   "synth.reverb.level=0.6",
+   "-T",
+   "wav",
+   "-O",
+   "float",
+   "-F",
+   "<repo>\\build\\m0001\\raw\\07_calm_cello.wav",
+   "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+   "<repo>\\build\\m0001\\midi\\07_calm_cello.mid"
+  ],
+  "env": {},
+  "seconds": 0.54
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+   "-hide_banner",
+   "-nostats",
+   "-i",
+   "<repo>\\build\\m0001\\raw\\calm_mix.staged.wav",
+   "-af",
+   "ebur128=peak=true",
+   "-f",
+   "null",
+   "-"
+  ],
+  "env": {},
+  "seconds": 0.415
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+   "-ni",
+   "-q",
+   "-f",
+   "NUL",
+   "-r",
+   "48000",
+   "-g",
+   "0.5",
+   "-C",
+   "0",
+   "-o",
+   "synth.reverb.room-size=0.55",
+   "-o",
+   "synth.reverb.level=0.6",
+   "-T",
+   "wav",
+   "-O",
+   "float",
+   "-F",
+   "<repo>\\build\\m0001\\raw\\08_tension_strings.wav",
+   "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+   "<repo>\\build\\m0001\\midi\\08_tension_strings.mid"
+  ],
+  "env": {},
+  "seconds": 0.481
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+   "-ni",
+   "-q",
+   "-f",
+   "NUL",
+   "-r",
+   "48000",
+   "-g",
+   "0.5",
+   "-C",
+   "0",
+   "-o",
+   "synth.reverb.room-size=0.55",
+   "-o",
+   "synth.reverb.level=0.6",
+   "-T",
+   "wav",
+   "-O",
+   "float",
+   "-F",
+   "<repo>\\build\\m0001\\raw\\08_tension_ostinato.wav",
+   "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+   "<repo>\\build\\m0001\\midi\\08_tension_ostinato.mid"
+  ],
+  "env": {},
+  "seconds": 0.43
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\fluidsynth\\fluidsynth-v2.6.4-win10-x64-cpp11\\bin\\fluidsynth.exe",
+   "-ni",
+   "-q",
+   "-f",
+   "NUL",
+   "-r",
+   "48000",
+   "-g",
+   "0.5",
+   "-C",
+   "0",
+   "-o",
+   "synth.reverb.room-size=0.55",
+   "-o",
+   "synth.reverb.level=0.6",
+   "-T",
+   "wav",
+   "-O",
+   "float",
+   "-F",
+   "<repo>\\build\\m0001\\raw\\08_tension_horn.wav",
+   "<repo>\\.tools\\soundfont\\MuseScore_General.sf2",
+   "<repo>\\build\\m0001\\midi\\08_tension_horn.mid"
+  ],
+  "env": {},
+  "seconds": 0.455
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\08_tension_pulse.wav",
+   "--omacro:SEED=81",
+   "--smacro:SEED=81",
+   "<repo>\\build\\m0001\\midi\\08_tension_pulse.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.16
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\csound\\build\\Release\\csound.exe",
+   "-d",
+   "-m0",
+   "-W",
+   "-f",
+   "-+rtaudio=null",
+   "-+rtmidi=null",
+   "--sample-accurate",
+   "-o",
+   "<repo>\\build\\m0001\\raw\\08_tension_dread.wav",
+   "--omacro:SEED=81",
+   "--smacro:SEED=81",
+   "<repo>\\build\\m0001\\midi\\08_tension_dread.csd"
+  ],
+  "env": {
+   "OPCODE6DIR64": "<repo>\\.tools\\csound\\build\\Release"
+  },
+  "seconds": 0.888
+ },
+ {
+  "cmd": [
+   "<repo>\\.tools\\ffmpeg\\ffmpeg-n8.1.3-1018-g945159fc5b-win64-lgpl-shared-8.1\\bin\\ffmpeg.exe",
+   "-hide_banner",
+   "-nostats",
+   "-i",
+   "<repo>\\build\\m0001\\raw\\tension_mix.staged.wav",
+   "-af",
+   "ebur128=peak=true",
+   "-f",
+   "null",
+   "-"
+  ],
+  "env": {},
+  "seconds": 0.208
+ }
+]
