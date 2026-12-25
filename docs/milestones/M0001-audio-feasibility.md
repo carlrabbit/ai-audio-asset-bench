@@ -54,6 +54,8 @@ On local Windows, record actual tool versions and CLI invocations; demonstrate o
 
 Intended locus: owner's Windows 11 local executor. GitHub access verified by planner; installed tools and installation permissions not verified. Bootstrap transfer delegated by owner. Provisioning must use non-admin isolated installs or explicit owner authorization. No CI substitution. Preflight all seven tools, licensed SoundFont and offline rendering before planner marks ready.
 
+**Preflight 2026-12-25 (checked, local Windows 11):** [preflight report](../research/2026-12-25-m0001-preflight.md). All seven tools and the SoundFont provision without admin rights and complete local renders. Open for planner readiness review: Csound 6.18.1 selected because the 7.0.0 x64 release is installer-only; network-disabled isolation not yet demonstrated; baseline implementation model unselected.
+
 ## Documentation
 
 Record durable evidence and limitations in a dated research report under docs/research, link from milestone, and recommend next architecture without implementing it. Update project authority only for accepted decisions during planner review.
