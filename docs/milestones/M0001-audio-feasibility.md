@@ -1,7 +1,7 @@
 # Milestone — Audio authoring feasibility and technology selection
 
 **ID:** M0001
-**State:** draft
+**State:** ready
 **Type:** investigation
 
 ## Implementation responsibility
@@ -46,7 +46,7 @@ Use librosa and FFmpeg for technical analysis; Python for orchestration. Select 
 
 ## TypeScript research
 
-Prefer Bun as candidate orchestration runtime. Investigate documented APIs: Bun.spawn for native CLI execution; @tonejs/midi for MIDI authoring; wavefile or equivalent for PCM WAV; fft.js or equivalent for FFT; tonal for music theory if useful. These are unverified candidate names, not mandatory dependencies. Check upstream maintenance, licenses, API fit and Windows/Bun compatibility before selection. Compare a representative existing synthesis and MIDI render through Bun against Python on the same fixtures, pinned tools and settings. Exercise paths with spaces, nonzero exits, stderr and output integrity. Compare MIDI timing, tempo, channels and notes; compare per-channel peak/RMS, sample counts and spectral peak against Python and known synthetic signals. Record runtime and dependency complexity under comparable conditions; distinguish library functionality from native runtime compatibility. Evaluate whether Python remains useful for musicology or analysis. No production framework or full duplicate pipeline. Bun availability is a routine initial preflight; authorized portable user-local provisioning is fallback. If unavailable, continue independent audio experiments and report AC-12 blocked.
+Prefer Bun as candidate orchestration runtime. Investigate documented APIs: Bun.spawn for native CLI execution; @tonejs/midi for MIDI authoring; wavefile or equivalent for PCM WAV; fft.js or equivalent for FFT; tonal for music theory if useful. Upstream documentation establishes CLI orchestration, MIDI read/write, PCM WAV and FFT APIs; MIT licenses documented for the four candidate libraries. @tonejs/midi 2.0.28 has an old publication date; assess maintenance risk. Bun compatibility is untested. Prefer FFmpeg astats/ebur128 for established metrics rather than duplicating DSP; tonal is optional and its AGPL site code is excluded. Csound/SC/FluidSynth are retained because local rendering is observed; Faust and SDT deferred due to extra integration scope. Use the provisioned MuseScore General v0.2 for research with full acknowledgements/license accompanying derived packages; commercial release rights remain subject to AC-09. These are recommendations, not mandatory library dependencies. Compare a representative existing synthesis and MIDI render through Bun against Python on the same fixtures, pinned tools and settings. Exercise paths with spaces, nonzero exits, stderr and output integrity. Compare MIDI timing, tempo, channels and notes; compare per-channel peak/RMS, sample counts and spectral peak against Python and known synthetic signals. Record runtime and dependency complexity under comparable conditions; distinguish library functionality from native runtime compatibility. Evaluate whether Python remains useful for musicology or analysis. No production framework or full duplicate pipeline. Bun availability is a routine initial preflight; authorized portable user-local provisioning is fallback. If unavailable, continue independent audio experiments and report AC-12 blocked.
 
 ## Execution obligation ledger
 
@@ -65,6 +65,10 @@ Intended locus: owner's Windows 11 local executor. GitHub access verified by pla
 ## Documentation
 
 Record durable evidence and limitations in a dated research report under docs/research, link from milestone, and recommend next architecture without implementing it. Update project authority only for accepted decisions during planner review.
+
+## Planner research reconciliation (A2)
+
+Documentation evidence reviewed 2026-12-25; durable provenance in docs/research/2026-12-25-audio-technology.md. Remaining uncertainty is executable compatibility, comparative authoring quality and exact asset provenance, not missing product intent. No permanent stack decision. Local preflight and authorized portable Bun fallback establish credible execution route. Human acceptance is owner-only; implementer returns listening evidence for review, with AC-11 pending until owner disposition. No network isolation.
 
 ## Completion note
 
