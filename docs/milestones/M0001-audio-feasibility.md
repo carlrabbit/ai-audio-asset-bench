@@ -1,7 +1,7 @@
 # Milestone — Audio authoring feasibility and technology selection
 
 **ID:** M0001
-**State:** ready
+**State:** draft
 **Type:** investigation
 
 ## Implementation responsibility
