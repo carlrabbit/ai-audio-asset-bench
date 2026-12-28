@@ -1,0 +1,237 @@
+{
+ "calm_flute": {
+  "frames": 2560000,
+  "seconds": 53.3333,
+  "channels": 2,
+  "peak_dbfs": [
+   -14.65,
+   -14.56
+  ],
+  "rms_dbfs": [
+   -24.85,
+   -24.81
+  ],
+  "dc_offset": [
+   -6.4e-05,
+   -6.4e-05
+  ],
+  "clip_runs": [
+   0,
+   0
+  ],
+  "flat_top_runs": [
+   0,
+   0
+  ],
+  "leading_silence_s": 0.0004,
+  "trailing_silence_s": 0.0004,
+  "internal_silences": [],
+  "click_times_s": [],
+  "onsets": 117,
+  "centroid_hz": 995.8,
+  "peak_hz": 741.6,
+  "band_energy": {
+   "below_200": 0.0002,
+   "200_2k": 0.9706,
+   "2k_8k": 0.0292,
+   "above_8k": 0.0
+  },
+  "integrated_lufs": -21.3,
+  "true_peak_dbfs": -14.5,
+  "stereo_correlation": 0.987,
+  "loop": {
+   "boundary_step_ratio": 0.002,
+   "seam_level_change_db": 31.57,
+   "seam_level_change_percentile": 100.0,
+   "seam_click": false
+  }
+ },
+ "calm_piano": {
+  "frames": 2560000,
+  "seconds": 53.3333,
+  "channels": 2,
+  "peak_dbfs": [
+   -21.62,
+   -21.58
+  ],
+  "rms_dbfs": [
+   -36.73,
+   -36.66
+  ],
+  "dc_offset": [
+   -5e-06,
+   -6e-06
+  ],
+  "clip_runs": [
+   0,
+   0
+  ],
+  "flat_top_runs": [
+   0,
+   0
+  ],
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [],
+  "click_times_s": [],
+  "onsets": 128,
+  "centroid_hz": 411.8,
+  "peak_hz": 587.1,
+  "band_energy": {
+   "below_200": 0.1524,
+   "200_2k": 0.847,
+   "2k_8k": 0.0006,
+   "above_8k": 0.0
+  },
+  "integrated_lufs": -34.4,
+  "true_peak_dbfs": -21.6,
+  "stereo_correlation": 0.433,
+  "loop": {
+   "boundary_step_ratio": 0.282,
+   "seam_level_change_db": 6.49,
+   "seam_level_change_percentile": 97.7,
+   "seam_click": false
+  }
+ },
+ "calm_strings": {
+  "frames": 2560000,
+  "seconds": 53.3333,
+  "channels": 2,
+  "peak_dbfs": [
+   -20.26,
+   -19.44
+  ],
+  "rms_dbfs": [
+   -33.83,
+   -33.63
+  ],
+  "dc_offset": [
+   0.000923,
+   0.000716
+  ],
+  "clip_runs": [
+   0,
+   0
+  ],
+  "flat_top_runs": [
+   0,
+   0
+  ],
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [],
+  "click_times_s": [],
+  "onsets": 863,
+  "centroid_hz": 778.6,
+  "peak_hz": 363.81,
+  "band_energy": {
+   "below_200": 0.0139,
+   "200_2k": 0.9259,
+   "2k_8k": 0.0602,
+   "above_8k": 0.0
+  },
+  "integrated_lufs": -30.7,
+  "true_peak_dbfs": -19.4,
+  "stereo_correlation": 0.062,
+  "loop": {
+   "boundary_step_ratio": 0.358,
+   "seam_level_change_db": 1.33,
+   "seam_level_change_percentile": 75.3,
+   "seam_click": false
+  }
+ },
+ "calm_cello": {
+  "frames": 2560000,
+  "seconds": 53.3333,
+  "channels": 2,
+  "peak_dbfs": [
+   -20.2,
+   -20.28
+  ],
+  "rms_dbfs": [
+   -30.11,
+   -30.33
+  ],
+  "dc_offset": [
+   -2.9e-05,
+   -2.9e-05
+  ],
+  "clip_runs": [
+   0,
+   0
+  ],
+  "flat_top_runs": [
+   0,
+   0
+  ],
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [],
+  "click_times_s": [],
+  "onsets": 792,
+  "centroid_hz": 220.6,
+  "peak_hz": 186.13,
+  "band_energy": {
+   "below_200": 0.6834,
+   "200_2k": 0.3157,
+   "2k_8k": 0.0009,
+   "above_8k": 0.0
+  },
+  "integrated_lufs": -28.2,
+  "true_peak_dbfs": -20.2,
+  "stereo_correlation": 0.987,
+  "loop": {
+   "boundary_step_ratio": 0.193,
+   "seam_level_change_db": 1.87,
+   "seam_level_change_percentile": 92.9,
+   "seam_click": false
+  }
+ },
+ "calm_mix": {
+  "frames": 2560000,
+  "seconds": 53.3333,
+  "channels": 2,
+  "peak_dbfs": [
+   -10.91,
+   -10.82
+  ],
+  "rms_dbfs": [
+   -23.08,
+   -23.09
+  ],
+  "dc_offset": [
+   0.000825,
+   0.000618
+  ],
+  "clip_runs": [
+   0,
+   0
+  ],
+  "flat_top_runs": [
+   0,
+   0
+  ],
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [],
+  "click_times_s": [],
+  "onsets": 762,
+  "centroid_hz": 798.0,
+  "peak_hz": 741.6,
+  "band_energy": {
+   "below_200": 0.1416,
+   "200_2k": 0.8335,
+   "2k_8k": 0.0248,
+   "above_8k": 0.0
+  },
+  "integrated_lufs": -20.0,
+  "true_peak_dbfs": -10.8,
+  "stereo_correlation": 0.883,
+  "loop": {
+   "boundary_step_ratio": 0.109,
+   "seam_level_change_db": 1.4,
+   "seam_level_change_percentile": 88.8,
+   "seam_click": false
+  }
+ }
+}

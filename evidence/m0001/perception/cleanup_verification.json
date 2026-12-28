@@ -1,0 +1,34 @@
+{
+ "note": "Comparison of external_state.py snapshots taken before provisioning and after cleanup.",
+ "perception_directory_present": false,
+ "compared": {
+  "bash": {
+   "hf_cache": "unchanged",
+   "torch_cache": "unchanged",
+   "uv_cache": "unchanged",
+   "uv_data": "unchanged",
+   "local_bin": "unchanged",
+   "python_registry": "unchanged",
+   "user_path": "unchanged",
+   "machine_path": "unchanged",
+   "m0001_venv": "unchanged",
+   "m0001_python": "unchanged",
+   "m0001_uv_cache": "unchanged",
+   "tools_top": "unchanged"
+  },
+  "pwsh": {
+   "hf_cache": "unchanged",
+   "torch_cache": "unchanged",
+   "uv_cache": "unchanged",
+   "uv_data": "unchanged",
+   "local_bin": "unchanged",
+   "python_registry": "unchanged",
+   "user_path": "unchanged",
+   "machine_path": "unchanged",
+   "m0001_venv": "unchanged",
+   "m0001_python": "unchanged",
+   "m0001_uv_cache": "unchanged",
+   "tools_top": "unchanged"
+  }
+ }
+}

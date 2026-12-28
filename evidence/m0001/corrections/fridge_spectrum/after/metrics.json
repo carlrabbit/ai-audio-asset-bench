@@ -1,0 +1,50 @@
+{
+ "fridge_loop": {
+  "frames": 384000,
+  "seconds": 8.0,
+  "channels": 2,
+  "peak_dbfs": [
+   -15.22,
+   -15.77
+  ],
+  "rms_dbfs": [
+   -26.82,
+   -27.19
+  ],
+  "dc_offset": [
+   -5e-06,
+   -8e-06
+  ],
+  "clip_runs": [
+   0,
+   0
+  ],
+  "flat_top_runs": [
+   0,
+   0
+  ],
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [],
+  "click_times_s": [],
+  "onsets": 195,
+  "centroid_hz": 138.5,
+  "peak_hz": 100.0,
+  "band_energy": {
+   "below_200": 0.7973,
+   "200_2k": 0.2013,
+   "2k_8k": 0.0013,
+   "above_8k": 0.0001
+  },
+  "integrated_lufs": -26.0,
+  "true_peak_dbfs": -15.2,
+  "stereo_correlation": 0.986,
+  "loop": {
+   "boundary_step_ratio": 0.221,
+   "seam_level_change_db": 0.3,
+   "seam_level_change_percentile": 1.9,
+   "seam_click": false,
+   "seam_curvature_ratio": 0.86
+  }
+ }
+}
