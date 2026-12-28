@@ -1,7 +1,7 @@
 # Milestone — Audio authoring feasibility and technology selection
 
 **ID:** M0001
-**State:** implementing
+**State:** complete
 **Type:** investigation
 
 ## Implementation responsibility
@@ -92,4 +92,4 @@ Execution responsibility: implementer owns specialist preparation, inquiry desig
 
 ## Completion note
 
-Not complete; A3 accepted 2026-12-28; A4 executed, AC-16 awaiting owner listening ([A4 findings](../research/2026-12-28-m0001-clap-authoring.md), [listening package](../../listening/m0001-a4/ACCEPTANCE.md)) ([perception findings](../research/2026-12-28-m0001-perception.md)). 2026-12-25: implementation delivered for planner and human review. AC-01–AC-10 and AC-12 have evidence; AC-11 has owner feedback recorded in [ACCEPTANCE.md](../../listening/m0001/ACCEPTANCE.md). Report: [M0001 findings](../research/2026-12-25-m0001-findings.md).
+Completed 2026-12-28. Planner accepts AC-01–18; owner accepted both wooden footstep voicings, optional creaking step and flying drone. Refrigerator needs work but is a secondary probe, not a blocker. Owner agreed feasibility is complete and authorized closure. See [A4 acceptance](../../listening/m0001-a4/ACCEPTANCE.md), [A4 findings](../research/2026-12-28-m0001-clap-authoring.md) and execution ledger. Accepted direction promoted into SPECS and ENGINEERING. No production architecture selected. Historical research harness limitations remain documented; no independent planner Windows rerun.

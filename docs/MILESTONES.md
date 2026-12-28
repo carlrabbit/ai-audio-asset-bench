@@ -1,3 +1,3 @@
 # Milestones
 
-- [M0001 — Audio authoring feasibility](milestones/M0001-audio-feasibility.md): implementing; owner listening review recorded; A3 accepted; A4 executed, wooden footsteps awaiting owner listening; exploration continues.
+- [M0001 — Audio authoring feasibility](milestones/M0001-audio-feasibility.md): complete (2026-12-28); all effective obligations accepted, technology and authoring direction established. Refrigerator artistic limitation retained; production architecture not implemented.

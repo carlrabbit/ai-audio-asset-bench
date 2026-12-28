@@ -86,3 +86,7 @@ Do not adopt CLAP permanently yet: decide after the verdicts. If voicing A or B 
 All new audio is synthesized from repository sources (Csound 6.18.1); no recordings or samples. CLAP `laion/clap-htsat-unfused` at the A3 revision, Apache-2.0, same locked packages ([models.json](../../evidence/m0001/a4/models.json)). 
 
 The reprovisioned `.tools/audio-perception/` directory (CLAP only) was removed with `cleanup.ps1` and verified absent. Twelve external locations compare unchanged from Git Bash and PowerShell views ([cleanup_verification.json](../../evidence/m0001/a4/cleanup_verification.json); size and file counts, not content hashes). The worker was stopped before removal. Residue outside the repository: the agent session's scratch and task-output files, including two downloaded papers; Windows-level traces were not examined.
+
+## Owner and planner disposition (2026-12-28)
+
+Owner accepted both wooden footstep voicings, optional creaking step and flying drone as convincing. Refrigerator needs work; owner notes appliance sounds vary with installation, including wooden enclosures. No separate walk/single-step preference supplied. AC-16 accepted. CLAP selected as optional contextual investigation capability, not a quality gate or mandatory dependency. No fixed three-round limit adopted. Reference library deferred. Feasibility complete; generalization and production economics remain unverified. Planner did not independently listen or rerun Windows experiments.
