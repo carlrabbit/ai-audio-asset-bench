@@ -3,7 +3,7 @@
 Only data files are fetched (weights, configs, tokenizer files, four card example
 clips). No repository code is downloaded or executed.
 """
-import hashlib, json, os, sys
+import argparse, hashlib, json, os, sys
 from pathlib import Path
 
 from huggingface_hub import HfApi, snapshot_download
@@ -35,8 +35,16 @@ def sha256(path):
     return h.hexdigest()
 
 
+args = argparse.ArgumentParser()
+args.add_argument("--only", choices=sorted(MODELS), action="append", help="fetch a subset (default: all)")
+args.add_argument("--record", type=Path, default=OUT, help="provenance file to write")
+args = args.parse_args()
+OUT = args.record
+
 record = {}
 for key, (repo_id, revision, patterns) in MODELS.items():
+    if args.only and key not in args.only:
+        continue
     info = HfApi().model_info(repo_id, revision=revision, files_metadata=True)
     local = Path(snapshot_download(repo_id, revision=revision, allow_patterns=patterns,
                                    local_dir=ROOT / "models" / key))

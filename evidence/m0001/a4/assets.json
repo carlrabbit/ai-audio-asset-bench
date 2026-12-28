@@ -1,0 +1,1128 @@
+{
+ "repeat_render_identical": {
+  "drone_loop_a4": true,
+  "fridge_loop_a4": true,
+  "walk_a": true,
+  "walk_b": true,
+  "walk_original": true,
+  "wood_a_1": true,
+  "wood_a_2": true,
+  "wood_a_3": true,
+  "wood_a_4": true,
+  "wood_a_5": true,
+  "wood_a_creak": true,
+  "wood_b_1": true,
+  "wood_b_2": true,
+  "wood_b_3": true,
+  "wood_b_4": true,
+  "wood_b_5": true
+ },
+ "all_identical": true,
+ "takes": {
+  "candidates": [
+   101,
+   202,
+   303,
+   404,
+   505,
+   606,
+   707,
+   808,
+   909,
+   1010,
+   1111,
+   1212
+  ],
+  "kept": {
+   "a": [
+    101,
+    202,
+    505,
+    606,
+    707
+   ],
+   "b": [
+    101,
+    202,
+    505,
+    606,
+    1111
+   ]
+  },
+  "rule": "5 nearest median spectral centroid; level limited to median +/- 1.5 dB; creak reuses A take 1"
+ },
+ "parameters": {
+  "wood_a": {
+   "T60": 0.045,
+   "SLOPE": 0.75,
+   "TILT": -0.15,
+   "FLOOR": 0.8,
+   "TICK": 1.5,
+   "HARD": 4500,
+   "SCUFF": 0.3,
+   "ROOM": 0.08
+  },
+  "wood_b": {
+   "T60": 0.038,
+   "ROOM": 0.08,
+   "SCUFF": 0.25
+  },
+  "fridge": {
+   "HUM": 1.5,
+   "BUZZ": 2.0,
+   "AIR": 1.2,
+   "GURGLE": 2.0,
+   "LOW": 0.35
+  },
+  "drone": {
+   "WOBBLE": 0.035,
+   "BRIGHT": 4500,
+   "WHINE": 1.0,
+   "WASH": 3.0,
+   "BLADE": 1.0
+  }
+ },
+ "checks": {
+  "drone_loop_a4": {
+   "frames": 768000,
+   "pcm_sha256": "09065d0f6a9f20f568c040255626c8cabc4da787664e0aafe3aa327c8d5bdb16",
+   "seconds": 16.0,
+   "channels": 2,
+   "peak_dbfs": [
+    -12.7,
+    -12.78
+   ],
+   "rms_dbfs": [
+    -27.65,
+    -27.63
+   ],
+   "dc_offset": [
+    -0.0,
+    -0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.0,
+   "trailing_silence_s": 0.0,
+   "internal_silences": [],
+   "click_times_s": [],
+   "onsets": 265,
+   "centroid_hz": 554.0,
+   "peak_hz": 193.06,
+   "band_energy": {
+    "below_200": 0.3575,
+    "200_2k": 0.5903,
+    "2k_8k": 0.0493,
+    "above_8k": 0.0028
+   },
+   "integrated_lufs": -25.0,
+   "true_peak_dbfs": -13.0,
+   "stereo_correlation": 0.884,
+   "loop": {
+    "boundary_step_ratio": 0.288,
+    "seam_level_change_db": 0.57,
+    "seam_level_change_percentile": 24.5,
+    "seam_click": false,
+    "seam_curvature_ratio": 1.13
+   }
+  },
+  "fridge_loop_a4": {
+   "frames": 384000,
+   "pcm_sha256": "f91bcf7b6910719a12bbcba2a8a3a4aaa5084806365d85694e5693d5b252b118",
+   "seconds": 8.0,
+   "channels": 2,
+   "peak_dbfs": [
+    -16.01,
+    -16.35
+   ],
+   "rms_dbfs": [
+    -26.58,
+    -26.93
+   ],
+   "dc_offset": [
+    -2.2e-05,
+    -2.3e-05
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.0,
+   "trailing_silence_s": 0.0,
+   "internal_silences": [],
+   "click_times_s": [],
+   "onsets": 160,
+   "centroid_hz": 202.1,
+   "peak_hz": 200.0,
+   "band_energy": {
+    "below_200": 0.4158,
+    "200_2k": 0.5828,
+    "2k_8k": 0.0013,
+    "above_8k": 0.0
+   },
+   "integrated_lufs": -25.0,
+   "true_peak_dbfs": -16.0,
+   "stereo_correlation": 0.998,
+   "loop": {
+    "boundary_step_ratio": 0.247,
+    "seam_level_change_db": 0.67,
+    "seam_level_change_percentile": 18.9,
+    "seam_click": false,
+    "seam_curvature_ratio": 0.74
+   }
+  },
+  "walk_a": {
+   "frames": 263035,
+   "pcm_sha256": "4ae4ce22e08ecb8bf513203cff48f47c9eb2aeb958ae886d9e45c00c791d7ead",
+   "seconds": 5.4799,
+   "channels": 2,
+   "peak_dbfs": [
+    -3.8,
+    -3.8
+   ],
+   "rms_dbfs": [
+    -32.14,
+    -32.16
+   ],
+   "dc_offset": [
+    -0.0,
+    -0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.1185,
+   "trailing_silence_s": 0.2065,
+   "internal_silences": [
+    [
+     0.25,
+     0.42
+    ],
+    [
+     0.82,
+     0.4
+    ],
+    [
+     1.35,
+     0.42
+    ],
+    [
+     1.91,
+     0.43
+    ],
+    [
+     2.49,
+     0.41
+    ],
+    [
+     3.04,
+     0.43
+    ],
+    [
+     3.61,
+     0.43
+    ],
+    [
+     4.19,
+     0.38
+    ],
+    [
+     4.72,
+     0.4
+    ]
+   ],
+   "click_times_s": [
+    0.1187,
+    0.1201,
+    0.677,
+    1.2244,
+    1.7772,
+    2.3434,
+    2.9071,
+    3.4761,
+    4.0429,
+    4.5736,
+    5.129,
+    5.13
+   ],
+   "onsets": 12,
+   "centroid_hz": 349.4,
+   "peak_hz": 154.93,
+   "band_energy": {
+    "below_200": 0.5808,
+    "200_2k": 0.4007,
+    "2k_8k": 0.0172,
+    "above_8k": 0.0013
+   },
+   "integrated_lufs": -29.0,
+   "true_peak_dbfs": -3.8,
+   "stereo_correlation": 0.99
+  },
+  "walk_b": {
+   "frames": 263273,
+   "pcm_sha256": "9902c0b5bf3cde5bfa899047580d9684291f7de8d3e9949242c8f6ab7c3e732b",
+   "seconds": 5.4849,
+   "channels": 2,
+   "peak_dbfs": [
+    -5.41,
+    -5.41
+   ],
+   "rms_dbfs": [
+    -31.58,
+    -31.52
+   ],
+   "dc_offset": [
+    -0.0,
+    -0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.1185,
+   "trailing_silence_s": 0.211,
+   "internal_silences": [
+    [
+     0.28,
+     0.39
+    ],
+    [
+     0.82,
+     0.4
+    ],
+    [
+     1.35,
+     0.42
+    ],
+    [
+     1.94,
+     0.4
+    ],
+    [
+     2.49,
+     0.41
+    ],
+    [
+     3.07,
+     0.4
+    ],
+    [
+     3.61,
+     0.43
+    ],
+    [
+     4.18,
+     0.39
+    ],
+    [
+     4.72,
+     0.4
+    ]
+   ],
+   "click_times_s": [],
+   "onsets": 18,
+   "centroid_hz": 231.3,
+   "peak_hz": 100.82,
+   "band_energy": {
+    "below_200": 0.7129,
+    "200_2k": 0.2798,
+    "2k_8k": 0.0067,
+    "above_8k": 0.0006
+   },
+   "integrated_lufs": -29.0,
+   "true_peak_dbfs": -5.4,
+   "stereo_correlation": 0.991
+  },
+  "walk_original": {
+   "frames": 268794,
+   "pcm_sha256": "fbeb17737ae406ba8185debc77986c188e95be877b1f36ce19254aac579d6e3d",
+   "seconds": 5.5999,
+   "channels": 2,
+   "peak_dbfs": [
+    -9.4,
+    -9.44
+   ],
+   "rms_dbfs": [
+    -31.56,
+    -31.46
+   ],
+   "dc_offset": [
+    -0.0,
+    -0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.1184,
+   "trailing_silence_s": 0.2714,
+   "internal_silences": [
+    [
+     0.3,
+     0.37
+    ],
+    [
+     0.88,
+     0.34
+    ],
+    [
+     1.4,
+     0.37
+    ],
+    [
+     1.97,
+     0.37
+    ],
+    [
+     2.55,
+     0.35
+    ],
+    [
+     3.09,
+     0.38
+    ],
+    [
+     3.67,
+     0.37
+    ],
+    [
+     4.24,
+     0.33
+    ],
+    [
+     4.78,
+     0.34
+    ]
+   ],
+   "click_times_s": [
+    0.1185,
+    0.1265,
+    0.2046,
+    0.6768,
+    0.7043,
+    0.7626,
+    1.2239,
+    1.2319,
+    1.31,
+    1.7772,
+    1.7865,
+    1.863,
+    2.3433,
+    2.3708,
+    2.429,
+    2.907,
+    2.9149,
+    2.9931,
+    3.044,
+    3.4758
+   ],
+   "onsets": 23,
+   "centroid_hz": 229.6,
+   "peak_hz": 107.68,
+   "band_energy": {
+    "below_200": 0.7122,
+    "200_2k": 0.2745,
+    "2k_8k": 0.013,
+    "above_8k": 0.0003
+   },
+   "integrated_lufs": -29.0,
+   "true_peak_dbfs": -9.4,
+   "stereo_correlation": 1.0
+  },
+  "wood_a_1": {
+   "frames": 7983,
+   "pcm_sha256": "6b74db178d6d213bc15c778f2fc0e6cc1528fc3018ad2de5b5c9f6a13cbd1f01",
+   "seconds": 0.1663,
+   "channels": 2,
+   "peak_dbfs": [
+    -4.0,
+    -4.0
+   ],
+   "rms_dbfs": [
+    -26.39,
+    -26.36
+   ],
+   "dc_offset": [
+    1e-06,
+    2e-06
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.005,
+   "trailing_silence_s": 0.011,
+   "internal_silences": [],
+   "click_times_s": [
+    0.0053
+   ],
+   "onsets": 3,
+   "centroid_hz": 345.1,
+   "peak_hz": 96.2,
+   "band_energy": {
+    "below_200": 0.5686,
+    "200_2k": 0.4124,
+    "2k_8k": 0.0186,
+    "above_8k": 0.0004
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -4.0,
+   "stereo_correlation": 0.992,
+   "decay_40db_s": 0.14,
+   "end_level_db": -37.27,
+   "spectral": {
+    "dur_s": 0.1663125,
+    "bands_%": [
+     34.2,
+     53.6,
+     10.4,
+     1.8,
+     0.1
+    ],
+    "centroid_hz": 345,
+    "flatness": 0.031,
+    "crest_db": 22,
+    "t20_ms": 112,
+    "t40_low_ms": 121,
+    "t40_high_ms": 129
+   }
+  },
+  "wood_a_2": {
+   "frames": 8132,
+   "pcm_sha256": "289591f6f496f841136fcd599d5a9e36dc9403cbef81c80d48a896a173da3839",
+   "seconds": 0.1694,
+   "channels": 2,
+   "peak_dbfs": [
+    -8.27,
+    -8.27
+   ],
+   "rms_dbfs": [
+    -29.1,
+    -29.11
+   ],
+   "dc_offset": [
+    -0.0,
+    -0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.0051,
+   "trailing_silence_s": 0.0178,
+   "internal_silences": [],
+   "click_times_s": [
+    0.0059
+   ],
+   "onsets": 3,
+   "centroid_hz": 416.2,
+   "peak_hz": 177.08,
+   "band_energy": {
+    "below_200": 0.4685,
+    "200_2k": 0.4909,
+    "2k_8k": 0.0387,
+    "above_8k": 0.0019
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -8.2,
+   "stereo_correlation": 0.991,
+   "decay_40db_s": 0.15,
+   "end_level_db": -31.75,
+   "spectral": {
+    "dur_s": 0.16941666666666666,
+    "bands_%": [
+     27.8,
+     57.4,
+     10.8,
+     3.8,
+     0.3
+    ],
+    "centroid_hz": 417,
+    "flatness": 0.058,
+    "crest_db": 21,
+    "t20_ms": 112,
+    "t40_low_ms": 141,
+    "t40_high_ms": 117
+   }
+  },
+  "wood_a_3": {
+   "frames": 7864,
+   "pcm_sha256": "dcc841f922a5d9da9c412a0aef9f91fd74eaa4922230acd3f2ba78179bc3ae57",
+   "seconds": 0.1638,
+   "channels": 2,
+   "peak_dbfs": [
+    -6.1,
+    -6.1
+   ],
+   "rms_dbfs": [
+    -27.6,
+    -27.62
+   ],
+   "dc_offset": [
+    0.0,
+    0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.005,
+   "trailing_silence_s": 0.0139,
+   "internal_silences": [],
+   "click_times_s": [
+    0.0054
+   ],
+   "onsets": 3,
+   "centroid_hz": 310.6,
+   "peak_hz": 122.08,
+   "band_energy": {
+    "below_200": 0.5773,
+    "200_2k": 0.4116,
+    "2k_8k": 0.0103,
+    "above_8k": 0.0007
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -6.1,
+   "stereo_correlation": 0.99,
+   "decay_40db_s": 0.15,
+   "end_level_db": -31.68,
+   "spectral": {
+    "dur_s": 0.16383333333333333,
+    "bands_%": [
+     36.3,
+     44.3,
+     18.2,
+     1.0,
+     0.1
+    ],
+    "centroid_hz": 311,
+    "flatness": 0.029,
+    "crest_db": 22,
+    "t20_ms": 103,
+    "t40_low_ms": 132,
+    "t40_high_ms": 123
+   }
+  },
+  "wood_a_4": {
+   "frames": 7229,
+   "pcm_sha256": "af828e53f91e25403823b8bed532eb8c963b0a7df7c3efd605fe4ba73184f1e6",
+   "seconds": 0.1506,
+   "channels": 2,
+   "peak_dbfs": [
+    -5.39,
+    -5.39
+   ],
+   "rms_dbfs": [
+    -26.92,
+    -26.89
+   ],
+   "dc_offset": [
+    -1e-06,
+    -2e-06
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.005,
+   "trailing_silence_s": 0.0148,
+   "internal_silences": [],
+   "click_times_s": [
+    0.0055
+   ],
+   "onsets": 3,
+   "centroid_hz": 366.6,
+   "peak_hz": 92.96,
+   "band_energy": {
+    "below_200": 0.5871,
+    "200_2k": 0.3912,
+    "2k_8k": 0.0209,
+    "above_8k": 0.0008
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -5.4,
+   "stereo_correlation": 0.99,
+   "decay_40db_s": 0.12,
+   "end_level_db": -43.68,
+   "spectral": {
+    "dur_s": 0.15060416666666668,
+    "bands_%": [
+     39.5,
+     37.8,
+     20.4,
+     2.0,
+     0.2
+    ],
+    "centroid_hz": 367,
+    "flatness": 0.043,
+    "crest_db": 22,
+    "t20_ms": 96,
+    "t40_low_ms": 106,
+    "t40_high_ms": 120
+   }
+  },
+  "wood_a_5": {
+   "frames": 7525,
+   "pcm_sha256": "56b468656fbaaa1ee3be6cf9af46935164d82aaec38c9d73ec3dc67cda20e954",
+   "seconds": 0.1568,
+   "channels": 2,
+   "peak_dbfs": [
+    -8.48,
+    -8.48
+   ],
+   "rms_dbfs": [
+    -28.36,
+    -28.44
+   ],
+   "dc_offset": [
+    -0.0,
+    -0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.005,
+   "trailing_silence_s": 0.022,
+   "internal_silences": [],
+   "click_times_s": [
+    0.0052
+   ],
+   "onsets": 3,
+   "centroid_hz": 359.0,
+   "peak_hz": 133.95,
+   "band_energy": {
+    "below_200": 0.6486,
+    "200_2k": 0.335,
+    "2k_8k": 0.0138,
+    "above_8k": 0.0026
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -8.4,
+   "stereo_correlation": 0.99,
+   "decay_40db_s": 0.14,
+   "end_level_db": -40.46,
+   "spectral": {
+    "dur_s": 0.15677083333333333,
+    "bands_%": [
+     38.8,
+     44.3,
+     15.2,
+     1.2,
+     0.5
+    ],
+    "centroid_hz": 359,
+    "flatness": 0.045,
+    "crest_db": 20,
+    "t20_ms": 94,
+    "t40_low_ms": 111,
+    "t40_high_ms": 109
+   }
+  },
+  "wood_a_creak": {
+   "frames": 12028,
+   "pcm_sha256": "00c3892d8fdd2cc5b035accc6e7feaac189105c06ab8a0d70ad1945b6ebdf7d0",
+   "seconds": 0.2506,
+   "channels": 2,
+   "peak_dbfs": [
+    -4.0,
+    -4.0
+   ],
+   "rms_dbfs": [
+    -28.16,
+    -28.13
+   ],
+   "dc_offset": [
+    0.0,
+    0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.005,
+   "trailing_silence_s": 0.0139,
+   "internal_silences": [],
+   "click_times_s": [
+    0.0053
+   ],
+   "onsets": 4,
+   "centroid_hz": 347.1,
+   "peak_hz": 95.78,
+   "band_energy": {
+    "below_200": 0.5676,
+    "200_2k": 0.4133,
+    "2k_8k": 0.0187,
+    "above_8k": 0.0004
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -4.0,
+   "stereo_correlation": 0.992,
+   "decay_40db_s": 0.22,
+   "end_level_db": -41.11,
+   "spectral": {
+    "dur_s": 0.2505833333333333,
+    "bands_%": [
+     35.4,
+     52.2,
+     10.5,
+     1.8,
+     0.1
+    ],
+    "centroid_hz": 347,
+    "flatness": 0.032,
+    "crest_db": 24,
+    "t20_ms": 112,
+    "t40_low_ms": 195,
+    "t40_high_ms": 224
+   }
+  },
+  "wood_b_1": {
+   "frames": 8142,
+   "pcm_sha256": "08fba8cf4bbe54d00ffda25d22ca489917aa988689e90c065ce5d42748bf4b41",
+   "seconds": 0.1696,
+   "channels": 2,
+   "peak_dbfs": [
+    -4.0,
+    -4.0
+   ],
+   "rms_dbfs": [
+    -24.85,
+    -24.79
+   ],
+   "dc_offset": [
+    0.0,
+    0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.0051,
+   "trailing_silence_s": 0.014,
+   "internal_silences": [],
+   "click_times_s": [],
+   "onsets": 3,
+   "centroid_hz": 219.0,
+   "peak_hz": 94.33,
+   "band_energy": {
+    "below_200": 0.682,
+    "200_2k": 0.3148,
+    "2k_8k": 0.003,
+    "above_8k": 0.0002
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -4.0,
+   "stereo_correlation": 0.991,
+   "decay_40db_s": 0.14,
+   "end_level_db": -36.36,
+   "spectral": {
+    "dur_s": 0.169625,
+    "bands_%": [
+     45.9,
+     49.1,
+     4.6,
+     0.3,
+     0.0
+    ],
+    "centroid_hz": 219,
+    "flatness": 0.012,
+    "crest_db": 21,
+    "t20_ms": 111,
+    "t40_low_ms": 123,
+    "t40_high_ms": 140
+   }
+  },
+  "wood_b_2": {
+   "frames": 8163,
+   "pcm_sha256": "3c7cdf1663d6444f1c7d8ce2f130b822db878f8a896f72b1f401f2751896f466",
+   "seconds": 0.1701,
+   "channels": 2,
+   "peak_dbfs": [
+    -7.48,
+    -7.48
+   ],
+   "rms_dbfs": [
+    -27.04,
+    -27.03
+   ],
+   "dc_offset": [
+    -0.0,
+    -0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.0051,
+   "trailing_silence_s": 0.0114,
+   "internal_silences": [],
+   "click_times_s": [],
+   "onsets": 3,
+   "centroid_hz": 258.0,
+   "peak_hz": 176.41,
+   "band_energy": {
+    "below_200": 0.6107,
+    "200_2k": 0.3785,
+    "2k_8k": 0.01,
+    "above_8k": 0.0008
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -7.5,
+   "stereo_correlation": 0.991,
+   "decay_40db_s": 0.16,
+   "end_level_db": -34.81,
+   "spectral": {
+    "dur_s": 0.1700625,
+    "bands_%": [
+     36.5,
+     58.4,
+     4.0,
+     0.9,
+     0.1
+    ],
+    "centroid_hz": 258,
+    "flatness": 0.024,
+    "crest_db": 20,
+    "t20_ms": 112,
+    "t40_low_ms": 129,
+    "t40_high_ms": 124
+   }
+  },
+  "wood_b_3": {
+   "frames": 7953,
+   "pcm_sha256": "0471f2b9d2c505ec2fc6359ca6f5630f5aa857859f4050190206ae5eb2341595",
+   "seconds": 0.1657,
+   "channels": 2,
+   "peak_dbfs": [
+    -7.02,
+    -7.02
+   ],
+   "rms_dbfs": [
+    -25.54,
+    -25.53
+   ],
+   "dc_offset": [
+    0.0,
+    0.0
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.0051,
+   "trailing_silence_s": 0.015,
+   "internal_silences": [],
+   "click_times_s": [],
+   "onsets": 2,
+   "centroid_hz": 219.5,
+   "peak_hz": 102.6,
+   "band_energy": {
+    "below_200": 0.7156,
+    "200_2k": 0.2802,
+    "2k_8k": 0.0039,
+    "above_8k": 0.0004
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -7.0,
+   "stereo_correlation": 0.99,
+   "decay_40db_s": 0.15,
+   "end_level_db": -30.42,
+   "spectral": {
+    "dur_s": 0.1656875,
+    "bands_%": [
+     48.3,
+     43.2,
+     8.1,
+     0.3,
+     0.1
+    ],
+    "centroid_hz": 220,
+    "flatness": 0.013,
+    "crest_db": 19,
+    "t20_ms": 106,
+    "t40_low_ms": 132,
+    "t40_high_ms": 55
+   }
+  },
+  "wood_b_4": {
+   "frames": 7290,
+   "pcm_sha256": "0d57b5a2b087682a411f9cc3bbf23e79a65286eca3959d4bcb8345cd6b3d275b",
+   "seconds": 0.1519,
+   "channels": 2,
+   "peak_dbfs": [
+    -5.89,
+    -5.89
+   ],
+   "rms_dbfs": [
+    -25.11,
+    -25.05
+   ],
+   "dc_offset": [
+    -1e-06,
+    -3e-06
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.0051,
+   "trailing_silence_s": 0.0159,
+   "internal_silences": [],
+   "click_times_s": [],
+   "onsets": 3,
+   "centroid_hz": 215.0,
+   "peak_hz": 85.6,
+   "band_energy": {
+    "below_200": 0.7317,
+    "200_2k": 0.2619,
+    "2k_8k": 0.0063,
+    "above_8k": 0.0002
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -5.9,
+   "stereo_correlation": 0.991,
+   "decay_40db_s": 0.12,
+   "end_level_db": -44.26,
+   "spectral": {
+    "dur_s": 0.151875,
+    "bands_%": [
+     52.7,
+     38.7,
+     7.9,
+     0.6,
+     0.0
+    ],
+    "centroid_hz": 215,
+    "flatness": 0.014,
+    "crest_db": 19,
+    "t20_ms": 95,
+    "t40_low_ms": 107,
+    "t40_high_ms": 126
+   }
+  },
+  "wood_b_5": {
+   "frames": 9004,
+   "pcm_sha256": "1d64c739936d1b19e0041e2d16f7fec39cd00969045888f1080e361e49aa5f5a",
+   "seconds": 0.1876,
+   "channels": 2,
+   "peak_dbfs": [
+    -7.84,
+    -7.84
+   ],
+   "rms_dbfs": [
+    -27.1,
+    -26.97
+   ],
+   "dc_offset": [
+    0.0,
+    1e-06
+   ],
+   "clip_runs": [
+    0,
+    0
+   ],
+   "flat_top_runs": [
+    0,
+    0
+   ],
+   "leading_silence_s": 0.005,
+   "trailing_silence_s": 0.0215,
+   "internal_silences": [],
+   "click_times_s": [],
+   "onsets": 3,
+   "centroid_hz": 256.8,
+   "peak_hz": 85.3,
+   "band_energy": {
+    "below_200": 0.7413,
+    "200_2k": 0.2463,
+    "2k_8k": 0.0111,
+    "above_8k": 0.0013
+   },
+   "integrated_lufs": null,
+   "true_peak_dbfs": -7.8,
+   "stereo_correlation": 0.992,
+   "decay_40db_s": 0.16,
+   "end_level_db": -33.8,
+   "spectral": {
+    "dur_s": 0.18758333333333332,
+    "bands_%": [
+     62.5,
+     25.6,
+     10.6,
+     1.0,
+     0.2
+    ],
+    "centroid_hz": 257,
+    "flatness": 0.037,
+    "crest_db": 19,
+    "t20_ms": 124,
+    "t40_low_ms": 141,
+    "t40_high_ms": 136
+   }
+  }
+ }
+}
