@@ -1,0 +1,428 @@
+{
+ "host": {
+  "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+  "cores": 4,
+  "logical": 8,
+  "ram_gb": 15.8,
+  "ram_available_gb_at_start": 4.0,
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.18",
+  "torch": "2.16.0+cpu",
+  "torch_threads": 4,
+  "cuda_available": false,
+  "packages": {
+   "torch": "2.16.0+cpu",
+   "transformers": "5.27.1",
+   "tokenizers": "0.23.3",
+   "safetensors": "0.8.0",
+   "huggingface_hub": "2.8.0",
+   "numpy": "2.5.5",
+   "soundfile": "0.14.0",
+   "soxr": "1.2.0"
+  },
+  "offline": true
+ },
+ "loading": {
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "mismatched_keys": [],
+  "error_msgs": []
+ },
+ "settings": {
+  "max_new_tokens": 400,
+  "num_beams": 1,
+  "do_sample": false,
+  "use_cache": true,
+  "language": "en",
+  "task": "transcribe"
+ },
+ "files": {
+  "footstep_wood_1": {
+   "path": "build/m0001/wav/footstep_wood_1.wav",
+   "seconds": 0.291,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "e65c6f9fbd2e027c877ed6ab5423897afc7bee516db5c7e73b3fa1c74bdac677"
+  },
+  "footstep_wood_2": {
+   "path": "build/m0001/wav/footstep_wood_2.wav",
+   "seconds": 0.303,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "4d46cada91abd8db1a26112779dceafafa2d498212d54d8b6373dddc70e01968"
+  },
+  "footstep_gravel_1": {
+   "path": "build/m0001/wav/footstep_gravel_1.wav",
+   "seconds": 0.199,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "439f27fd90e1cfcabfabb08d791d5b82d189cd081616661e61e9998458971e76"
+  },
+  "footstep_metal_1": {
+   "path": "build/m0001/wav/footstep_metal_1.wav",
+   "seconds": 0.793,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "c408d37c4d41736745f7e13ff2449d958e7d9a73a21967f8297b507615d6849d"
+  },
+  "footstep_snow_1": {
+   "path": "build/m0001/wav/footstep_snow_1.wav",
+   "seconds": 0.219,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "495bd49e15adeb5c5dedef15a2c03fb7e484ae87d0a9e2590444017d75cae4df"
+  },
+  "door_open": {
+   "path": "build/m0001/wav/door_open.wav",
+   "seconds": 3.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "e8e35ae7de90b5f142dc84335d9d3f0156c253345c3cf976e094e8f02ae3bb8a"
+  },
+  "door_close": {
+   "path": "build/m0001/wav/door_close.wav",
+   "seconds": 2.2,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "af86540f822a7168d909d8aac5a61b71bb6a28a8870a9e1a1c06d7f0f7bc5f71"
+  },
+  "glass_csound": {
+   "path": "build/m0001/wav/glass_csound.wav",
+   "seconds": 2.5,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "d457679c545d7c96a7307adcf160d9afc6ae66738186ace7b2ba80b09db4fb6d"
+  },
+  "fridge_loop": {
+   "path": "build/m0001/wav/fridge_loop.wav",
+   "seconds": 8.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "9f28f9945aad36ae11132400b90be4d2ca94b803814fbc7e9eb7bae02acab6b0"
+  },
+  "drone_loop": {
+   "path": "build/m0001/wav/drone_loop.wav",
+   "seconds": 16.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "0db5550cf185f566ddf9e250af8575978de04d5c942f26db6901aa1bb8005ba1"
+  },
+  "rain_csound_loop": {
+   "path": "build/m0001/wav/rain_csound_loop.wav",
+   "seconds": 16.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "8eadea1eb28ed7fbaa000a3eee3cf9762f2590f56dfb0c2d743419e859f38cfb"
+  },
+  "wind_csound_loop": {
+   "path": "build/m0001/wav/wind_csound_loop.wav",
+   "seconds": 16.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "eecd54103eb7c83293a0060bb83d9c6803e922ddf7b968dfaaec89860b0f2cf1"
+  },
+  "calm_mix": {
+   "path": "build/m0001/wav/calm_mix.wav",
+   "seconds": 53.333,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "68ea7bfb6cb4ea71e0658913a4140de81f45b242bb452022d3c99f4f7dae0745"
+  },
+  "tension_mix": {
+   "path": "build/m0001/wav/tension_mix.wav",
+   "seconds": 20.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "8f7f66653013a4a0c1016a236624bb2f81f1a5d2b02d2d0625af851c1d1fab94"
+  },
+  "control_groan": {
+   "path": ".tools/audio-perception/models/captioner/examples/example_01_vocal_burst_groan.mp3",
+   "seconds": 8.079,
+   "rate": 44100,
+   "channels": 2,
+   "sha256": "d2bbeb0272645993ec3cc88ab7c88330efb7b90d396e15fec9119612b5cb3895"
+  },
+  "control_sonar": {
+   "path": ".tools/audio-perception/models/captioner/examples/example_02_sonar_beeps.mp3",
+   "seconds": 11.52,
+   "rate": 16000,
+   "channels": 1,
+   "sha256": "8513897fb20d90e148a77216e1a4bb97b3e8ac3b1e7452bb770716e6c97e01a2"
+  },
+  "control_edm": {
+   "path": ".tools/audio-perception/models/captioner/examples/example_03_upbeat_electronic_music.mp3",
+   "seconds": 10.008,
+   "rate": 44100,
+   "channels": 1,
+   "sha256": "10e191f73b7ec4f09a70e438bf82268e519fe0b4c59a6bbc878cbf4621737196"
+  },
+  "control_whine": {
+   "path": ".tools/audio-perception/models/captioner/examples/example_04_mechanical_whine.mp3",
+   "seconds": 5.0,
+   "rate": 44100,
+   "channels": 1,
+   "sha256": "b56b7437df88441a51cb3e87bf59d242fed11e6b93d0afbdd8b80b4b4f6302bf"
+  }
+ },
+ "results": {
+  "footstep_wood_1": {
+   "caption": "A continuous, high-pitched, and somewhat piercing tone, characteristic of a siren or an alarm.",
+   "generated_tokens": 22,
+   "audio_seconds": 0.29,
+   "truncated_to_30s": false,
+   "prepare_s": 0.012,
+   "total_s": [
+    5.891,
+    5.221
+   ]
+  },
+  "footstep_wood_2": {
+   "caption": "A continuous, high-pitched, and somewhat distorted electronic tone, possibly a sine wave or similar synthesized sound.",
+   "generated_tokens": 24,
+   "audio_seconds": 0.3,
+   "truncated_to_30s": false,
+   "prepare_s": 0.016,
+   "total_s": [
+    5.82,
+    5.396
+   ]
+  },
+  "footstep_gravel_1": {
+   "caption": "A brief, sharp, and high-pitched electronic sound, similar to a quick click or a digital click.",
+   "generated_tokens": 23,
+   "audio_seconds": 0.2,
+   "truncated_to_30s": false,
+   "prepare_s": 0.016,
+   "total_s": [
+    8.835,
+    5.744
+   ]
+  },
+  "footstep_metal_1": {
+   "caption": "The audio features a distinct, high-pitched, and somewhat metallic ringing sound. The sound is brief and has a clear, resonant quality, reminiscent of a small bell or a chime. This sound is likely produced by a small, metallic object being struck or vibrating, such as a clock striking the hour, a small bell being rung, or a similar resonant metal object.",
+   "generated_tokens": 78,
+   "audio_seconds": 0.79,
+   "truncated_to_30s": false,
+   "prepare_s": 0.021,
+   "total_s": [
+    11.268,
+    9.326
+   ]
+  },
+  "footstep_snow_1": {
+   "caption": "A brief, sharp, and high-pitched electronic sound, similar to a quick burst or a digital click.",
+   "generated_tokens": 23,
+   "audio_seconds": 0.22,
+   "truncated_to_30s": false,
+   "prepare_s": 0.016,
+   "total_s": [
+    5.885,
+    6.579
+   ]
+  },
+  "walk_wood": {
+   "caption": "The audio features a series of distinct, high-pitched beeps, similar to a digital alarm or a warning signal. The beeps are short and sharp, occurring in a somewhat irregular pattern. The sound is clear and appears to be electronically generated. This sound is indicative of an electronic alarm or a warning signal. The irregular pattern and clarity suggest it might be a security system, a medical monitor, or a security system indicating a status change or a specific alert.",
+   "generated_tokens": 92,
+   "audio_seconds": 2.76,
+   "truncated_to_30s": false,
+   "prepare_s": 0.021,
+   "total_s": [
+    10.659,
+    11.769
+   ]
+  },
+  "walk_gravel": {
+   "caption": "The audio contains a series of short, sharp, and high-pitched electronic beeps. The beeps are consistent in tone and rhythm, with a slight variation in pitch. The audio is a recording of a digital alarm or notification sound, consistent with the hint. It could be a warning signal from a device or system.",
+   "generated_tokens": 64,
+   "audio_seconds": 2.31,
+   "truncated_to_30s": false,
+   "prepare_s": 0.016,
+   "total_s": [
+    8.069,
+    10.001
+   ]
+  },
+  "walk_metal": {
+   "caption": "The audio contains a series of distinct, short, high-pitched beeps. The beeps are consistent in tone and duration, with a clear, digital quality. The beeps are evenly spaced. The audio is a recording of a telephone ringing, as suggested by the hint. The beeps are typical of telecommunication devices.",
+   "generated_tokens": 64,
+   "audio_seconds": 4.64,
+   "truncated_to_30s": false,
+   "prepare_s": 0.021,
+   "total_s": [
+    8.3,
+    9.005
+   ]
+  },
+  "walk_snow": {
+   "caption": "The audio features a series of distinct, sharp, and percussive sounds. These sounds are characterized by a metallic, crackling quality, reminiscent of a whip or a similar object being cracked. The sounds occur in rapid succession, with varying intensity, and are accompanied by a faint, underlying hum or buzz. The sounds are highly indicative of a whip being cracked. The sharp, cracking nature of the sounds suggests the whip is being used forcefully, possibly for a performance, a training exercise, or as a sound effect in media. The underlying hum might be ambient noise from the recording environment or a subtle environmental element.",
+   "generated_tokens": 124,
+   "audio_seconds": 2.5,
+   "truncated_to_30s": false,
+   "prepare_s": 0.021,
+   "total_s": [
+    17.943,
+    13.049
+   ]
+  },
+  "door_open": {
+   "caption": "The audio contains a distinct siren sound. The siren is loud and piercing, with a rising and falling pitch. The sound is continuous and relatively close to the recording device. The audio is a recording of a siren, likely from an emergency vehicle such as an ambulance or police car. The hint confirms the presence of a siren.",
+   "generated_tokens": 69,
+   "audio_seconds": 3.0,
+   "truncated_to_30s": false,
+   "prepare_s": 0.04,
+   "total_s": [
+    9.309,
+    9.043
+   ]
+  },
+  "door_close": {
+   "caption": "A whoosh sound followed by a high-pitched, sustained tone. The audio features a distinct whoosh sound, which is then followed by a sustained, high-pitched tone. This could be a sound effect for a transition, a magical effect, or a sound design element.",
+   "generated_tokens": 58,
+   "audio_seconds": 2.2,
+   "truncated_to_30s": false,
+   "prepare_s": 0.025,
+   "total_s": [
+    13.008,
+    8.293
+   ]
+  },
+  "glass_csound": {
+   "caption": "Start with a sharp, metallic clink, the audio then presents a brief, high-pitched electronic tone that quickly fades out. The sound is concise and distinct. This sound is characteristic of a digital interaction, such as a button press, a small switch being toggled, or a digital alert. The quick fade suggests a brief, precise action.",
+   "generated_tokens": 71,
+   "audio_seconds": 2.5,
+   "truncated_to_30s": false,
+   "prepare_s": 0.026,
+   "total_s": [
+    11.135,
+    8.852
+   ]
+  },
+  "fridge_loop": {
+   "caption": "The audio features a distinct, high-pitched whine, characteristic of a small engine or motor operating at high RPMs. The sound is continuous and steady, suggesting a constant operation. The sound is indicative of a small engine, possibly from a remote-controlled vehicle, a generator, or a piece of machinery. The high pitch and steady nature suggest a small motorized device.",
+   "generated_tokens": 77,
+   "audio_seconds": 8.0,
+   "truncated_to_30s": false,
+   "prepare_s": 0.051,
+   "total_s": [
+    10.802,
+    10.013
+   ]
+  },
+  "drone_loop": {
+   "caption": "Ambient, ethereal, and melancholic orchestral music. The audio features ethereal and melancholic orchestral music. It is characterized by sustained, high-pitched notes that create a sense of vastness and emotional depth, often used in film scores or ambient compositions to evoke a contemplative or somber mood.",
+   "generated_tokens": 67,
+   "audio_seconds": 16.0,
+   "truncated_to_30s": false,
+   "prepare_s": 0.087,
+   "total_s": [
+    9.377,
+    8.608
+   ]
+  },
+  "rain_csound_loop": {
+   "caption": "The audio features a continuous, high-pitched whirring sound, characteristic of a rapidly spinning motor or fan. This sound is consistent throughout the recording, indicating a steady operation of a mechanical device. The sound is steady and lacks any significant fluctuations in pitch or volume. This sound is indicative of a mechanical device with a rapidly rotating component, such as a fan, a small motor, or a ventilation system. The consistent nature of the sound suggests continuous operation.",
+   "generated_tokens": 91,
+   "audio_seconds": 16.0,
+   "truncated_to_30s": false,
+   "prepare_s": 0.051,
+   "total_s": [
+    13.566,
+    10.379
+   ]
+  },
+  "wind_csound_loop": {
+   "caption": "A whoosh sound followed by a loud, sustained, high-pitched electronic tone. The audio begins with a distinct whoosh sound, suggesting rapid movement or air displacement. This is immediately followed by a loud, sustained, high-pitched electronic tone, which could be a warning signal, an alarm, or a sound effect from a science fiction context.",
+   "generated_tokens": 72,
+   "audio_seconds": 16.0,
+   "truncated_to_30s": false,
+   "prepare_s": 0.056,
+   "total_s": [
+    23.91,
+    8.505
+   ]
+  },
+  "calm_mix": {
+   "caption": "Ambient music with a melancholic and ethereal quality, featuring sustained synth pads and a gentle, evolving melody. This is a piece of ambient or cinematic music, characterized by its slow tempo, sustained pads, and evolving textures, creating a calm and reflective mood.",
+   "generated_tokens": 55,
+   "audio_seconds": 53.33,
+   "truncated_to_30s": true,
+   "prepare_s": 0.164,
+   "total_s": [
+    8.527,
+    7.95
+   ]
+  },
+  "tension_mix": {
+   "caption": "Ambient electronic music with a melancholic and atmospheric quality, featuring sustained synth pads and a slow, evolving melody. This is ambient electronic music, characterized by its atmospheric and melancholic quality. It evokes a sense of calm, introspection, or a dreamlike state, often used for background music in contemplative scenes or to create a specific mood.",
+   "generated_tokens": 75,
+   "audio_seconds": 20.0,
+   "truncated_to_30s": false,
+   "prepare_s": 0.077,
+   "total_s": [
+    9.62,
+    8.294
+   ]
+  },
+  "control_groan": {
+   "caption": "The audio features a low, guttural vocalization, possibly a groan or a moan. The sound is drawn out and has a somewhat strained quality, suggesting discomfort or effort. The recording is clear, with no noticeable background noise. The vocalization is the primary focus of the audio.",
+   "generated_tokens": 61,
+   "audio_seconds": 8.07,
+   "truncated_to_30s": false,
+   "prepare_s": 0.059,
+   "total_s": [
+    8.118,
+    7.376
+   ]
+  },
+  "control_sonar": {
+   "caption": "The audio features a distinct, high-pitched, and sustained electronic tone that rapidly sweeps upwards in frequency, creating a sweeping effect. This is followed by a series of shorter, distinct electronic beeps or pulses, which then transition into a continuous, high-pitched, and somewhat distorted electronic tone. This sounds like a synthesized sound effect, possibly used in electronic music, video games, or as a sound design element to create a sense of tension, transition, or an otherworldly atmosphere.",
+   "generated_tokens": 101,
+   "audio_seconds": 11.52,
+   "truncated_to_30s": false,
+   "prepare_s": 0.033,
+   "total_s": [
+    10.775,
+    9.656
+   ]
+  },
+  "control_edm": {
+   "caption": "The audio features a fast-paced, upbeat electronic dance track. A prominent kick drum provides a strong beat, layered with synthesized sounds and a repetitive, melodic synth line. The overall sound is energetic and danceable. This is a clip from an electronic dance music track, likely intended for dancing or club environments. The fast tempo and repetitive elements are typical of genres like house or techno, confirming the hint of music.",
+   "generated_tokens": 85,
+   "audio_seconds": 10.01,
+   "truncated_to_30s": false,
+   "prepare_s": 0.052,
+   "total_s": [
+    8.805,
+    9.313
+   ]
+  },
+  "control_whine": {
+   "caption": "The audio features a continuous, high-pitched, and piercing sound, resembling a siren or a high-frequency alarm. The sound is sustained and has a distinct, almost mechanical quality, without any breaks or changes in its characteristics. This sound is indicative of an emergency vehicle siren, likely from an ambulance, police car, or fire truck. The sustained nature suggests it is either stationary or moving at a constant speed, creating a sense of urgency or warning.",
+   "generated_tokens": 96,
+   "audio_seconds": 5.0,
+   "truncated_to_30s": false,
+   "prepare_s": 0.029,
+   "total_s": [
+    10.044,
+    9.899
+   ]
+  }
+ },
+ "timing_s": {
+  "imports": 25.69,
+  "model_load": 1.99,
+  "first_inference": 5.664
+ },
+ "memory_mb": {
+  "after_load": {
+   "rss": 1292,
+   "peak_working_set": 1292,
+   "peak_commit": 1522
+  },
+  "end": {
+   "rss": 1431,
+   "peak_working_set": 1449,
+   "peak_commit": 1733
+  }
+ }
+}

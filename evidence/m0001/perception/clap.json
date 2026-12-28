@@ -1,0 +1,4795 @@
+{
+ "host": {
+  "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+  "cores": 4,
+  "logical": 8,
+  "ram_gb": 15.8,
+  "ram_available_gb_at_start": 4.5,
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.18",
+  "torch": "2.16.0+cpu",
+  "torch_threads": 4,
+  "cuda_available": false,
+  "packages": {
+   "torch": "2.16.0+cpu",
+   "transformers": "5.27.1",
+   "tokenizers": "0.23.3",
+   "safetensors": "0.8.0",
+   "huggingface_hub": "2.8.0",
+   "numpy": "2.5.5",
+   "soundfile": "0.14.0",
+   "soxr": "1.2.0"
+  },
+  "offline": true
+ },
+ "loading": {
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "mismatched_keys": [],
+  "error_msgs": []
+ },
+ "forward_check": {
+  "model_logit": 7.111064910888672,
+  "embedding_route_logit": 7.111064770939379
+ },
+ "logit_scale": 18.661176681518555,
+ "files": {
+  "footstep_wood_1": {
+   "path": "build/m0001/wav/footstep_wood_1.wav",
+   "seconds": 0.291,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "e65c6f9fbd2e027c877ed6ab5423897afc7bee516db5c7e73b3fa1c74bdac677"
+  },
+  "footstep_wood_2": {
+   "path": "build/m0001/wav/footstep_wood_2.wav",
+   "seconds": 0.303,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "4d46cada91abd8db1a26112779dceafafa2d498212d54d8b6373dddc70e01968"
+  },
+  "footstep_wood_3": {
+   "path": "build/m0001/wav/footstep_wood_3.wav",
+   "seconds": 0.286,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "33fd4af2d49e36e9f0791c620d6679fd0d0df1370da32cee27509aa5f33c0ac5"
+  },
+  "footstep_wood_4": {
+   "path": "build/m0001/wav/footstep_wood_4.wav",
+   "seconds": 0.28,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "59fbd47691ea5e04ec731150c11c6b2cfb26bd223a1061a2f54982ffe91fd418"
+  },
+  "footstep_gravel_1": {
+   "path": "build/m0001/wav/footstep_gravel_1.wav",
+   "seconds": 0.199,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "439f27fd90e1cfcabfabb08d791d5b82d189cd081616661e61e9998458971e76"
+  },
+  "footstep_gravel_2": {
+   "path": "build/m0001/wav/footstep_gravel_2.wav",
+   "seconds": 0.169,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "e4f505571aa91f384fb50964dc3d7a7be66d1d2e3663db55e532e6defdb0b417"
+  },
+  "footstep_gravel_3": {
+   "path": "build/m0001/wav/footstep_gravel_3.wav",
+   "seconds": 0.174,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "35def578baf018fadb0864f8510073c37d9258b632c0b565aca9a77a708c7aef"
+  },
+  "footstep_gravel_4": {
+   "path": "build/m0001/wav/footstep_gravel_4.wav",
+   "seconds": 0.172,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "ee070deddba859c38f704e6a8959a38c1602cd0fed9a8c7ca1d99f08daae3879"
+  },
+  "footstep_metal_1": {
+   "path": "build/m0001/wav/footstep_metal_1.wav",
+   "seconds": 0.793,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "c408d37c4d41736745f7e13ff2449d958e7d9a73a21967f8297b507615d6849d"
+  },
+  "footstep_metal_2": {
+   "path": "build/m0001/wav/footstep_metal_2.wav",
+   "seconds": 0.767,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "1f11194e45f0f452c6a29685ece9b77d50887ae1c38f29fa37396c8d973f4ba1"
+  },
+  "footstep_metal_3": {
+   "path": "build/m0001/wav/footstep_metal_3.wav",
+   "seconds": 0.784,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "bc32b695c1ee4e2d07c41cbed33551860749a7f2c2a179b74e2343d53c749357"
+  },
+  "footstep_metal_4": {
+   "path": "build/m0001/wav/footstep_metal_4.wav",
+   "seconds": 0.692,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "c42bf858bf6db72deb7a9d72b1cc977341b484fb925259f26c883ebbdd708b89"
+  },
+  "footstep_snow_1": {
+   "path": "build/m0001/wav/footstep_snow_1.wav",
+   "seconds": 0.219,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "495bd49e15adeb5c5dedef15a2c03fb7e484ae87d0a9e2590444017d75cae4df"
+  },
+  "footstep_snow_2": {
+   "path": "build/m0001/wav/footstep_snow_2.wav",
+   "seconds": 0.23,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "bd22f460c867a3d838ed9f97bc26b6cc5356b345c9743329e35af5377a888e9c"
+  },
+  "footstep_snow_3": {
+   "path": "build/m0001/wav/footstep_snow_3.wav",
+   "seconds": 0.219,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "01ad8d78eebe40466775b4cc1fb662ac031d13f26c63460e716bb43d2636d476"
+  },
+  "footstep_snow_4": {
+   "path": "build/m0001/wav/footstep_snow_4.wav",
+   "seconds": 0.228,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "ce984ae19589af23a2a65d0014524897dd3ff16f099f2ed3da03caf2f484c0b2"
+  },
+  "door_open": {
+   "path": "build/m0001/wav/door_open.wav",
+   "seconds": 3.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "e8e35ae7de90b5f142dc84335d9d3f0156c253345c3cf976e094e8f02ae3bb8a"
+  },
+  "door_close": {
+   "path": "build/m0001/wav/door_close.wav",
+   "seconds": 2.2,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "af86540f822a7168d909d8aac5a61b71bb6a28a8870a9e1a1c06d7f0f7bc5f71"
+  },
+  "glass_csound": {
+   "path": "build/m0001/wav/glass_csound.wav",
+   "seconds": 2.5,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "d457679c545d7c96a7307adcf160d9afc6ae66738186ace7b2ba80b09db4fb6d"
+  },
+  "fridge_loop": {
+   "path": "build/m0001/wav/fridge_loop.wav",
+   "seconds": 8.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "9f28f9945aad36ae11132400b90be4d2ca94b803814fbc7e9eb7bae02acab6b0"
+  },
+  "drone_loop": {
+   "path": "build/m0001/wav/drone_loop.wav",
+   "seconds": 16.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "0db5550cf185f566ddf9e250af8575978de04d5c942f26db6901aa1bb8005ba1"
+  },
+  "rain_csound_loop": {
+   "path": "build/m0001/wav/rain_csound_loop.wav",
+   "seconds": 16.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "8eadea1eb28ed7fbaa000a3eee3cf9762f2590f56dfb0c2d743419e859f38cfb"
+  },
+  "wind_csound_loop": {
+   "path": "build/m0001/wav/wind_csound_loop.wav",
+   "seconds": 16.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "eecd54103eb7c83293a0060bb83d9c6803e922ddf7b968dfaaec89860b0f2cf1"
+  },
+  "calm_mix": {
+   "path": "build/m0001/wav/calm_mix.wav",
+   "seconds": 53.333,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "68ea7bfb6cb4ea71e0658913a4140de81f45b242bb452022d3c99f4f7dae0745"
+  },
+  "tension_mix": {
+   "path": "build/m0001/wav/tension_mix.wav",
+   "seconds": 20.0,
+   "rate": 48000,
+   "channels": 2,
+   "sha256": "8f7f66653013a4a0c1016a236624bb2f81f1a5d2b02d2d0625af851c1d1fab94"
+  },
+  "control_groan": {
+   "path": ".tools/audio-perception/models/captioner/examples/example_01_vocal_burst_groan.mp3",
+   "seconds": 8.079,
+   "rate": 44100,
+   "channels": 2,
+   "sha256": "d2bbeb0272645993ec3cc88ab7c88330efb7b90d396e15fec9119612b5cb3895"
+  },
+  "control_sonar": {
+   "path": ".tools/audio-perception/models/captioner/examples/example_02_sonar_beeps.mp3",
+   "seconds": 11.52,
+   "rate": 16000,
+   "channels": 1,
+   "sha256": "8513897fb20d90e148a77216e1a4bb97b3e8ac3b1e7452bb770716e6c97e01a2"
+  },
+  "control_edm": {
+   "path": ".tools/audio-perception/models/captioner/examples/example_03_upbeat_electronic_music.mp3",
+   "seconds": 10.008,
+   "rate": 44100,
+   "channels": 1,
+   "sha256": "10e191f73b7ec4f09a70e438bf82268e519fe0b4c59a6bbc878cbf4621737196"
+  },
+  "control_whine": {
+   "path": ".tools/audio-perception/models/captioner/examples/example_04_mechanical_whine.mp3",
+   "seconds": 5.0,
+   "rate": 44100,
+   "channels": 1,
+   "sha256": "b56b7437df88441a51cb3e87bf59d242fed11e6b93d0afbdd8b80b4b4f6302bf"
+  }
+ },
+ "results": {
+  "footstep_wood_1": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2076,
+      "softmax": 0.3101
+     },
+     {
+      "label": "a fire crackling",
+      "cosine": 0.1825,
+      "softmax": 0.1941
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1386,
+      "softmax": 0.0855
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1179,
+      "softmax": 0.0581
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1146,
+      "softmax": 0.0547
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1049,
+      "softmax": 0.0456
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.085,
+      "softmax": 0.0315
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.0842,
+      "softmax": 0.031
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.1709,
+      "softmax": 0.8623
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0459,
+      "softmax": 0.0836
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0174,
+      "softmax": 0.0492
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.1065,
+      "softmax": 0.0049
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.0995,
+     "softmax": 0.7081
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0276,
+     "softmax": 0.1853
+    }
+   ]
+  },
+  "footstep_wood_2": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a fire crackling",
+      "cosine": 0.2095,
+      "softmax": 0.3104
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.1687,
+      "softmax": 0.1451
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1611,
+      "softmax": 0.1258
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1312,
+      "softmax": 0.072
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1201,
+      "softmax": 0.0585
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1198,
+      "softmax": 0.0582
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.0935,
+      "softmax": 0.0357
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.0929,
+      "softmax": 0.0352
+     }
+    ],
+    "top_per_window": [
+     "a fire crackling"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.1773,
+      "softmax": 0.8872
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0442,
+      "softmax": 0.074
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0024,
+      "softmax": 0.0339
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.102,
+      "softmax": 0.0048
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.1048,
+     "softmax": 0.7528
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0231,
+     "softmax": 0.1639
+    }
+   ]
+  },
+  "footstep_wood_3": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2566,
+      "softmax": 0.484
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1667,
+      "softmax": 0.0903
+     },
+     {
+      "label": "a fire crackling",
+      "cosine": 0.1624,
+      "softmax": 0.0834
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1454,
+      "softmax": 0.0607
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.1375,
+      "softmax": 0.0524
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.123,
+      "softmax": 0.04
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.1191,
+      "softmax": 0.0372
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1054,
+      "softmax": 0.0288
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.1713,
+      "softmax": 0.8762
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0293,
+      "softmax": 0.062
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0245,
+      "softmax": 0.0566
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.1026,
+      "softmax": 0.0053
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.0797,
+     "softmax": 0.6703
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0094,
+     "softmax": 0.1804
+    }
+   ]
+  },
+  "footstep_wood_4": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2175,
+      "softmax": 0.2967
+     },
+     {
+      "label": "a fire crackling",
+      "cosine": 0.1974,
+      "softmax": 0.2036
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.16,
+      "softmax": 0.1014
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1475,
+      "softmax": 0.0803
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.1307,
+      "softmax": 0.0587
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1175,
+      "softmax": 0.0459
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.1028,
+      "softmax": 0.0349
+     },
+     {
+      "label": "a running stream",
+      "cosine": 0.0888,
+      "softmax": 0.0269
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.1405,
+      "softmax": 0.833
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0326,
+      "softmax": 0.1113
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.0106,
+      "softmax": 0.0497
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.1242,
+      "softmax": 0.006
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.0544,
+     "softmax": 0.6264
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0061,
+     "softmax": 0.2544
+    }
+   ]
+  },
+  "footstep_gravel_1": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "glass breaking",
+      "cosine": 0.0324,
+      "softmax": 0.0995
+     },
+     {
+      "label": "a click",
+      "cosine": 0.031,
+      "softmax": 0.0969
+     },
+     {
+      "label": "a fire crackling",
+      "cosine": 0.0307,
+      "softmax": 0.0964
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.0259,
+      "softmax": 0.0881
+     },
+     {
+      "label": "footsteps on gravel",
+      "cosine": 0.024,
+      "softmax": 0.085
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.0215,
+      "softmax": 0.0812
+     },
+     {
+      "label": "static noise",
+      "cosine": 0.0158,
+      "softmax": 0.073
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": -0.0062,
+      "softmax": 0.0484
+     }
+    ],
+    "top_per_window": [
+     "glass breaking"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.1647,
+      "softmax": 0.8205
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.076,
+      "softmax": 0.1568
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.0502,
+      "softmax": 0.0149
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": -0.0844,
+      "softmax": 0.0078
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.1419,
+     "softmax": 0.7219
+    },
+    {
+     "label": "a footstep in snow",
+     "cosine": 0.0831,
+     "softmax": 0.2411
+    }
+   ]
+  },
+  "footstep_gravel_2": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.0945,
+      "softmax": 0.2269
+     },
+     {
+      "label": "footsteps in snow",
+      "cosine": 0.0537,
+      "softmax": 0.1059
+     },
+     {
+      "label": "footsteps on gravel",
+      "cosine": 0.0354,
+      "softmax": 0.0754
+     },
+     {
+      "label": "silence",
+      "cosine": 0.0318,
+      "softmax": 0.0704
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.0226,
+      "softmax": 0.0594
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.0218,
+      "softmax": 0.0585
+     },
+     {
+      "label": "a fan running",
+      "cosine": 0.004,
+      "softmax": 0.0419
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": -0.0005,
+      "softmax": 0.0386
+     }
+    ],
+    "top_per_window": [
+     "footsteps on sand"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.1589,
+      "softmax": 0.5546
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.1452,
+      "softmax": 0.429
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.0344,
+      "softmax": 0.015
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": -0.1611,
+      "softmax": 0.0014
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep in snow",
+     "cosine": 0.153,
+     "softmax": 0.4908
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.1518,
+     "softmax": 0.4801
+    }
+   ]
+  },
+  "footstep_gravel_3": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.0916,
+      "softmax": 0.2458
+     },
+     {
+      "label": "footsteps in snow",
+      "cosine": 0.0578,
+      "softmax": 0.1308
+     },
+     {
+      "label": "footsteps on gravel",
+      "cosine": 0.0358,
+      "softmax": 0.0868
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.0284,
+      "softmax": 0.0756
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.0162,
+      "softmax": 0.0602
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.0064,
+      "softmax": 0.0501
+     },
+     {
+      "label": "a synthesizer drone",
+      "cosine": 0.0002,
+      "softmax": 0.0446
+     },
+     {
+      "label": "glass breaking",
+      "cosine": -0.0043,
+      "softmax": 0.0411
+     }
+    ],
+    "top_per_window": [
+     "footsteps on sand"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.1487,
+      "softmax": 0.5478
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.1368,
+      "softmax": 0.4387
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.0551,
+      "softmax": 0.0122
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": -0.1777,
+      "softmax": 0.0012
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep in snow",
+     "cosine": 0.1402,
+     "softmax": 0.5
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.1375,
+     "softmax": 0.4756
+    }
+   ]
+  },
+  "footstep_gravel_4": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.0715,
+      "softmax": 0.2102
+     },
+     {
+      "label": "footsteps in snow",
+      "cosine": 0.0369,
+      "softmax": 0.1103
+     },
+     {
+      "label": "footsteps on gravel",
+      "cosine": 0.035,
+      "softmax": 0.1064
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.0326,
+      "softmax": 0.1017
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.0064,
+      "softmax": 0.0624
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.0053,
+      "softmax": 0.0611
+     },
+     {
+      "label": "a synthesizer drone",
+      "cosine": -0.0118,
+      "softmax": 0.0444
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": -0.0246,
+      "softmax": 0.035
+     }
+    ],
+    "top_per_window": [
+     "footsteps on sand"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.1212,
+      "softmax": 0.573
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.1017,
+      "softmax": 0.3978
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.0479,
+      "softmax": 0.0244
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": -0.136,
+      "softmax": 0.0047
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.1161,
+     "softmax": 0.5116
+    },
+    {
+     "label": "a footstep in snow",
+     "cosine": 0.108,
+     "softmax": 0.44
+    }
+   ]
+  },
+  "footstep_metal_1": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2999,
+      "softmax": 0.5045
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.2481,
+      "softmax": 0.1918
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1718,
+      "softmax": 0.0461
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1666,
+      "softmax": 0.0419
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.1654,
+      "softmax": 0.041
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1493,
+      "softmax": 0.0303
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.135,
+      "softmax": 0.0232
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.1136,
+      "softmax": 0.0156
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.2063,
+      "softmax": 0.9055
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0615,
+      "softmax": 0.0607
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0133,
+      "softmax": 0.0247
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.0401,
+      "softmax": 0.0091
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.1238,
+     "softmax": 0.7663
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0358,
+     "softmax": 0.1484
+    }
+   ]
+  },
+  "footstep_metal_2": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.327,
+      "softmax": 0.5916
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.2236,
+      "softmax": 0.0859
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.1954,
+      "softmax": 0.0507
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1945,
+      "softmax": 0.0499
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1765,
+      "softmax": 0.0357
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1637,
+      "softmax": 0.0281
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1616,
+      "softmax": 0.027
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.1567,
+      "softmax": 0.0246
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.1688,
+      "softmax": 0.8149
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0694,
+      "softmax": 0.1274
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.0051,
+      "softmax": 0.0317
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.0157,
+      "softmax": 0.026
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.0755,
+     "softmax": 0.5283
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0483,
+     "softmax": 0.3179
+    }
+   ]
+  },
+  "footstep_metal_3": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.3265,
+      "softmax": 0.5942
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.2547,
+      "softmax": 0.1556
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.1803,
+      "softmax": 0.0388
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1796,
+      "softmax": 0.0383
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1792,
+      "softmax": 0.0381
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1513,
+      "softmax": 0.0226
+     },
+     {
+      "label": "a click",
+      "cosine": 0.1347,
+      "softmax": 0.0166
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1342,
+      "softmax": 0.0164
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.185,
+      "softmax": 0.8284
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0811,
+      "softmax": 0.1192
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0173,
+      "softmax": 0.0362
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.0261,
+      "softmax": 0.0161
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.0975,
+     "softmax": 0.607
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0533,
+     "softmax": 0.2658
+    }
+   ]
+  },
+  "footstep_metal_4": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2638,
+      "softmax": 0.3459
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.2098,
+      "softmax": 0.1263
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.2061,
+      "softmax": 0.1178
+     },
+     {
+      "label": "a fire crackling",
+      "cosine": 0.1942,
+      "softmax": 0.0944
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1706,
+      "softmax": 0.0608
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1516,
+      "softmax": 0.0426
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.1363,
+      "softmax": 0.032
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1344,
+      "softmax": 0.0309
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.1618,
+      "softmax": 0.7976
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0776,
+      "softmax": 0.1657
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.0398,
+      "softmax": 0.0185
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.0406,
+      "softmax": 0.0182
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.0875,
+     "softmax": 0.5778
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0575,
+     "softmax": 0.33
+    }
+   ]
+  },
+  "footstep_snow_1": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.1195,
+      "softmax": 0.2716
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.0897,
+      "softmax": 0.1558
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.0689,
+      "softmax": 0.1056
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.055,
+      "softmax": 0.0815
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.0331,
+      "softmax": 0.0541
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.0249,
+      "softmax": 0.0464
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.0193,
+      "softmax": 0.0418
+     },
+     {
+      "label": "a door closing",
+      "cosine": 0.0007,
+      "softmax": 0.0296
+     }
+    ],
+    "top_per_window": [
+     "something hitting a surface"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.1192,
+      "softmax": 0.6205
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.0526,
+      "softmax": 0.1792
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.0292,
+      "softmax": 0.1157
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0124,
+      "softmax": 0.0846
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0727,
+     "softmax": 0.4758
+    },
+    {
+     "label": "a footstep in snow",
+     "cosine": 0.0288,
+     "softmax": 0.2095
+    }
+   ]
+  },
+  "footstep_snow_2": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.1084,
+      "softmax": 0.4066
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.0491,
+      "softmax": 0.1343
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.025,
+      "softmax": 0.0857
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.0148,
+      "softmax": 0.0708
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.0035,
+      "softmax": 0.0574
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": -0.0163,
+      "softmax": 0.0396
+     },
+     {
+      "label": "a door closing",
+      "cosine": -0.0439,
+      "softmax": 0.0237
+     },
+     {
+      "label": "footsteps on gravel",
+      "cosine": -0.0597,
+      "softmax": 0.0176
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0411,
+      "softmax": 0.4932
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": -0.0114,
+      "softmax": 0.1853
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.0171,
+      "softmax": 0.1665
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.021,
+      "softmax": 0.155
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0108,
+     "softmax": 0.3721
+    },
+    {
+     "label": "a footstep in snow",
+     "cosine": -0.0126,
+     "softmax": 0.2405
+    }
+   ]
+  },
+  "footstep_snow_3": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.1081,
+      "softmax": 0.2974
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.0617,
+      "softmax": 0.1252
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.059,
+      "softmax": 0.1189
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.0455,
+      "softmax": 0.0925
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.01,
+      "softmax": 0.0477
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.0045,
+      "softmax": 0.043
+     },
+     {
+      "label": "a door closing",
+      "cosine": -0.0027,
+      "softmax": 0.0376
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": -0.0145,
+      "softmax": 0.0302
+     }
+    ],
+    "top_per_window": [
+     "something hitting a surface"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0759,
+      "softmax": 0.4603
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.0552,
+      "softmax": 0.3127
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0033,
+      "softmax": 0.1188
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.0017,
+      "softmax": 0.1082
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0378,
+     "softmax": 0.3448
+    },
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.0289,
+     "softmax": 0.292
+    }
+   ]
+  },
+  "footstep_snow_4": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.0908,
+      "softmax": 0.2334
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.0504,
+      "softmax": 0.1098
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.0467,
+      "softmax": 0.1026
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.0442,
+      "softmax": 0.0978
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.0129,
+      "softmax": 0.0546
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.0083,
+      "softmax": 0.0501
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.005,
+      "softmax": 0.0471
+     },
+     {
+      "label": "a fire crackling",
+      "cosine": -0.0145,
+      "softmax": 0.0327
+     }
+    ],
+    "top_per_window": [
+     "something hitting a surface"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0948,
+      "softmax": 0.6095
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.0372,
+      "softmax": 0.2078
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.0062,
+      "softmax": 0.1166
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": -0.0242,
+      "softmax": 0.0661
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0562,
+     "softmax": 0.4905
+    },
+    {
+     "label": "a footstep in snow",
+     "cosine": 0.0104,
+     "softmax": 0.2088
+    }
+   ]
+  },
+  "door_open": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2932,
+      "softmax": 0.575
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.2152,
+      "softmax": 0.1342
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.194,
+      "softmax": 0.0903
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1594,
+      "softmax": 0.0474
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.1488,
+      "softmax": 0.0389
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1294,
+      "softmax": 0.0271
+     },
+     {
+      "label": "a door opening",
+      "cosine": 0.1112,
+      "softmax": 0.0193
+     },
+     {
+      "label": "a creaking hinge",
+      "cosine": 0.1049,
+      "softmax": 0.0171
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "door",
+    "ranked": [
+     {
+      "label": "a metal gate",
+      "cosine": 0.1776,
+      "softmax": 0.3812
+     },
+     {
+      "label": "a wooden door opening",
+      "cosine": 0.1625,
+      "softmax": 0.2876
+     },
+     {
+      "label": "a creaking floorboard",
+      "cosine": 0.1171,
+      "softmax": 0.1235
+     },
+     {
+      "label": "a wooden door closing",
+      "cosine": 0.1116,
+      "softmax": 0.1114
+     },
+     {
+      "label": "a box being closed",
+      "cosine": 0.0855,
+      "softmax": 0.0684
+     },
+     {
+      "label": "a knock on wood",
+      "cosine": 0.0377,
+      "softmax": 0.028
+     }
+    ],
+    "top_per_window": [
+     "a metal gate"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a metal gate",
+     "cosine": 0.187,
+     "softmax": 0.4433
+    },
+    {
+     "label": "a wooden door opening",
+     "cosine": 0.1695,
+     "softmax": 0.3196
+    }
+   ]
+  },
+  "door_close": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "glass breaking",
+      "cosine": 0.159,
+      "softmax": 0.2428
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.153,
+      "softmax": 0.2171
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1236,
+      "softmax": 0.1252
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1188,
+      "softmax": 0.1145
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1,
+      "softmax": 0.0807
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.0976,
+      "softmax": 0.0771
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.043,
+      "softmax": 0.0278
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.0422,
+      "softmax": 0.0274
+     }
+    ],
+    "top_per_window": [
+     "glass breaking"
+    ]
+   },
+   "family": {
+    "set": "door",
+    "ranked": [
+     {
+      "label": "a metal gate",
+      "cosine": 0.0959,
+      "softmax": 0.6075
+     },
+     {
+      "label": "a wooden door opening",
+      "cosine": 0.0235,
+      "softmax": 0.1574
+     },
+     {
+      "label": "a box being closed",
+      "cosine": -0.0079,
+      "softmax": 0.0875
+     },
+     {
+      "label": "a wooden door closing",
+      "cosine": -0.0108,
+      "softmax": 0.0829
+     },
+     {
+      "label": "a knock on wood",
+      "cosine": -0.0604,
+      "softmax": 0.0329
+     },
+     {
+      "label": "a creaking floorboard",
+      "cosine": -0.062,
+      "softmax": 0.0319
+     }
+    ],
+    "top_per_window": [
+     "a metal gate"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a metal gate",
+     "cosine": 0.1345,
+     "softmax": 0.7195
+    },
+    {
+     "label": "a wooden door opening",
+     "cosine": 0.0388,
+     "softmax": 0.1206
+    }
+   ]
+  },
+  "glass_csound": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "glass breaking",
+      "cosine": 0.3065,
+      "softmax": 0.2781
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.2966,
+      "softmax": 0.231
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2549,
+      "softmax": 0.1061
+     },
+     {
+      "label": "a click",
+      "cosine": 0.2476,
+      "softmax": 0.0927
+     },
+     {
+      "label": "a door opening",
+      "cosine": 0.2236,
+      "softmax": 0.0592
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1985,
+      "softmax": 0.037
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.1977,
+      "softmax": 0.0365
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.1776,
+      "softmax": 0.0251
+     }
+    ],
+    "top_per_window": [
+     "glass breaking"
+    ]
+   },
+   "family": {
+    "set": "glass",
+    "ranked": [
+     {
+      "label": "a ceramic plate breaking",
+      "cosine": 0.3375,
+      "softmax": 0.2751
+     },
+     {
+      "label": "a glass jar breaking",
+      "cosine": 0.3336,
+      "softmax": 0.2558
+     },
+     {
+      "label": "coins dropping",
+      "cosine": 0.3258,
+      "softmax": 0.2212
+     },
+     {
+      "label": "cutlery clattering",
+      "cosine": 0.313,
+      "softmax": 0.1744
+     },
+     {
+      "label": "wind chimes",
+      "cosine": 0.2337,
+      "softmax": 0.0397
+     },
+     {
+      "label": "keys jingling",
+      "cosine": 0.225,
+      "softmax": 0.0337
+     }
+    ],
+    "top_per_window": [
+     "a ceramic plate breaking"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a glass jar breaking",
+     "cosine": 0.3464,
+     "softmax": 0.4442
+    },
+    {
+     "label": "a ceramic plate breaking",
+     "cosine": 0.3294,
+     "softmax": 0.3233
+    }
+   ]
+  },
+  "fridge_loop": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer drone",
+      "cosine": 0.3336,
+      "softmax": 0.5452
+     },
+     {
+      "label": "a refrigerator humming",
+      "cosine": 0.2757,
+      "softmax": 0.1851
+     },
+     {
+      "label": "an electric transformer buzzing",
+      "cosine": 0.246,
+      "softmax": 0.1064
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.241,
+      "softmax": 0.0969
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.152,
+      "softmax": 0.0184
+     },
+     {
+      "label": "static noise",
+      "cosine": 0.1312,
+      "softmax": 0.0125
+     },
+     {
+      "label": "a car engine",
+      "cosine": 0.0927,
+      "softmax": 0.0061
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.0917,
+      "softmax": 0.006
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer drone"
+    ]
+   },
+   "family": {
+    "set": "fridge",
+    "ranked": [
+     {
+      "label": "a synthesizer drone",
+      "cosine": 0.3336,
+      "softmax": 0.5947
+     },
+     {
+      "label": "a refrigerator humming",
+      "cosine": 0.2757,
+      "softmax": 0.2019
+     },
+     {
+      "label": "an electric transformer buzzing",
+      "cosine": 0.246,
+      "softmax": 0.116
+     },
+     {
+      "label": "a car engine idling",
+      "cosine": 0.1908,
+      "softmax": 0.0414
+     },
+     {
+      "label": "a microwave oven running",
+      "cosine": 0.1805,
+      "softmax": 0.0342
+     },
+     {
+      "label": "a fan running",
+      "cosine": 0.0905,
+      "softmax": 0.0064
+     },
+     {
+      "label": "air conditioning noise",
+      "cosine": 0.0816,
+      "softmax": 0.0054
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer drone"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a synthesizer drone",
+     "cosine": 0.4035,
+     "softmax": 0.8136
+    },
+    {
+     "label": "an electric transformer buzzing",
+     "cosine": 0.3001,
+     "softmax": 0.1182
+    }
+   ]
+  },
+  "drone_loop": {
+   "windows": 2,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.5146,
+      "softmax": 0.5047
+     },
+     {
+      "label": "a synthesizer drone",
+      "cosine": 0.4836,
+      "softmax": 0.2829
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.4296,
+      "softmax": 0.1032
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.4274,
+      "softmax": 0.0992
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.2789,
+      "softmax": 0.0062
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.195,
+      "softmax": 0.0013
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.1575,
+      "softmax": 0.0006
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1311,
+      "softmax": 0.0004
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody",
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "drone",
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.5146,
+      "softmax": 0.9232
+     },
+     {
+      "label": "a futuristic sci-fi drone ambience",
+      "cosine": 0.346,
+      "softmax": 0.0397
+     },
+     {
+      "label": "a musical chord being played",
+      "cosine": 0.3217,
+      "softmax": 0.0252
+     },
+     {
+      "label": "an alarm siren",
+      "cosine": 0.2793,
+      "softmax": 0.0114
+     },
+     {
+      "label": "a spaceship engine humming",
+      "cosine": 0.1006,
+      "softmax": 0.0004
+     },
+     {
+      "label": "a low rumble",
+      "cosine": -0.0175,
+      "softmax": 0.0
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody",
+     "a synthesizer melody"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a synthesizer melody",
+     "cosine": 0.5883,
+     "softmax": 0.9806
+    },
+    {
+     "label": "a futuristic sci-fi drone ambience",
+     "cosine": 0.3697,
+     "softmax": 0.0166
+    }
+   ]
+  },
+  "rain_csound_loop": {
+   "windows": 2,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a running stream",
+      "cosine": 0.466,
+      "softmax": 0.7027
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.3779,
+      "softmax": 0.1358
+     },
+     {
+      "label": "static noise",
+      "cosine": 0.3652,
+      "softmax": 0.1072
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.241,
+      "softmax": 0.0106
+     },
+     {
+      "label": "a click",
+      "cosine": 0.2285,
+      "softmax": 0.0084
+     },
+     {
+      "label": "footsteps in snow",
+      "cosine": 0.2068,
+      "softmax": 0.0056
+     },
+     {
+      "label": "a fan running",
+      "cosine": 0.1931,
+      "softmax": 0.0043
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.1823,
+      "softmax": 0.0035
+     }
+    ],
+    "top_per_window": [
+     "a running stream",
+     "a running stream"
+    ]
+   },
+   "family": {
+    "set": "rain",
+    "ranked": [
+     {
+      "label": "a running stream",
+      "cosine": 0.466,
+      "softmax": 0.7235
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.3779,
+      "softmax": 0.1398
+     },
+     {
+      "label": "static noise",
+      "cosine": 0.3652,
+      "softmax": 0.1103
+     },
+     {
+      "label": "frying food sizzling",
+      "cosine": 0.2828,
+      "softmax": 0.0237
+     },
+     {
+      "label": "wind blowing",
+      "cosine": 0.1291,
+      "softmax": 0.0013
+     },
+     {
+      "label": "a fire crackling",
+      "cosine": 0.1281,
+      "softmax": 0.0013
+     }
+    ],
+    "top_per_window": [
+     "a running stream",
+     "a running stream"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a running stream",
+     "cosine": 0.4761,
+     "softmax": 0.7714
+    },
+    {
+     "label": "rain falling",
+     "cosine": 0.4025,
+     "softmax": 0.1954
+    }
+   ]
+  },
+  "wind_csound_loop": {
+   "windows": 2,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.3263,
+      "softmax": 0.474
+     },
+     {
+      "label": "wind blowing",
+      "cosine": 0.2847,
+      "softmax": 0.218
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2439,
+      "softmax": 0.1018
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.2143,
+      "softmax": 0.0586
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1993,
+      "softmax": 0.0443
+     },
+     {
+      "label": "a synthesizer drone",
+      "cosine": 0.1671,
+      "softmax": 0.0243
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.1559,
+      "softmax": 0.0197
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.1436,
+      "softmax": 0.0157
+     }
+    ],
+    "top_per_window": [
+     "a futuristic spaceship engine",
+     "a futuristic spaceship engine"
+    ]
+   },
+   "family": {
+    "set": "wind",
+    "ranked": [
+     {
+      "label": "ocean waves",
+      "cosine": 0.3481,
+      "softmax": 0.6963
+     },
+     {
+      "label": "wind blowing",
+      "cosine": 0.2847,
+      "softmax": 0.2134
+     },
+     {
+      "label": "a waterfall",
+      "cosine": 0.2105,
+      "softmax": 0.0534
+     },
+     {
+      "label": "traffic passing",
+      "cosine": 0.1526,
+      "softmax": 0.0181
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.1436,
+      "softmax": 0.0153
+     },
+     {
+      "label": "static noise",
+      "cosine": 0.0641,
+      "softmax": 0.0035
+     }
+    ],
+    "top_per_window": [
+     "ocean waves",
+     "ocean waves"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "ocean waves",
+     "cosine": 0.3744,
+     "softmax": 0.8168
+    },
+    {
+     "label": "wind blowing",
+     "cosine": 0.2783,
+     "softmax": 0.136
+    }
+   ]
+  },
+  "calm_mix": {
+   "windows": 3,
+   "broad": {
+    "ranked": [
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.5776,
+      "softmax": 0.9605
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.3937,
+      "softmax": 0.0311
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.3029,
+      "softmax": 0.0057
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.1829,
+      "softmax": 0.0006
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1754,
+      "softmax": 0.0005
+     },
+     {
+      "label": "a synthesizer drone",
+      "cosine": 0.1411,
+      "softmax": 0.0003
+     },
+     {
+      "label": "a running stream",
+      "cosine": 0.124,
+      "softmax": 0.0002
+     },
+     {
+      "label": "footsteps in snow",
+      "cosine": 0.1091,
+      "softmax": 0.0002
+     }
+    ],
+    "top_per_window": [
+     "calm instrumental music",
+     "calm instrumental music",
+     "calm instrumental music"
+    ]
+   },
+   "family": {
+    "set": "music",
+    "ranked": [
+     {
+      "label": "calm peaceful instrumental music",
+      "cosine": 0.6075,
+      "softmax": 0.5769
+     },
+     {
+      "label": "sad orchestral music",
+      "cosine": 0.5879,
+      "softmax": 0.4005
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.3937,
+      "softmax": 0.0107
+     },
+     {
+      "label": "heroic epic music",
+      "cosine": 0.3841,
+      "softmax": 0.0089
+     },
+     {
+      "label": "upbeat dance music",
+      "cosine": 0.3252,
+      "softmax": 0.003
+     }
+    ],
+    "top_per_window": [
+     "calm peaceful instrumental music",
+     "calm peaceful instrumental music",
+     "calm peaceful instrumental music"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "calm peaceful instrumental music",
+     "cosine": 0.6112,
+     "softmax": 0.8521
+    },
+    {
+     "label": "sad orchestral music",
+     "cosine": 0.4973,
+     "softmax": 0.1017
+    }
+   ]
+  },
+  "tension_mix": {
+   "windows": 2,
+   "broad": {
+    "ranked": [
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.5953,
+      "softmax": 0.7403
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.535,
+      "softmax": 0.2399
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.3918,
+      "softmax": 0.0166
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.223,
+      "softmax": 0.0007
+     },
+     {
+      "label": "a synthesizer drone",
+      "cosine": 0.1981,
+      "softmax": 0.0004
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.1891,
+      "softmax": 0.0004
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.168,
+      "softmax": 0.0003
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.1572,
+      "softmax": 0.0002
+     }
+    ],
+    "top_per_window": [
+     "tense suspenseful music",
+     "tense suspenseful music"
+    ]
+   },
+   "family": {
+    "set": "music",
+    "ranked": [
+     {
+      "label": "sad orchestral music",
+      "cosine": 0.6071,
+      "softmax": 0.4523
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.5953,
+      "softmax": 0.3636
+     },
+     {
+      "label": "heroic epic music",
+      "cosine": 0.5308,
+      "softmax": 0.109
+     },
+     {
+      "label": "calm peaceful instrumental music",
+      "cosine": 0.5054,
+      "softmax": 0.0678
+     },
+     {
+      "label": "upbeat dance music",
+      "cosine": 0.3857,
+      "softmax": 0.0073
+     }
+    ],
+    "top_per_window": [
+     "sad orchestral music",
+     "sad orchestral music"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "tense suspenseful music",
+     "cosine": 0.6079,
+     "softmax": 0.4404
+    },
+    {
+     "label": "sad orchestral music",
+     "cosine": 0.5706,
+     "softmax": 0.2198
+    }
+   ]
+  },
+  "control_groan": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a person groaning",
+      "cosine": 0.5276,
+      "softmax": 0.9927
+     },
+     {
+      "label": "a creaking hinge",
+      "cosine": 0.1643,
+      "softmax": 0.0011
+     },
+     {
+      "label": "a person speaking",
+      "cosine": 0.1598,
+      "softmax": 0.001
+     },
+     {
+      "label": "footsteps on a wooden floor",
+      "cosine": 0.1415,
+      "softmax": 0.0007
+     },
+     {
+      "label": "a door opening",
+      "cosine": 0.1316,
+      "softmax": 0.0006
+     },
+     {
+      "label": "wind blowing",
+      "cosine": 0.1152,
+      "softmax": 0.0005
+     },
+     {
+      "label": "a door closing",
+      "cosine": 0.1101,
+      "softmax": 0.0004
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.1018,
+      "softmax": 0.0004
+     }
+    ],
+    "top_per_window": [
+     "a person groaning"
+    ]
+   }
+  },
+  "control_sonar": {
+   "windows": 2,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer drone",
+      "cosine": 0.344,
+      "softmax": 0.6105
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.262,
+      "softmax": 0.1323
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2457,
+      "softmax": 0.0975
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.2275,
+      "softmax": 0.0694
+     },
+     {
+      "label": "an electric transformer buzzing",
+      "cosine": 0.1881,
+      "softmax": 0.0333
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1433,
+      "softmax": 0.0144
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.1392,
+      "softmax": 0.0134
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.0943,
+      "softmax": 0.0058
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer drone",
+     "a synthesizer drone"
+    ]
+   }
+  },
+  "control_edm": {
+   "windows": 2,
+   "broad": {
+    "ranked": [
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.2323,
+      "softmax": 0.5197
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.1744,
+      "softmax": 0.1766
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1545,
+      "softmax": 0.1218
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1286,
+      "softmax": 0.075
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.1221,
+      "softmax": 0.0665
+     },
+     {
+      "label": "a person groaning",
+      "cosine": 0.0088,
+      "softmax": 0.008
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": -0.0106,
+      "softmax": 0.0056
+     },
+     {
+      "label": "wind blowing",
+      "cosine": -0.0399,
+      "softmax": 0.0032
+     }
+    ],
+    "top_per_window": [
+     "calm instrumental music",
+     "calm instrumental music"
+    ]
+   }
+  },
+  "control_whine": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "static noise",
+      "cosine": 0.2307,
+      "softmax": 0.3168
+     },
+     {
+      "label": "a fan running",
+      "cosine": 0.2049,
+      "softmax": 0.1955
+     },
+     {
+      "label": "a car engine",
+      "cosine": 0.1875,
+      "softmax": 0.1413
+     },
+     {
+      "label": "a refrigerator humming",
+      "cosine": 0.1575,
+      "softmax": 0.0808
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1471,
+      "softmax": 0.0665
+     },
+     {
+      "label": "an electric transformer buzzing",
+      "cosine": 0.1142,
+      "softmax": 0.036
+     },
+     {
+      "label": "rain falling",
+      "cosine": 0.1089,
+      "softmax": 0.0326
+     },
+     {
+      "label": "a person speaking",
+      "cosine": 0.093,
+      "softmax": 0.0242
+     }
+    ],
+    "top_per_window": [
+     "static noise"
+    ]
+   }
+  },
+  "walk_wood": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a drum beat",
+      "cosine": 0.2701,
+      "softmax": 0.292
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.2576,
+      "softmax": 0.2311
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.2318,
+      "softmax": 0.1427
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.2168,
+      "softmax": 0.1079
+     },
+     {
+      "label": "a fire crackling",
+      "cosine": 0.2018,
+      "softmax": 0.0816
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1327,
+      "softmax": 0.0225
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.1269,
+      "softmax": 0.0202
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.1047,
+      "softmax": 0.0133
+     }
+    ],
+    "top_per_window": [
+     "a drum beat"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.2485,
+      "softmax": 0.9383
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0691,
+      "softmax": 0.033
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.0568,
+      "softmax": 0.0262
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": -0.071,
+      "softmax": 0.0024
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.1624,
+     "softmax": 0.8375
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0387,
+     "softmax": 0.0833
+    }
+   ]
+  },
+  "walk_gravel": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "footsteps on gravel",
+      "cosine": 0.181,
+      "softmax": 0.2157
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.1715,
+      "softmax": 0.1807
+     },
+     {
+      "label": "a drum beat",
+      "cosine": 0.1435,
+      "softmax": 0.1071
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.1213,
+      "softmax": 0.0707
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1212,
+      "softmax": 0.0706
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.1198,
+      "softmax": 0.0688
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.1118,
+      "softmax": 0.0593
+     },
+     {
+      "label": "footsteps in snow",
+      "cosine": 0.0999,
+      "softmax": 0.0475
+     }
+    ],
+    "top_per_window": [
+     "footsteps on gravel"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.2596,
+      "softmax": 0.8107
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.1547,
+      "softmax": 0.1145
+     },
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.1191,
+      "softmax": 0.0589
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0489,
+      "softmax": 0.0159
+     }
+    ],
+    "top_per_window": [
+     "a footstep on gravel"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.2123,
+     "softmax": 0.7304
+    },
+    {
+     "label": "a footstep in snow",
+     "cosine": 0.1379,
+     "softmax": 0.182
+    }
+   ]
+  },
+  "walk_metal": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.3123,
+      "softmax": 0.4227
+     },
+     {
+      "label": "electronic beeping",
+      "cosine": 0.2738,
+      "softmax": 0.2063
+     },
+     {
+      "label": "glass breaking",
+      "cosine": 0.2218,
+      "softmax": 0.0781
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.1727,
+      "softmax": 0.0312
+     },
+     {
+      "label": "a click",
+      "cosine": 0.1726,
+      "softmax": 0.0312
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.1693,
+      "softmax": 0.0293
+     },
+     {
+      "label": "a futuristic spaceship engine",
+      "cosine": 0.1673,
+      "softmax": 0.0283
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.1641,
+      "softmax": 0.0266
+     }
+    ],
+    "top_per_window": [
+     "a synthesizer melody"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.2103,
+      "softmax": 0.8336
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.1012,
+      "softmax": 0.1089
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0479,
+      "softmax": 0.0403
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.0022,
+      "softmax": 0.0172
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.1315,
+     "softmax": 0.607
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0875,
+     "softmax": 0.2674
+    }
+   ]
+  },
+  "walk_snow": {
+   "windows": 1,
+   "broad": {
+    "ranked": [
+     {
+      "label": "a drum beat",
+      "cosine": 0.2098,
+      "softmax": 0.4189
+     },
+     {
+      "label": "a synthesizer melody",
+      "cosine": 0.1732,
+      "softmax": 0.2116
+     },
+     {
+      "label": "something hitting a surface",
+      "cosine": 0.147,
+      "softmax": 0.13
+     },
+     {
+      "label": "tense suspenseful music",
+      "cosine": 0.0954,
+      "softmax": 0.0495
+     },
+     {
+      "label": "footsteps on metal",
+      "cosine": 0.084,
+      "softmax": 0.0401
+     },
+     {
+      "label": "footsteps on sand",
+      "cosine": 0.074,
+      "softmax": 0.0332
+     },
+     {
+      "label": "calm instrumental music",
+      "cosine": 0.041,
+      "softmax": 0.018
+     },
+     {
+      "label": "a click",
+      "cosine": 0.0221,
+      "softmax": 0.0126
+     }
+    ],
+    "top_per_window": [
+     "a drum beat"
+    ]
+   },
+   "family": {
+    "set": "surface",
+    "ranked": [
+     {
+      "label": "a footstep on metal",
+      "cosine": 0.1676,
+      "softmax": 0.6532
+     },
+     {
+      "label": "a footstep on gravel",
+      "cosine": 0.1129,
+      "softmax": 0.2353
+     },
+     {
+      "label": "a footstep in snow",
+      "cosine": 0.041,
+      "softmax": 0.0616
+     },
+     {
+      "label": "a footstep on a wooden floor",
+      "cosine": 0.0297,
+      "softmax": 0.0498
+     }
+    ],
+    "top_per_window": [
+     "a footstep on metal"
+    ]
+   },
+   "family_bare_prompt": [
+    {
+     "label": "a footstep on metal",
+     "cosine": 0.1143,
+     "softmax": 0.5953
+    },
+    {
+     "label": "a footstep on gravel",
+     "cosine": 0.0579,
+     "softmax": 0.2078
+    }
+   ]
+  }
+ },
+ "nearest_audio": {
+  "footstep_wood_1": [
+   {
+    "other": "footstep_wood_2",
+    "cosine": 0.9788
+   },
+   {
+    "other": "footstep_wood_3",
+    "cosine": 0.9739
+   },
+   {
+    "other": "footstep_wood_4",
+    "cosine": 0.9676
+   },
+   {
+    "other": "walk_wood",
+    "cosine": 0.8457
+   }
+  ],
+  "footstep_wood_2": [
+   {
+    "other": "footstep_wood_1",
+    "cosine": 0.9788
+   },
+   {
+    "other": "footstep_wood_4",
+    "cosine": 0.9621
+   },
+   {
+    "other": "footstep_wood_3",
+    "cosine": 0.9617
+   },
+   {
+    "other": "walk_wood",
+    "cosine": 0.8492
+   }
+  ],
+  "footstep_wood_3": [
+   {
+    "other": "footstep_wood_1",
+    "cosine": 0.9739
+   },
+   {
+    "other": "footstep_wood_2",
+    "cosine": 0.9617
+   },
+   {
+    "other": "footstep_wood_4",
+    "cosine": 0.9585
+   },
+   {
+    "other": "walk_wood",
+    "cosine": 0.8498
+   }
+  ],
+  "footstep_wood_4": [
+   {
+    "other": "footstep_wood_1",
+    "cosine": 0.9676
+   },
+   {
+    "other": "footstep_wood_2",
+    "cosine": 0.9621
+   },
+   {
+    "other": "footstep_wood_3",
+    "cosine": 0.9585
+   },
+   {
+    "other": "walk_wood",
+    "cosine": 0.8286
+   }
+  ],
+  "footstep_gravel_1": [
+   {
+    "other": "footstep_gravel_2",
+    "cosine": 0.9117
+   },
+   {
+    "other": "footstep_gravel_4",
+    "cosine": 0.909
+   },
+   {
+    "other": "footstep_gravel_3",
+    "cosine": 0.9073
+   },
+   {
+    "other": "footstep_snow_3",
+    "cosine": 0.7758
+   }
+  ],
+  "footstep_gravel_2": [
+   {
+    "other": "footstep_gravel_3",
+    "cosine": 0.9684
+   },
+   {
+    "other": "footstep_gravel_4",
+    "cosine": 0.9506
+   },
+   {
+    "other": "footstep_gravel_1",
+    "cosine": 0.9117
+   },
+   {
+    "other": "footstep_snow_2",
+    "cosine": 0.7213
+   }
+  ],
+  "footstep_gravel_3": [
+   {
+    "other": "footstep_gravel_2",
+    "cosine": 0.9684
+   },
+   {
+    "other": "footstep_gravel_4",
+    "cosine": 0.9571
+   },
+   {
+    "other": "footstep_gravel_1",
+    "cosine": 0.9073
+   },
+   {
+    "other": "footstep_snow_2",
+    "cosine": 0.7608
+   }
+  ],
+  "footstep_gravel_4": [
+   {
+    "other": "footstep_gravel_3",
+    "cosine": 0.9571
+   },
+   {
+    "other": "footstep_gravel_2",
+    "cosine": 0.9506
+   },
+   {
+    "other": "footstep_gravel_1",
+    "cosine": 0.909
+   },
+   {
+    "other": "footstep_snow_2",
+    "cosine": 0.786
+   }
+  ],
+  "footstep_metal_1": [
+   {
+    "other": "footstep_metal_2",
+    "cosine": 0.9588
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.9534
+   },
+   {
+    "other": "walk_metal",
+    "cosine": 0.9523
+   },
+   {
+    "other": "footstep_metal_4",
+    "cosine": 0.9509
+   }
+  ],
+  "footstep_metal_2": [
+   {
+    "other": "footstep_metal_4",
+    "cosine": 0.9689
+   },
+   {
+    "other": "footstep_metal_1",
+    "cosine": 0.9588
+   },
+   {
+    "other": "walk_metal",
+    "cosine": 0.9586
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.9471
+   }
+  ],
+  "footstep_metal_3": [
+   {
+    "other": "walk_metal",
+    "cosine": 0.9584
+   },
+   {
+    "other": "footstep_metal_1",
+    "cosine": 0.9534
+   },
+   {
+    "other": "footstep_metal_2",
+    "cosine": 0.9471
+   },
+   {
+    "other": "footstep_metal_4",
+    "cosine": 0.9191
+   }
+  ],
+  "footstep_metal_4": [
+   {
+    "other": "footstep_metal_2",
+    "cosine": 0.9689
+   },
+   {
+    "other": "footstep_metal_1",
+    "cosine": 0.9509
+   },
+   {
+    "other": "walk_metal",
+    "cosine": 0.9392
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.9191
+   }
+  ],
+  "footstep_snow_1": [
+   {
+    "other": "footstep_snow_3",
+    "cosine": 0.9786
+   },
+   {
+    "other": "footstep_snow_4",
+    "cosine": 0.9615
+   },
+   {
+    "other": "footstep_snow_2",
+    "cosine": 0.9247
+   },
+   {
+    "other": "walk_snow",
+    "cosine": 0.8477
+   }
+  ],
+  "footstep_snow_2": [
+   {
+    "other": "footstep_snow_3",
+    "cosine": 0.9541
+   },
+   {
+    "other": "footstep_snow_4",
+    "cosine": 0.9268
+   },
+   {
+    "other": "footstep_snow_1",
+    "cosine": 0.9247
+   },
+   {
+    "other": "walk_snow",
+    "cosine": 0.8015
+   }
+  ],
+  "footstep_snow_3": [
+   {
+    "other": "footstep_snow_1",
+    "cosine": 0.9786
+   },
+   {
+    "other": "footstep_snow_2",
+    "cosine": 0.9541
+   },
+   {
+    "other": "footstep_snow_4",
+    "cosine": 0.9412
+   },
+   {
+    "other": "walk_snow",
+    "cosine": 0.8471
+   }
+  ],
+  "footstep_snow_4": [
+   {
+    "other": "footstep_snow_1",
+    "cosine": 0.9615
+   },
+   {
+    "other": "footstep_snow_3",
+    "cosine": 0.9412
+   },
+   {
+    "other": "footstep_snow_2",
+    "cosine": 0.9268
+   },
+   {
+    "other": "walk_snow",
+    "cosine": 0.8163
+   }
+  ],
+  "door_open": [
+   {
+    "other": "walk_metal",
+    "cosine": 0.6717
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.6425
+   },
+   {
+    "other": "footstep_metal_1",
+    "cosine": 0.6259
+   },
+   {
+    "other": "footstep_metal_4",
+    "cosine": 0.5928
+   }
+  ],
+  "door_close": [
+   {
+    "other": "door_open",
+    "cosine": 0.5898
+   },
+   {
+    "other": "footstep_metal_1",
+    "cosine": 0.5474
+   },
+   {
+    "other": "walk_metal",
+    "cosine": 0.5191
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.5186
+   }
+  ],
+  "glass_csound": [
+   {
+    "other": "walk_metal",
+    "cosine": 0.6495
+   },
+   {
+    "other": "footstep_metal_4",
+    "cosine": 0.6358
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.6253
+   },
+   {
+    "other": "walk_wood",
+    "cosine": 0.6079
+   }
+  ],
+  "fridge_loop": [
+   {
+    "other": "drone_loop",
+    "cosine": 0.1351
+   },
+   {
+    "other": "rain_csound_loop",
+    "cosine": 0.0987
+   },
+   {
+    "other": "wind_csound_loop",
+    "cosine": 0.0878
+   },
+   {
+    "other": "footstep_wood_3",
+    "cosine": 0.0551
+   }
+  ],
+  "drone_loop": [
+   {
+    "other": "door_open",
+    "cosine": 0.4868
+   },
+   {
+    "other": "tension_mix",
+    "cosine": 0.4221
+   },
+   {
+    "other": "calm_mix",
+    "cosine": 0.4098
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.3807
+   }
+  ],
+  "rain_csound_loop": [
+   {
+    "other": "wind_csound_loop",
+    "cosine": 0.3233
+   },
+   {
+    "other": "calm_mix",
+    "cosine": 0.1291
+   },
+   {
+    "other": "walk_gravel",
+    "cosine": 0.1136
+   },
+   {
+    "other": "glass_csound",
+    "cosine": 0.113
+   }
+  ],
+  "wind_csound_loop": [
+   {
+    "other": "rain_csound_loop",
+    "cosine": 0.3233
+   },
+   {
+    "other": "drone_loop",
+    "cosine": 0.3161
+   },
+   {
+    "other": "footstep_wood_4",
+    "cosine": 0.3039
+   },
+   {
+    "other": "footstep_metal_2",
+    "cosine": 0.2995
+   }
+  ],
+  "calm_mix": [
+   {
+    "other": "tension_mix",
+    "cosine": 0.6816
+   },
+   {
+    "other": "drone_loop",
+    "cosine": 0.4098
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.2904
+   },
+   {
+    "other": "footstep_metal_2",
+    "cosine": 0.2858
+   }
+  ],
+  "tension_mix": [
+   {
+    "other": "calm_mix",
+    "cosine": 0.6816
+   },
+   {
+    "other": "drone_loop",
+    "cosine": 0.4221
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.2486
+   },
+   {
+    "other": "footstep_metal_2",
+    "cosine": 0.232
+   }
+  ],
+  "walk_wood": [
+   {
+    "other": "footstep_wood_3",
+    "cosine": 0.8498
+   },
+   {
+    "other": "footstep_wood_2",
+    "cosine": 0.8492
+   },
+   {
+    "other": "footstep_wood_1",
+    "cosine": 0.8457
+   },
+   {
+    "other": "footstep_wood_4",
+    "cosine": 0.8286
+   }
+  ],
+  "walk_gravel": [
+   {
+    "other": "footstep_gravel_1",
+    "cosine": 0.7242
+   },
+   {
+    "other": "footstep_snow_1",
+    "cosine": 0.6979
+   },
+   {
+    "other": "walk_snow",
+    "cosine": 0.6883
+   },
+   {
+    "other": "footstep_snow_4",
+    "cosine": 0.6761
+   }
+  ],
+  "walk_metal": [
+   {
+    "other": "footstep_metal_2",
+    "cosine": 0.9586
+   },
+   {
+    "other": "footstep_metal_3",
+    "cosine": 0.9584
+   },
+   {
+    "other": "footstep_metal_1",
+    "cosine": 0.9523
+   },
+   {
+    "other": "footstep_metal_4",
+    "cosine": 0.9392
+   }
+  ],
+  "walk_snow": [
+   {
+    "other": "footstep_snow_1",
+    "cosine": 0.8477
+   },
+   {
+    "other": "footstep_snow_3",
+    "cosine": 0.8471
+   },
+   {
+    "other": "footstep_snow_4",
+    "cosine": 0.8163
+   },
+   {
+    "other": "footstep_snow_2",
+    "cosine": 0.8015
+   }
+  ]
+ },
+ "similarity": {
+  "names": [
+   "footstep_wood_1",
+   "footstep_wood_2",
+   "footstep_wood_3",
+   "footstep_wood_4",
+   "footstep_gravel_1",
+   "footstep_gravel_2",
+   "footstep_gravel_3",
+   "footstep_gravel_4",
+   "footstep_metal_1",
+   "footstep_metal_2",
+   "footstep_metal_3",
+   "footstep_metal_4",
+   "footstep_snow_1",
+   "footstep_snow_2",
+   "footstep_snow_3",
+   "footstep_snow_4",
+   "door_open",
+   "door_close",
+   "glass_csound",
+   "fridge_loop",
+   "drone_loop",
+   "rain_csound_loop",
+   "wind_csound_loop",
+   "calm_mix",
+   "tension_mix",
+   "walk_wood",
+   "walk_gravel",
+   "walk_metal",
+   "walk_snow"
+  ],
+  "cosine": [
+   [
+    1.0,
+    0.9789999723434448,
+    0.9739999771118164,
+    0.9679999947547913,
+    0.382999986410141,
+    0.18700000643730164,
+    0.20600000023841858,
+    0.2680000066757202,
+    0.7639999985694885,
+    0.7020000219345093,
+    0.6460000276565552,
+    0.7770000100135803,
+    0.35899999737739563,
+    0.36399999260902405,
+    0.40299999713897705,
+    0.38999998569488525,
+    0.46700000762939453,
+    0.4359999895095825,
+    0.550000011920929,
+    0.032999999821186066,
+    0.1889999955892563,
+    0.04100000113248825,
+    0.24300000071525574,
+    0.13099999725818634,
+    0.07400000095367432,
+    0.8460000157356262,
+    0.4569999873638153,
+    0.6679999828338623,
+    0.3230000138282776
+   ],
+   [
+    0.9789999723434448,
+    1.0,
+    0.9620000123977661,
+    0.9620000123977661,
+    0.3440000116825104,
+    0.1420000046491623,
+    0.16300000250339508,
+    0.20800000429153442,
+    0.753000020980835,
+    0.699999988079071,
+    0.6420000195503235,
+    0.7829999923706055,
+    0.33000001311302185,
+    0.3019999861717224,
+    0.3610000014305115,
+    0.3659999966621399,
+    0.49900001287460327,
+    0.4449999928474426,
+    0.5580000281333923,
+    0.004999999888241291,
+    0.18199999630451202,
+    -0.004000000189989805,
+    0.2029999941587448,
+    0.1379999965429306,
+    0.08299999684095383,
+    0.8489999771118164,
+    0.44999998807907104,
+    0.671999990940094,
+    0.30300000309944153
+   ],
+   [
+    0.9739999771118164,
+    0.9620000123977661,
+    1.0,
+    0.9589999914169312,
+    0.3160000145435333,
+    0.15000000596046448,
+    0.1679999977350235,
+    0.2199999988079071,
+    0.7519999742507935,
+    0.7049999833106995,
+    0.6489999890327454,
+    0.7540000081062317,
+    0.34700000286102295,
+    0.35100001096725464,
+    0.38600000739097595,
+    0.37599998712539673,
+    0.45899999141693115,
+    0.41200000047683716,
+    0.5149999856948853,
+    0.054999999701976776,
+    0.21799999475479126,
+    0.006000000052154064,
+    0.24199999868869781,
+    0.18799999356269836,
+    0.14300000667572021,
+    0.8500000238418579,
+    0.42899999022483826,
+    0.6579999923706055,
+    0.3310000002384186
+   ],
+   [
+    0.9679999947547913,
+    0.9620000123977661,
+    0.9589999914169312,
+    1.0,
+    0.33899998664855957,
+    0.15199999511241913,
+    0.17900000512599945,
+    0.22200000286102295,
+    0.765999972820282,
+    0.7279999852180481,
+    0.6790000200271606,
+    0.796999990940094,
+    0.34200000762939453,
+    0.3330000042915344,
+    0.37700000405311584,
+    0.3779999911785126,
+    0.46799999475479126,
+    0.44999998807907104,
+    0.5799999833106995,
+    0.017999999225139618,
+    0.20200000703334808,
+    0.032999999821186066,
+    0.30399999022483826,
+    0.17299999296665192,
+    0.08500000089406967,
+    0.8289999961853027,
+    0.4309999942779541,
+    0.6859999895095825,
+    0.3190000057220459
+   ],
+   [
+    0.382999986410141,
+    0.3440000116825104,
+    0.3160000145435333,
+    0.33899998664855957,
+    1.0,
+    0.9120000004768372,
+    0.9070000052452087,
+    0.9089999794960022,
+    0.17900000512599945,
+    0.1340000033378601,
+    0.16300000250339508,
+    0.2150000035762787,
+    0.7720000147819519,
+    0.7749999761581421,
+    0.7760000228881836,
+    0.7319999933242798,
+    -0.05000000074505806,
+    0.04800000041723251,
+    0.2150000035762787,
+    0.017000000923871994,
+    -0.09300000220537186,
+    0.04100000113248825,
+    0.1469999998807907,
+    -0.004000000189989805,
+    -0.04600000008940697,
+    0.2029999941587448,
+    0.7239999771118164,
+    0.12099999934434891,
+    0.5460000038146973
+   ],
+   [
+    0.18700000643730164,
+    0.1420000046491623,
+    0.15000000596046448,
+    0.15199999511241913,
+    0.9120000004768372,
+    1.0,
+    0.9679999947547913,
+    0.9509999752044678,
+    0.006000000052154064,
+    -0.03700000047683716,
+    0.0010000000474974513,
+    0.017999999225139618,
+    0.6679999828338623,
+    0.7210000157356262,
+    0.6650000214576721,
+    0.640999972820282,
+    -0.2240000069141388,
+    -0.10300000011920929,
+    0.08799999952316284,
+    0.04399999976158142,
+    -0.12300000339746475,
+    -0.003000000026077032,
+    0.06400000303983688,
+    0.009999999776482582,
+    -0.061000000685453415,
+    -0.00800000037997961,
+    0.5709999799728394,
+    -0.04699999839067459,
+    0.41100001335144043
+   ],
+   [
+    0.20600000023841858,
+    0.16300000250339508,
+    0.1679999977350235,
+    0.17900000512599945,
+    0.9070000052452087,
+    0.9679999947547913,
+    1.0,
+    0.9570000171661377,
+    0.02500000037252903,
+    0.006000000052154064,
+    0.026000000536441803,
+    0.05400000140070915,
+    0.7059999704360962,
+    0.7609999775886536,
+    0.6949999928474426,
+    0.7110000252723694,
+    -0.1770000010728836,
+    -0.03200000151991844,
+    0.11800000071525574,
+    0.024000000208616257,
+    -0.09200000017881393,
+    0.004000000189989805,
+    0.11100000143051147,
+    0.017999999225139618,
+    -0.05400000140070915,
+    0.0430000014603138,
+    0.6340000033378601,
+    -0.017000000923871994,
+    0.46799999475479126
+   ],
+   [
+    0.2680000066757202,
+    0.20800000429153442,
+    0.2199999988079071,
+    0.22200000286102295,
+    0.9089999794960022,
+    0.9509999752044678,
+    0.9570000171661377,
+    1.0,
+    0.07900000363588333,
+    0.041999999433755875,
+    0.06800000369548798,
+    0.08500000089406967,
+    0.6940000057220459,
+    0.7860000133514404,
+    0.7049999833106995,
+    0.703000009059906,
+    -0.1289999932050705,
+    -0.01899999938905239,
+    0.15399999916553497,
+    0.032999999821186066,
+    -0.08100000023841858,
+    0.02800000086426735,
+    0.12200000137090683,
+    -0.01600000075995922,
+    -0.08900000154972076,
+    0.09700000286102295,
+    0.6439999938011169,
+    0.020999999716877937,
+    0.47999998927116394
+   ],
+   [
+    0.7639999985694885,
+    0.753000020980835,
+    0.7519999742507935,
+    0.765999972820282,
+    0.17900000512599945,
+    0.006000000052154064,
+    0.02500000037252903,
+    0.07900000363588333,
+    1.0,
+    0.9589999914169312,
+    0.953000009059906,
+    0.9509999752044678,
+    0.2750000059604645,
+    0.24899999797344208,
+    0.30399999022483826,
+    0.2800000011920929,
+    0.6259999871253967,
+    0.546999990940094,
+    0.5830000042915344,
+    -0.017999999225139618,
+    0.3529999852180481,
+    0.09399999678134918,
+    0.23600000143051147,
+    0.2549999952316284,
+    0.2160000056028366,
+    0.777999997138977,
+    0.37599998712539673,
+    0.9520000219345093,
+    0.3449999988079071
+   ],
+   [
+    0.7020000219345093,
+    0.699999988079071,
+    0.7049999833106995,
+    0.7279999852180481,
+    0.1340000033378601,
+    -0.03700000047683716,
+    0.006000000052154064,
+    0.041999999433755875,
+    0.9589999914169312,
+    1.0,
+    0.9470000267028809,
+    0.968999981880188,
+    0.24699999392032623,
+    0.2070000022649765,
+    0.26499998569488525,
+    0.2549999952316284,
+    0.5879999995231628,
+    0.49900001287460327,
+    0.5699999928474426,
+    -0.006000000052154064,
+    0.37299999594688416,
+    0.10300000011920929,
+    0.30000001192092896,
+    0.28600001335144043,
+    0.23199999332427979,
+    0.7889999747276306,
+    0.38600000739097595,
+    0.9589999914169312,
+    0.34200000762939453
+   ],
+   [
+    0.6460000276565552,
+    0.6420000195503235,
+    0.6489999890327454,
+    0.6790000200271606,
+    0.16300000250339508,
+    0.0010000000474974513,
+    0.026000000536441803,
+    0.06800000369548798,
+    0.953000009059906,
+    0.9470000267028809,
+    1.0,
+    0.9190000295639038,
+    0.2879999876022339,
+    0.25999999046325684,
+    0.31299999356269836,
+    0.28700000047683716,
+    0.6430000066757202,
+    0.5189999938011169,
+    0.625,
+    -0.03200000151991844,
+    0.38100001215934753,
+    0.09300000220537186,
+    0.24300000071525574,
+    0.28999999165534973,
+    0.24899999797344208,
+    0.7110000252723694,
+    0.38100001215934753,
+    0.9580000042915344,
+    0.3970000147819519
+   ],
+   [
+    0.7770000100135803,
+    0.7829999923706055,
+    0.7540000081062317,
+    0.796999990940094,
+    0.2150000035762787,
+    0.017999999225139618,
+    0.05400000140070915,
+    0.08500000089406967,
+    0.9509999752044678,
+    0.968999981880188,
+    0.9190000295639038,
+    1.0,
+    0.25999999046325684,
+    0.2150000035762787,
+    0.2809999883174896,
+    0.2759999930858612,
+    0.5929999947547913,
+    0.515999972820282,
+    0.6359999775886536,
+    -0.019999999552965164,
+    0.33799999952316284,
+    0.08399999886751175,
+    0.2980000078678131,
+    0.23899999260902405,
+    0.16300000250339508,
+    0.8040000200271606,
+    0.4169999957084656,
+    0.9390000104904175,
+    0.3240000009536743
+   ],
+   [
+    0.35899999737739563,
+    0.33000001311302185,
+    0.34700000286102295,
+    0.34200000762939453,
+    0.7720000147819519,
+    0.6679999828338623,
+    0.7059999704360962,
+    0.6940000057220459,
+    0.2750000059604645,
+    0.24699999392032623,
+    0.2879999876022339,
+    0.25999999046325684,
+    1.0,
+    0.925000011920929,
+    0.9789999723434448,
+    0.9620000123977661,
+    0.05900000035762787,
+    0.25600001215934753,
+    0.17499999701976776,
+    -0.006000000052154064,
+    -0.012000000104308128,
+    0.05400000140070915,
+    0.23899999260902405,
+    0.057999998331069946,
+    0.06700000166893005,
+    0.2720000147819519,
+    0.6980000138282776,
+    0.210999995470047,
+    0.8479999899864197
+   ],
+   [
+    0.36399999260902405,
+    0.3019999861717224,
+    0.35100001096725464,
+    0.3330000042915344,
+    0.7749999761581421,
+    0.7210000157356262,
+    0.7609999775886536,
+    0.7860000133514404,
+    0.24899999797344208,
+    0.2070000022649765,
+    0.25999999046325684,
+    0.2150000035762787,
+    0.925000011920929,
+    1.0,
+    0.9539999961853027,
+    0.9269999861717224,
+    0.05900000035762787,
+    0.210999995470047,
+    0.18000000715255737,
+    0.014999999664723873,
+    -0.013000000268220901,
+    0.035999998450279236,
+    0.2680000066757202,
+    0.03200000151991844,
+    -0.004000000189989805,
+    0.23800000548362732,
+    0.6299999952316284,
+    0.17000000178813934,
+    0.8019999861717224
+   ],
+   [
+    0.40299999713897705,
+    0.3610000014305115,
+    0.38600000739097595,
+    0.37700000405311584,
+    0.7760000228881836,
+    0.6650000214576721,
+    0.6949999928474426,
+    0.7049999833106995,
+    0.30399999022483826,
+    0.26499998569488525,
+    0.31299999356269836,
+    0.2809999883174896,
+    0.9789999723434448,
+    0.9539999961853027,
+    1.0,
+    0.9409999847412109,
+    0.09200000017881393,
+    0.28200000524520874,
+    0.20200000703334808,
+    0.013000000268220901,
+    0.007000000216066837,
+    0.04899999871850014,
+    0.25600001215934753,
+    0.054999999701976776,
+    0.05999999865889549,
+    0.30300000309944153,
+    0.6740000247955322,
+    0.2329999953508377,
+    0.847000002861023
+   ],
+   [
+    0.38999998569488525,
+    0.3659999966621399,
+    0.37599998712539673,
+    0.3779999911785126,
+    0.7319999933242798,
+    0.640999972820282,
+    0.7110000252723694,
+    0.703000009059906,
+    0.2800000011920929,
+    0.2549999952316284,
+    0.28700000047683716,
+    0.2759999930858612,
+    0.9620000123977661,
+    0.9269999861717224,
+    0.9409999847412109,
+    1.0,
+    0.09000000357627869,
+    0.28999999165534973,
+    0.1899999976158142,
+    -0.017999999225139618,
+    -0.00800000037997961,
+    0.02500000037252903,
+    0.25699999928474426,
+    0.057999998331069946,
+    0.04100000113248825,
+    0.28700000047683716,
+    0.6759999990463257,
+    0.210999995470047,
+    0.8159999847412109
+   ],
+   [
+    0.46700000762939453,
+    0.49900001287460327,
+    0.45899999141693115,
+    0.46799999475479126,
+    -0.05000000074505806,
+    -0.2240000069141388,
+    -0.1770000010728836,
+    -0.1289999932050705,
+    0.6259999871253967,
+    0.5879999995231628,
+    0.6430000066757202,
+    0.5929999947547913,
+    0.05900000035762787,
+    0.05900000035762787,
+    0.09200000017881393,
+    0.09000000357627869,
+    1.0,
+    0.5899999737739563,
+    0.4699999988079071,
+    -0.1720000058412552,
+    0.4869999885559082,
+    0.04800000041723251,
+    0.26899999380111694,
+    0.19499999284744263,
+    0.164000004529953,
+    0.5429999828338623,
+    0.18700000643730164,
+    0.671999990940094,
+    0.19300000369548798
+   ],
+   [
+    0.4359999895095825,
+    0.4449999928474426,
+    0.41200000047683716,
+    0.44999998807907104,
+    0.04800000041723251,
+    -0.10300000011920929,
+    -0.03200000151991844,
+    -0.01899999938905239,
+    0.546999990940094,
+    0.49900001287460327,
+    0.5189999938011169,
+    0.515999972820282,
+    0.25600001215934753,
+    0.210999995470047,
+    0.28200000524520874,
+    0.28999999165534973,
+    0.5899999737739563,
+    1.0,
+    0.35100001096725464,
+    -0.07400000095367432,
+    0.26600000262260437,
+    0.04100000113248825,
+    0.2709999978542328,
+    0.13099999725818634,
+    0.2290000021457672,
+    0.45399999618530273,
+    0.2150000035762787,
+    0.5189999938011169,
+    0.3529999852180481
+   ],
+   [
+    0.550000011920929,
+    0.5580000281333923,
+    0.5149999856948853,
+    0.5799999833106995,
+    0.2150000035762787,
+    0.08799999952316284,
+    0.11800000071525574,
+    0.15399999916553497,
+    0.5830000042915344,
+    0.5699999928474426,
+    0.625,
+    0.6359999775886536,
+    0.17499999701976776,
+    0.18000000715255737,
+    0.20200000703334808,
+    0.1899999976158142,
+    0.4699999988079071,
+    0.35100001096725464,
+    1.0,
+    -0.11599999666213989,
+    0.16699999570846558,
+    0.11299999803304672,
+    0.13099999725818634,
+    0.10499999672174454,
+    0.012000000104308128,
+    0.6079999804496765,
+    0.4569999873638153,
+    0.6499999761581421,
+    0.2980000078678131
+   ],
+   [
+    0.032999999821186066,
+    0.004999999888241291,
+    0.054999999701976776,
+    0.017999999225139618,
+    0.017000000923871994,
+    0.04399999976158142,
+    0.024000000208616257,
+    0.032999999821186066,
+    -0.017999999225139618,
+    -0.006000000052154064,
+    -0.03200000151991844,
+    -0.019999999552965164,
+    -0.006000000052154064,
+    0.014999999664723873,
+    0.013000000268220901,
+    -0.017999999225139618,
+    -0.1720000058412552,
+    -0.07400000095367432,
+    -0.11599999666213989,
+    1.0,
+    0.13500000536441803,
+    0.0989999994635582,
+    0.08799999952316284,
+    -0.08699999749660492,
+    0.05000000074505806,
+    0.013000000268220901,
+    -0.06499999761581421,
+    -0.06599999964237213,
+    0.014999999664723873
+   ],
+   [
+    0.1889999955892563,
+    0.18199999630451202,
+    0.21799999475479126,
+    0.20200000703334808,
+    -0.09300000220537186,
+    -0.12300000339746475,
+    -0.09200000017881393,
+    -0.08100000023841858,
+    0.3529999852180481,
+    0.37299999594688416,
+    0.38100001215934753,
+    0.33799999952316284,
+    -0.012000000104308128,
+    -0.013000000268220901,
+    0.007000000216066837,
+    -0.00800000037997961,
+    0.4869999885559082,
+    0.26600000262260437,
+    0.16699999570846558,
+    0.13500000536441803,
+    1.0,
+    0.09399999678134918,
+    0.3160000145435333,
+    0.4099999964237213,
+    0.421999990940094,
+    0.24199999868869781,
+    -0.0020000000949949026,
+    0.3610000014305115,
+    -0.0020000000949949026
+   ],
+   [
+    0.04100000113248825,
+    -0.004000000189989805,
+    0.006000000052154064,
+    0.032999999821186066,
+    0.04100000113248825,
+    -0.003000000026077032,
+    0.004000000189989805,
+    0.02800000086426735,
+    0.09399999678134918,
+    0.10300000011920929,
+    0.09300000220537186,
+    0.08399999886751175,
+    0.05400000140070915,
+    0.035999998450279236,
+    0.04899999871850014,
+    0.02500000037252903,
+    0.04800000041723251,
+    0.04100000113248825,
+    0.11299999803304672,
+    0.0989999994635582,
+    0.09399999678134918,
+    1.0,
+    0.3230000138282776,
+    0.1289999932050705,
+    0.010999999940395355,
+    0.07000000029802322,
+    0.11400000005960464,
+    0.08399999886751175,
+    0.08299999684095383
+   ],
+   [
+    0.24300000071525574,
+    0.2029999941587448,
+    0.24199999868869781,
+    0.30399999022483826,
+    0.1469999998807907,
+    0.06400000303983688,
+    0.11100000143051147,
+    0.12200000137090683,
+    0.23600000143051147,
+    0.30000001192092896,
+    0.24300000071525574,
+    0.2980000078678131,
+    0.23899999260902405,
+    0.2680000066757202,
+    0.25600001215934753,
+    0.25699999928474426,
+    0.26899999380111694,
+    0.2709999978542328,
+    0.13099999725818634,
+    0.08799999952316284,
+    0.3160000145435333,
+    0.3230000138282776,
+    1.0,
+    0.2070000022649765,
+    0.15600000321865082,
+    0.1940000057220459,
+    0.14100000262260437,
+    0.23800000548362732,
+    0.2619999945163727
+   ],
+   [
+    0.13099999725818634,
+    0.1379999965429306,
+    0.18799999356269836,
+    0.17299999296665192,
+    -0.004000000189989805,
+    0.009999999776482582,
+    0.017999999225139618,
+    -0.01600000075995922,
+    0.2549999952316284,
+    0.28600001335144043,
+    0.28999999165534973,
+    0.23899999260902405,
+    0.057999998331069946,
+    0.03200000151991844,
+    0.054999999701976776,
+    0.057999998331069946,
+    0.19499999284744263,
+    0.13099999725818634,
+    0.10499999672174454,
+    -0.08699999749660492,
+    0.4099999964237213,
+    0.1289999932050705,
+    0.2070000022649765,
+    1.0,
+    0.6819999814033508,
+    0.12399999797344208,
+    0.05299999937415123,
+    0.23999999463558197,
+    0.05400000140070915
+   ],
+   [
+    0.07400000095367432,
+    0.08299999684095383,
+    0.14300000667572021,
+    0.08500000089406967,
+    -0.04600000008940697,
+    -0.061000000685453415,
+    -0.05400000140070915,
+    -0.08900000154972076,
+    0.2160000056028366,
+    0.23199999332427979,
+    0.24899999797344208,
+    0.16300000250339508,
+    0.06700000166893005,
+    -0.004000000189989805,
+    0.05999999865889549,
+    0.04100000113248825,
+    0.164000004529953,
+    0.2290000021457672,
+    0.012000000104308128,
+    0.05000000074505806,
+    0.421999990940094,
+    0.010999999940395355,
+    0.15600000321865082,
+    0.6819999814033508,
+    1.0,
+    0.18199999630451202,
+    0.06300000101327896,
+    0.23100000619888306,
+    0.11900000274181366
+   ],
+   [
+    0.8460000157356262,
+    0.8489999771118164,
+    0.8500000238418579,
+    0.8289999961853027,
+    0.2029999941587448,
+    -0.00800000037997961,
+    0.0430000014603138,
+    0.09700000286102295,
+    0.777999997138977,
+    0.7889999747276306,
+    0.7110000252723694,
+    0.8040000200271606,
+    0.2720000147819519,
+    0.23800000548362732,
+    0.30300000309944153,
+    0.28700000047683716,
+    0.5429999828338623,
+    0.45399999618530273,
+    0.6079999804496765,
+    0.013000000268220901,
+    0.24199999868869781,
+    0.07000000029802322,
+    0.1940000057220459,
+    0.12399999797344208,
+    0.18199999630451202,
+    1.0,
+    0.5289999842643738,
+    0.781000018119812,
+    0.3869999945163727
+   ],
+   [
+    0.4569999873638153,
+    0.44999998807907104,
+    0.42899999022483826,
+    0.4309999942779541,
+    0.7239999771118164,
+    0.5709999799728394,
+    0.6340000033378601,
+    0.6439999938011169,
+    0.37599998712539673,
+    0.38600000739097595,
+    0.38100001215934753,
+    0.4169999957084656,
+    0.6980000138282776,
+    0.6299999952316284,
+    0.6740000247955322,
+    0.6759999990463257,
+    0.18700000643730164,
+    0.2150000035762787,
+    0.4569999873638153,
+    -0.06499999761581421,
+    -0.0020000000949949026,
+    0.11400000005960464,
+    0.14100000262260437,
+    0.05299999937415123,
+    0.06300000101327896,
+    0.5289999842643738,
+    1.0,
+    0.38600000739097595,
+    0.6880000233650208
+   ],
+   [
+    0.6679999828338623,
+    0.671999990940094,
+    0.6579999923706055,
+    0.6859999895095825,
+    0.12099999934434891,
+    -0.04699999839067459,
+    -0.017000000923871994,
+    0.020999999716877937,
+    0.9520000219345093,
+    0.9589999914169312,
+    0.9580000042915344,
+    0.9390000104904175,
+    0.210999995470047,
+    0.17000000178813934,
+    0.2329999953508377,
+    0.210999995470047,
+    0.671999990940094,
+    0.5189999938011169,
+    0.6499999761581421,
+    -0.06599999964237213,
+    0.3610000014305115,
+    0.08399999886751175,
+    0.23800000548362732,
+    0.23999999463558197,
+    0.23100000619888306,
+    0.781000018119812,
+    0.38600000739097595,
+    1.0,
+    0.335999995470047
+   ],
+   [
+    0.3230000138282776,
+    0.30300000309944153,
+    0.3310000002384186,
+    0.3190000057220459,
+    0.5460000038146973,
+    0.41100001335144043,
+    0.46799999475479126,
+    0.47999998927116394,
+    0.3449999988079071,
+    0.34200000762939453,
+    0.3970000147819519,
+    0.3240000009536743,
+    0.8479999899864197,
+    0.8019999861717224,
+    0.847000002861023,
+    0.8159999847412109,
+    0.19300000369548798,
+    0.3529999852180481,
+    0.2980000078678131,
+    0.014999999664723873,
+    -0.0020000000949949026,
+    0.08299999684095383,
+    0.2619999945163727,
+    0.05400000140070915,
+    0.11900000274181366,
+    0.3869999945163727,
+    0.6880000233650208,
+    0.335999995470047,
+    1.0
+   ]
+  ]
+ },
+ "timing_s": {
+  "imports": 23.22,
+  "model_load": 1.08,
+  "text_embeddings_all_labels": 3.06,
+  "first_inference": 0.55,
+  "per_file_end_to_end": {
+   "footstep_wood_1": [
+    0.324,
+    0.302,
+    0.313
+   ],
+   "footstep_wood_2": [
+    0.307,
+    0.353,
+    0.315
+   ],
+   "footstep_wood_3": [
+    0.418,
+    0.328,
+    0.318
+   ],
+   "footstep_wood_4": [
+    0.367,
+    0.425,
+    0.31
+   ],
+   "footstep_gravel_1": [
+    0.4,
+    0.428,
+    0.327
+   ],
+   "footstep_gravel_2": [
+    0.371,
+    0.398,
+    0.286
+   ],
+   "footstep_gravel_3": [
+    0.417,
+    0.455,
+    0.264
+   ],
+   "footstep_gravel_4": [
+    0.339,
+    0.528,
+    0.289
+   ],
+   "footstep_metal_1": [
+    0.42,
+    0.346,
+    0.299
+   ],
+   "footstep_metal_2": [
+    0.415,
+    0.289,
+    0.325
+   ],
+   "footstep_metal_3": [
+    0.392,
+    0.346,
+    0.283
+   ],
+   "footstep_metal_4": [
+    0.308,
+    0.367,
+    0.281
+   ],
+   "footstep_snow_1": [
+    0.258,
+    0.272,
+    0.292
+   ],
+   "footstep_snow_2": [
+    0.349,
+    0.265,
+    0.265
+   ],
+   "footstep_snow_3": [
+    0.274,
+    0.332,
+    0.254
+   ],
+   "footstep_snow_4": [
+    0.293,
+    0.348,
+    0.285
+   ],
+   "door_open": [
+    0.243,
+    0.412,
+    0.318
+   ],
+   "door_close": [
+    0.256,
+    0.787,
+    0.361
+   ],
+   "glass_csound": [
+    0.257,
+    0.441,
+    0.356
+   ],
+   "fridge_loop": [
+    0.244,
+    0.385,
+    0.335
+   ],
+   "drone_loop": [
+    0.676,
+    0.791,
+    0.694
+   ],
+   "rain_csound_loop": [
+    0.705,
+    0.625,
+    0.764
+   ],
+   "wind_csound_loop": [
+    0.63,
+    0.657,
+    0.622
+   ],
+   "calm_mix": [
+    1.177,
+    1.011,
+    0.981
+   ],
+   "tension_mix": [
+    0.853,
+    0.754,
+    0.788
+   ],
+   "control_groan": [
+    0.429,
+    0.296,
+    0.943
+   ],
+   "control_sonar": [
+    0.735,
+    0.564,
+    1.178
+   ],
+   "control_edm": [
+    0.887,
+    0.545,
+    1.064
+   ],
+   "control_whine": [
+    0.438,
+    0.284,
+    0.36
+   ],
+   "walk_wood": [
+    0.379,
+    0.257,
+    0.346
+   ],
+   "walk_gravel": [
+    0.437,
+    0.234,
+    0.352
+   ],
+   "walk_metal": [
+    0.33,
+    0.25,
+    0.45
+   ],
+   "walk_snow": [
+    0.29,
+    0.296,
+    0.443
+   ]
+  }
+ },
+ "memory_mb": {
+  "after_load": {
+   "rss": 356,
+   "peak_working_set": 360,
+   "peak_commit": 1172
+  },
+  "end": {
+   "rss": 856,
+   "peak_working_set": 884,
+   "peak_commit": 1312
+  }
+ }
+}

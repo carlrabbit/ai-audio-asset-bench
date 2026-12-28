@@ -81,4 +81,4 @@ Planner rationale: CLAP fixed-size embeddings avoid autoregressive decoding; a t
 
 ## Completion note
 
-Not complete; A3 pending. 2026-12-25: implementation delivered for planner and human review. AC-01–AC-10 and AC-12 have evidence; AC-11 has owner feedback recorded in [ACCEPTANCE.md](../../listening/m0001/ACCEPTANCE.md). Report: [M0001 findings](../research/2026-12-25-m0001-findings.md).
+Not complete; A3 executed 2026-12-28 and awaiting planner review ([perception findings](../research/2026-12-28-m0001-perception.md)). 2026-12-25: implementation delivered for planner and human review. AC-01–AC-10 and AC-12 have evidence; AC-11 has owner feedback recorded in [ACCEPTANCE.md](../../listening/m0001/ACCEPTANCE.md). Report: [M0001 findings](../research/2026-12-25-m0001-findings.md).

@@ -1,0 +1,86 @@
+{
+ "control_groan": {
+  "card_code": {
+   "raw": "This audio file features a deep, resonant vocalization, possibly a groan or a sigh. The sound is drawn out and has a somewhat mournful quality. The recording quality is clear, with no noticeable background noise or distortion. The vocalization is the sole element in this file.",
+   "seconds": 11.39
+  },
+  "language_en": {
+   "raw": "The audio features a low, guttural vocalization, possibly a groan or a moan. The sound is drawn out and has a somewhat strained quality, suggesting discomfort or effort. The recording is clear, with no noticeable background noise. The vocalization is the primary focus of the audio.",
+   "seconds": 7.99
+  },
+  "language_en_notimestamps": {
+   "raw": "The audio features a low, guttural vocalization, possibly a groan or a moan. The sound is drawn out and has a somewhat strained quality, suggesting discomfort or effort. The recording is clear, with no noticeable background noise. The vocalization is the primary focus of the audio.",
+   "seconds": 25.57
+  }
+ },
+ "control_sonar": {
+  "card_code": {
+   "raw": "The audio features a distinct, high-pitched, and sustained electronic tone, reminiscent of a sine wave or a similar synthesized sound. This sound is a pure, high-frequency tone, often used for testing audio equipment, as a signal, or as a sound effect in electronic music.",
+   "seconds": 22.71
+  },
+  "language_en": {
+   "raw": "The audio features a distinct, high-pitched, and sustained electronic tone that rapidly sweeps upwards in frequency, creating a sweeping effect. This is followed by a series of shorter, distinct electronic beeps or pulses, which then transition into a continuous, high-pitched, and somewhat distorted electronic tone. This sounds like a synthesized sound effect, possibly used in electronic music, video games, or as a sound design element to create a sense of tension, transition, or an otherworldly atmosphere.",
+   "seconds": 13.21
+  },
+  "language_en_notimestamps": {
+   "raw": "The audio features a distinct, high-pitched, and sustained electronic tone that rapidly sweeps upwards in frequency, creating a sweeping effect. This is followed by a series of shorter, distinct electronic beeps or pulses, which then transition into a continuous, high-pitched, and somewhat distorted electronic tone. This sounds like a synthesized sound effect, possibly used in electronic music, video games, or as a sound design element to create a sense of tension, transition, or an otherworldly atmosphere.",
+   "seconds": 11.79
+  }
+ },
+ "control_edm": {
+  "card_code": {
+   "raw": "The audio features a male voice singing in Korean. The music is upbeat and features a driving rhythm, possibly from a pop or rock genre. The recording quality is clear and well-balanced. The audio is a recording of a Korean pop or rock song, likely a radio broadcast or a live performance. The hint confirms the presence of music.",
+   "seconds": 14.55
+  },
+  "language_en": {
+   "raw": "The audio features a fast-paced, upbeat electronic dance track. A prominent kick drum provides a strong beat, layered with synthesized sounds and a repetitive, melodic synth line. The overall sound is energetic and danceable. This is a clip from an electronic dance music track, likely intended for dancing or club environments. The fast tempo and repetitive elements are typical of genres like house or techno, confirming the hint of music.",
+   "seconds": 9.69
+  },
+  "language_en_notimestamps": {
+   "raw": "The audio features a fast-paced, upbeat electronic dance track. A prominent kick drum provides a strong beat, layered with synthesized sounds and a repetitive, melodic synth line. The overall sound is energetic and danceable. This is a clip from an electronic dance music track, likely intended for dancing or club environments. The fast tempo and repetitive elements are typical of genres like house or techno, confirming the hint of music.",
+   "seconds": 9.74
+  }
+ },
+ "control_whine": {
+  "card_code": {
+   "raw": "The audio features a continuous, high-pitched, and piercing sound that remains constant in its frequency and volume. It has a metallic, almost grinding quality, suggesting friction or a high-speed rotating mechanism. This sound is characteristic of a high-speed rotating machine, possibly a turbine, a large fan, or industrial machinery operating at a very high RPM. The metallic quality suggests metal-on-metal contact.",
+   "seconds": 14.26
+  },
+  "language_en": {
+   "raw": "The audio features a continuous, high-pitched, and piercing sound, resembling a siren or a high-frequency alarm. The sound is sustained and has a distinct, almost mechanical quality, without any breaks or changes in its characteristics. This sound is indicative of an emergency vehicle siren, likely from an ambulance, police car, or fire truck. The sustained nature suggests it is either stationary or moving at a constant speed, creating a sense of urgency or warning.",
+   "seconds": 9.43
+  },
+  "language_en_notimestamps": {
+   "raw": "The audio features a continuous, high-pitched, and piercing sound, resembling a siren or a high-frequency alarm. The sound is sustained and has a distinct, almost mechanical quality, without any breaks or changes in its characteristics. This sound is indicative of an emergency vehicle siren, likely from an ambulance, police car, or fire truck. The sustained nature suggests it is either stationary or moving at a constant speed, creating a sense of urgency or warning.",
+   "seconds": 9.52
+  }
+ },
+ "door_close": {
+  "card_code": {
+   "raw": "thump, ding. The audio contains a single, distinct thump sound, suggesting an impact or a heavy object falling.",
+   "seconds": 9.81
+  },
+  "language_en": {
+   "raw": "A whoosh sound followed by a high-pitched, sustained tone. The audio features a distinct whoosh sound, which is then followed by a sustained, high-pitched tone. This could be a sound effect for a transition, a magical effect, or a sound design element.",
+   "seconds": 7.66
+  },
+  "language_en_notimestamps": {
+   "raw": "A whoosh sound followed by a high-pitched, sustained tone. The audio features a distinct whoosh sound, which is then followed by a sustained, high-pitched tone. This could be a sound effect for a transition, a magical effect, or a sound design element.",
+   "seconds": 7.28
+  }
+ },
+ "drone_loop": {
+  "card_code": {
+   "raw": "Wind music The audio features a piece of music dominated by the sounds of a music box. The characteristic sound of the music box playing a melody is present, creating a delicate and somewhat melancholic atmosphere.",
+   "seconds": 10.68
+  },
+  "language_en": {
+   "raw": "Ambient, ethereal, and melancholic orchestral music. The audio features ethereal and melancholic orchestral music. It is characterized by sustained, high-pitched notes that create a sense of vastness and emotional depth, often used in film scores or ambient compositions to evoke a contemplative or somber mood.",
+   "seconds": 7.9
+  },
+  "language_en_notimestamps": {
+   "raw": "Ambient, ethereal, and melancholic orchestral music. The audio features ethereal and melancholic orchestral music. It is characterized by sustained, high-pitched notes that create a sense of vastness and emotional depth, often used in film scores or ambient compositions to evoke a contemplative or somber mood.",
+   "seconds": 8.18
+  }
+ }
+}

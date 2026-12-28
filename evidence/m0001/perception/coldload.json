@@ -1,0 +1,38 @@
+[
+  {
+    "model": "clap",
+    "imports_s": 14.31,
+    "load_s": 1.14,
+    "process_wall_s": 16.68
+  },
+  {
+    "model": "captioner",
+    "imports_s": 12.45,
+    "load_s": 2.48,
+    "process_wall_s": 16.21
+  },
+  {
+    "model": "clap",
+    "imports_s": 12.72,
+    "load_s": 0.85,
+    "process_wall_s": 14.67
+  },
+  {
+    "model": "captioner",
+    "imports_s": 10.79,
+    "load_s": 1.8,
+    "process_wall_s": 13.81
+  },
+  {
+    "model": "clap",
+    "imports_s": 17.84,
+    "load_s": 1.43,
+    "process_wall_s": 20.49
+  },
+  {
+    "model": "captioner",
+    "imports_s": 24.76,
+    "load_s": 1.99,
+    "process_wall_s": 27.97
+  }
+]
