@@ -90,3 +90,7 @@ The reprovisioned `.tools/audio-perception/` directory (CLAP only) was removed w
 ## Owner and planner disposition (2026-12-28)
 
 Owner accepted both wooden footstep voicings, optional creaking step and flying drone as convincing. Refrigerator needs work; owner notes appliance sounds vary with installation, including wooden enclosures. No separate walk/single-step preference supplied. AC-16 accepted. CLAP selected as optional contextual investigation capability, not a quality gate or mandatory dependency. No fixed three-round limit adopted. Reference library deferred. Feasibility complete; generalization and production economics remain unverified. Planner did not independently listen or rerun Windows experiments.
+
+## Subsequent owner decision (2026-12-28)
+
+CLAP is standard in normal sound-effect authoring and correction until experience justifies a narrower workflow. It remains unnecessary for rendering existing accepted sources and is not an artistic acceptance gate. Supported isolated local provisioning replaces the disposable-only research approach. This supersedes the optional-use recommendation above; SPECS and ENGINEERING are authoritative.
