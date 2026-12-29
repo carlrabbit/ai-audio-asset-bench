@@ -1,0 +1,8 @@
+{
+  "id": "lossless",
+  "sampleRate": 44100,
+  "levelDb": 0,
+  "oneShot": { "format": "wav", "bitDepth": 24, "channels": 2 },
+  "loop": { "format": "wav", "bitDepth": 24, "channels": 2 },
+  "composition": { "format": "wav", "bitDepth": 24, "channels": 2 }
+}
