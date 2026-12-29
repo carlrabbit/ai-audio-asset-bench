@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Listening package</title>
+<style>
+  body { font: 15px/1.45 system-ui, sans-serif; max-width: 52em; margin: 2em auto; padding: 0 1em; }
+  section { border-top: 1px solid #8886; padding: .8em 0 1.2em; }
+  h2 { font-size: 1.1em; margin: .2em 0; }
+  button { margin: .15em .25em .15em 0; padding: .25em .7em; font: inherit; cursor: pointer; }
+  button[aria-pressed="true"] { font-weight: 600; outline: 2px solid; }
+  label { display: inline-block; margin-right: 1.2em; white-space: nowrap; }
+  input[type=range] { width: 7em; vertical-align: middle; }
+  small { opacity: .7; }
+  #status { position: sticky; top: 0; background: Canvas; padding: .4em 0; }
+  :root { color-scheme: light dark; }
+</style>
+<h1>Listening package</h1>
+<p id="intro"></p>
+<div id="status"><button id="stop">Stop all</button> <span id="now">Nothing playing.</span></div>
+<main id="assets"></main>
+<script src="audio.js"></script>
+<script>
+"use strict";
+const { manifest, comparisons, clips } = window.BENCH;
+const rate = manifest.profile.sampleRate;
+let context;
+const buffers = new Map();
+let playing = [];
+let token = 0;
+// state other tools (and tests) can read
+window.benchState = { playing: 0, label: "", errors: [] };
+
+const element = (tag, text, parent) => {
+  const e = document.createElement(tag);
+  if (text !== undefined) e.textContent = text;
+  if (parent) parent.append(e);
+  return e;
+};
+const button = (parent, label, action) => {
+  const b = element("button", label, parent);
+  b.addEventListener("click", () => action(b).catch((error) => {
+    window.benchState.errors.push(String(error));
+    document.getElementById("now").textContent = "Playback failed: " + error;
+  }));
+  return b;
+};
+const audio = () => (context ??= new AudioContext({ sampleRate: rate }));
+
+async function buffer(name, frames) {
+  if (!buffers.has(name)) {
+    const bytes = Uint8Array.from(atob(clips[name]), (c) => c.charCodeAt(0));
+    let decoded = await audio().decodeAudioData(bytes.buffer);
+    // the manifest frame count is authoritative: some decoders return extra trailing samples
+    if (frames && decoded.sampleRate === rate && decoded.length > frames) {
+      const exact = audio().createBuffer(decoded.numberOfChannels, frames, rate);
+      for (let c = 0; c < decoded.numberOfChannels; c++) exact.copyToChannel(decoded.getChannelData(c).subarray(0, frames), c);
+      decoded = exact;
+    }
+    buffers.set(name, decoded);
+  }
+  return buffers.get(name);
+}
+
+function stopAll() {
+  token++;
+  for (const p of playing) { try { p.source.stop(); } catch {} }
+  playing = [];
+  window.benchState.playing = 0;
+  window.benchState.label = "";
+  document.getElementById("now").textContent = "Nothing playing.";
+}
+document.getElementById("stop").addEventListener("click", stopAll);
+
+async function begin(label) {
+  stopAll();
+  const mine = token;
+  await audio().resume();
+  window.benchState.label = label;
+  document.getElementById("now").textContent = "Playing: " + label;
+  return mine;
+}
+
+function start(data, { when = 0, offset = 0, duration, loop, gain = 1, track } = {}) {
+  const source = audio().createBufferSource();
+  const level = audio().createGain();
+  source.buffer = data;
+  level.gain.value = gain;
+  source.connect(level).connect(audio().destination);
+  if (loop) { source.loop = true; source.loopStart = loop.start / rate; source.loopEnd = loop.end / rate; }
+  const item = { source, level, track };
+  playing.push(item);
+  window.benchState.playing++;
+  source.onended = () => {
+    const i = playing.indexOf(item);
+    if (i < 0) return;
+    playing.splice(i, 1);
+    window.benchState.playing--;
+    if (!playing.length) document.getElementById("now").textContent = "Nothing playing.";
+  };
+  if (duration === undefined) source.start(when, offset); else source.start(when, offset, duration);
+  return item;
+}
+
+function seeded(seed) {
+  return () => ((seed = (Math.imul(seed, 48271) >>> 0) % 2147483647) / 2147483647);
+}
+
+function oneShot(section, asset) {
+  const row = element("div", undefined, section);
+  for (const v of asset.variations) {
+    button(row, `${v.id} (seed ${v.seed})`, async () => {
+      const mine = await begin(`${asset.id} ${v.id}`);
+      const data = await buffer(`${asset.id}/${v.id}`, v.file.frames);
+      if (mine === token) start(data);
+    });
+  }
+  const context_ = element("div", "In sequence: ", section);
+  for (const [label, interval, steps] of [["walking cadence", 0.56, 10], ["fast", 0.34, 14], ["slow", 1.1, 6]]) {
+    button(context_, label, async () => {
+      const mine = await begin(`${asset.id}, ${label}`);
+      const data = await Promise.all(asset.variations.map((v) => buffer(`${asset.id}/${v.id}`, v.file.frames)));
+      if (mine !== token) return;
+      const rng = seeded(7);
+      const t0 = audio().currentTime + 0.1;
+      let last = -1;
+      for (let i = 0; i < steps; i++) {
+        let k = Math.floor(rng() * data.length);
+        if (k === last) k = (k + 1) % data.length;
+        last = k;
+        start(data[k], { when: t0 + i * interval + (rng() - 0.5) * 0.036, gain: (0.87 + rng() * 0.26) * (i % 2 ? 0.93 : 1) });
+      }
+    });
+  }
+}
+
+function loopAsset(section, asset) {
+  const loop = asset.playback.loop;
+  for (const v of asset.variations) {
+    const row = element("div", `${v.id}: `, section);
+    const name = `${asset.id}/${v.id}`;
+    button(row, "play loop", async () => {
+      const mine = await begin(`${asset.id} ${v.id} looping`);
+      const data = await buffer(name, v.file.frames);
+      if (mine === token) start(data, { loop });
+    });
+    button(row, "loop point (3 s before, 3 s after)", async () => {
+      const mine = await begin(`${asset.id} ${v.id} loop point`);
+      const data = await buffer(name, v.file.frames);
+      if (mine !== token) return;
+      const end = loop.end / rate;
+      const t0 = audio().currentTime + 0.05;
+      start(data, { when: t0, offset: end - 3, duration: 3 });
+      start(data, { when: t0 + 3, offset: loop.start / rate, duration: 3 });
+    });
+  }
+}
+
+function composition(section, asset) {
+  const { loop, sections, markers = [], intensityLevels } = asset.playback;
+  const mix = new Map(asset.tracks.map((t) => [t.id, { on: true, volume: 1 }]));
+  const apply = () => {
+    for (const p of playing) if (p.track) {
+      const m = mix.get(p.track);
+      if (m) p.level.gain.setTargetAtTime(m.on ? m.volume : 0, audio().currentTime, 0.08); // consumer-side gain ramp
+    }
+  };
+  const tracks = element("div", undefined, section);
+  const boxes = new Map();
+  for (const t of asset.tracks) {
+    const label = element("label", undefined, tracks);
+    const box = element("input", undefined, label);
+    box.type = "checkbox";
+    box.checked = true;
+    box.addEventListener("change", () => { mix.get(t.id).on = box.checked; apply(); });
+    boxes.set(t.id, box);
+    label.append(` ${t.id} `);
+    const slider = element("input", undefined, label);
+    slider.type = "range";
+    slider.min = 0; slider.max = 1.5; slider.step = 0.05; slider.value = 1;
+    slider.setAttribute("aria-label", `${t.id} level`);
+    slider.addEventListener("input", () => { mix.get(t.id).volume = Number(slider.value); apply(); });
+  }
+  if (intensityLevels) {
+    const row = element("div", "Intensity: ", section);
+    intensityLevels.forEach((_, level) => button(row, `level ${level + 1}`, async () => {
+      const on = new Set(intensityLevels.slice(0, level + 1).flat());
+      for (const [id, box] of boxes) { box.checked = on.has(id); mix.get(id).on = on.has(id); }
+      apply();
+    }));
+  }
+  const play = async (label, schedule) => {
+    const mine = await begin(`${asset.id}, ${label}`);
+    const data = await Promise.all(asset.tracks.map((t) => buffer(`${asset.id}/${t.id}`, t.file.frames)));
+    if (mine !== token) return;
+    const t0 = audio().currentTime + 0.1;
+    asset.tracks.forEach((t, i) => {
+      const m = mix.get(t.id);
+      schedule(data[i], { gain: m.on ? m.volume : 0, track: t.id }, t0);
+    });
+  };
+  const row = element("div", undefined, section);
+  button(row, sections ? "play entry, then loop" : "play loop", () =>
+    play(sections ? "entry then loop" : "loop", (data, options, t0) => start(data, { ...options, when: t0, loop })));
+  if (sections && sections.ending.end > sections.ending.start) {
+    button(row, "leave loop after this pass (into ending)", async () => {
+      for (const p of playing) p.source.loop = false; // playback runs on past loopEnd into the ending
+      document.getElementById("now").textContent += " — ending after this pass";
+    });
+  }
+  const clip = (label, parts) => button(row, label, () => play(label, (data, options, t0) => {
+    let at = t0;
+    for (const [from, to] of parts) {
+      start(data, { ...options, when: at, offset: from / rate, duration: (to - from) / rate });
+      at += (to - from) / rate;
+    }
+  }));
+  const span = Math.round(3 * rate);
+  if (sections && loop.start > 0) clip("transition: entry → loop", [[Math.max(0, loop.start - span), Math.min(loop.end, loop.start + span)]]);
+  clip("transition: loop → loop", [[Math.max(loop.start, loop.end - span), loop.end], [loop.start, Math.min(loop.end, loop.start + span)]]);
+  if (sections && sections.ending.end > sections.ending.start) {
+    clip("transition: loop → ending", [[Math.max(loop.start, loop.end - span), Math.min(sections.ending.end, loop.end + span)]]);
+  }
+  const transitions = markers.filter((m) => m.type === "transition");
+  if (transitions.length) element("small", "Authored transition points: " + transitions.map((m) => `${m.name} @ ${m.frame}`).join(", "), element("div", undefined, section));
+}
+
+document.getElementById("intro").textContent =
+  `Profile “${manifest.profile.id}”, ${rate} Hz. Judge by ear in game context; acceptance is optional and never required for export.`;
+const main = document.getElementById("assets");
+if (comparisons.length) {
+  for (const c of comparisons) {
+    const section = element("section", undefined, main);
+    element("h2", "Before / after: " + c.title, section);
+    element("p", c.question, section);
+    for (const item of c.items) {
+      button(section, item.label, async () => {
+        const mine = await begin(`${c.title}: ${item.label}`);
+        const data = await buffer(item.clip);
+        if (mine === token) start(data);
+      });
+    }
+  }
+}
+for (const asset of manifest.assets) {
+  const section = element("section", undefined, main);
+  section.id = asset.id;
+  element("h2", `${asset.title} `, section);
+  element("small", `${asset.id} · ${asset.playback.type} · revision ${asset.provenance.revision}`, section);
+  ({ "one-shot": oneShot, loop: loopAsset, composition })[asset.playback.type](section, asset);
+}
+</script>

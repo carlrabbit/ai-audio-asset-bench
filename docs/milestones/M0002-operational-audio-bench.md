@@ -1,7 +1,7 @@
 # Milestone — Operational Audio Asset Bench
 
 **ID:** M0002
-**State:** ready
+**State:** complete (awaiting planner review)
 **Type:** feature
 
 ## Implementation responsibility
@@ -68,4 +68,53 @@ Deferred to release: actual SDL3 consumer synchronization/seeking/loop qualifica
 
 ## Completion note
 
-Pending.
+2026-12-29. All 14 obligations delivered. Operation: [OPERATIONS](../OPERATIONS.md). Review material:
+[listening package](../../listening/m0002/index.html), [consumer package](../../evidence/m0002/package/manifest.json),
+[CLAP records](../../evidence/m0002/inquiries.jsonl), [transition clips](../../evidence/m0002/transitions.png),
+[drip correction](../../assets/water/NOTES.md). Ledger: [.execution/M0002.md](../../.execution/M0002.md).
+
+### Delivered
+
+Eight assets: two wooden-footstep voicings and a creak, a quadcopter loop, a water drip, a nonmusical
+three-layer plant room, a four-stem music loop (Lantern Water) and a five-stem piece with entry, loop and
+ending (Under the Floor).
+
+### Verification (Windows 11 x64, Bun 1.4.5, pinned tools)
+
+- `bun run typecheck` and `bun run test`: real renderers, encoder, decoder and CPU CLAP; no mocks. The only
+  stand-ins are batch files that make Csound fail after writing and make FFmpeg emit a non-audio file.
+- Accepted references: twelve footstep/creak/drone masters match the M0001 A4 masters within 2 LSB (24 bit).
+- Two rates (48 and 44.1 kHz, the latter with 27562.5 frames per beat): frame counts, intervals and beat
+  markers equal `round(absolute seconds * rate)`; track balance within 0.3 dB.
+- Loop seams: step at the join is at or below the 99.5th percentile step for all loops except the plant hum
+  (1.3 times). Transition clips were inspected numerically and as spectrograms, not by ear.
+- Listening page: variations, sequences, loops, stem and intensity controls, comparisons and leaving the
+  loop into the ending (34.2 s measured, 34 s expected) exercised in the desktop app's browser pane
+  (Chromium), with no page errors. Not tried in other browsers or from a `file://` URL.
+- CLAP: cold start, repeat served from cache, changed content at the same path recomputed, explicit stop.
+
+### Consequential decisions
+
+- **Decoder.** FFmpeg decodes many Vorbis files up to one block long (and browsers inherit this). Publication
+  verifies frame counts with a pinned libsndfile, which honours the final granule position. So `decode` is a
+  required production capability, and consumers must treat `file.frames` as authoritative.
+- **No music21.** Scores are typed TypeScript data written to MIDI by the bench; Python is not used to render.
+- **48 kHz masters**, resampled by the bench (circularly for loops) instead of re-synthesized per rate.
+- **Authored levels.** M0001's measured loudness and take-selection rules became fixed gains and per-seed trims.
+- **Publication** uses content-named directories and swaps the manifest last.
+- **Review identity** covers definition, generated scores/MIDI, orchestra files, SoundFont digest, processing
+  code (`render`, `timeline`, `midi`, `audio`) and seed offset. It is conservative: a refactor or resampler
+  change marks acceptance stale. Tool versions are recorded in provenance but are not part of identity.
+- **No acceptance transferred.** The footsteps and drone match accepted audio, but acceptance is the owner's
+  to record for the new revisions.
+- M0001 sources, provisioning script and evidence are unchanged.
+
+### Limitations
+
+- Nothing new has been judged by ear: drip, plant room, both music pieces and their transitions.
+- The drip still competes with "bubble popping" and "cartoon bloop" in CLAP.
+- Lantern Water has no entry; its first pass contains the previous pass's tail.
+- Plant airflow level was raised 10 dB during authoring after measurement showed it about 20 dB under the
+  other layers.
+- Consumer (SDL3) playback, commercial SoundFont provenance and other platforms are unverified, as deferred.
+- `listening/m0002/` and `evidence/m0002/package/` add about 18 MB to the repository.

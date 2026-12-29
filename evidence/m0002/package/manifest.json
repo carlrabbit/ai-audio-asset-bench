@@ -1,0 +1,1704 @@
+{
+ "schema": "ai-audio-asset-bench/manifest",
+ "version": "1.0",
+ "profile": {
+  "id": "default",
+  "hash": "9d600345d0bd07dab76474e74020bb375b9f912919bef18f83ad9634ec165692",
+  "sampleRate": 48000,
+  "levelDb": 0
+ },
+ "assets": [
+  {
+   "id": "amb.drone.quadcopter",
+   "title": "Quadcopter hovering",
+   "playback": {
+    "type": "loop",
+    "loop": {
+     "start": 0,
+     "end": 768000
+    }
+   },
+   "variations": [
+    {
+     "id": "v01",
+     "seed": 61,
+     "file": {
+      "path": "audio/amb.drone.quadcopter/2d6605641cf4/v01.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 768000,
+      "bytes": 305804,
+      "sha256": "0f68316f2376e5ba2aa8433d8330034ab325f495b175d368d959f739ef151fcf"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "eaf86f8d2770cd68",
+    "seedOffset": 0,
+    "parameters": {
+     "params": {
+      "WOBBLE": 0.035,
+      "BRIGHT": 4500,
+      "WHINE": 1,
+      "WASH": 3,
+      "BLADE": 1
+     },
+     "gainDb": -2,
+     "seeds": [
+      61
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/quadcopter.orc",
+      "sha256": "5c279190d6c2316b8ea0c2e0ab0e361c3c267aa8aebbae7774f624b69faf5835"
+     }
+    ],
+    "samples": [],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench"
+    ]
+   }
+  },
+  {
+   "id": "amb.plant-room",
+   "title": "Plant room",
+   "playback": {
+    "type": "composition",
+    "loop": {
+     "start": 0,
+     "end": 576000
+    },
+    "markers": [
+     {
+      "frame": 0,
+      "type": "transition",
+      "name": "pump cycle 1"
+     },
+     {
+      "frame": 144000,
+      "type": "transition",
+      "name": "pump cycle 2"
+     },
+     {
+      "frame": 288000,
+      "type": "transition",
+      "name": "pump cycle 3"
+     },
+     {
+      "frame": 432000,
+      "type": "transition",
+      "name": "pump cycle 4"
+     }
+    ],
+    "intensityLevels": [
+     [
+      "air"
+     ],
+     [
+      "hum"
+     ],
+     [
+      "machine"
+     ]
+    ]
+   },
+   "tracks": [
+    {
+     "id": "hum",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/amb.plant-room/4185b2a65c22/hum.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 576000,
+      "bytes": 56909,
+      "sha256": "c75147a55192c7588d8e23f9ef85e83399c8c8899da1e33a3eef693c758eb3a3"
+     }
+    },
+    {
+     "id": "air",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/amb.plant-room/4185b2a65c22/air.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 576000,
+      "bytes": 239179,
+      "sha256": "64d05b48f6e9636426d535e7ca21f5af73495a370357690920df917c1df1b593"
+     }
+    },
+    {
+     "id": "machine",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/amb.plant-room/4185b2a65c22/machine.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 576000,
+      "bytes": 47304,
+      "sha256": "7917a229dbac048688348de9bbff49ae8597d1559c10cecc39936be48abe2b51"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "bbdb998db424e962",
+    "seedOffset": 0,
+    "parameters": {
+     "timeline": {
+      "type": "seconds",
+      "loopSeconds": 12,
+      "markers": [
+       {
+        "name": "pump cycle 1",
+        "seconds": 0
+       },
+       {
+        "name": "pump cycle 2",
+        "seconds": 3
+       },
+       {
+        "name": "pump cycle 3",
+        "seconds": 6
+       },
+       {
+        "name": "pump cycle 4",
+        "seconds": 9
+       }
+      ]
+     },
+     "gainDb": 0,
+     "tracks": [
+      {
+       "id": "hum",
+       "type": "csound-texture",
+       "gainDb": -6,
+       "params": {},
+       "seed": 7
+      },
+      {
+       "id": "air",
+       "type": "csound-texture",
+       "gainDb": 6,
+       "params": {},
+       "seed": 8
+      },
+      {
+       "id": "machine",
+       "type": "csound-texture",
+       "gainDb": -2,
+       "params": {},
+       "seed": 9
+      }
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/plant_room.orc",
+      "sha256": "28508a28e0e43217c6c5ff8a753a2799ad55be7a0ebae1647c48c27245924c78"
+     }
+    ],
+    "samples": [],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench"
+    ]
+   }
+  },
+  {
+   "id": "music.lantern-water",
+   "title": "Lantern Water",
+   "playback": {
+    "type": "composition",
+    "loop": {
+     "start": 0,
+     "end": 2560000
+    },
+    "timeline": {
+     "bpm": 72,
+     "beatsPerBar": 4
+    },
+    "markers": [
+     {
+      "frame": 0,
+      "type": "bar",
+      "name": "bar 1"
+     },
+     {
+      "frame": 0,
+      "type": "beat",
+      "name": "bar 1 beat 1"
+     },
+     {
+      "frame": 40000,
+      "type": "beat",
+      "name": "bar 1 beat 2"
+     },
+     {
+      "frame": 80000,
+      "type": "beat",
+      "name": "bar 1 beat 3"
+     },
+     {
+      "frame": 120000,
+      "type": "beat",
+      "name": "bar 1 beat 4"
+     },
+     {
+      "frame": 160000,
+      "type": "bar",
+      "name": "bar 2"
+     },
+     {
+      "frame": 160000,
+      "type": "beat",
+      "name": "bar 2 beat 1"
+     },
+     {
+      "frame": 200000,
+      "type": "beat",
+      "name": "bar 2 beat 2"
+     },
+     {
+      "frame": 240000,
+      "type": "beat",
+      "name": "bar 2 beat 3"
+     },
+     {
+      "frame": 280000,
+      "type": "beat",
+      "name": "bar 2 beat 4"
+     },
+     {
+      "frame": 320000,
+      "type": "bar",
+      "name": "bar 3"
+     },
+     {
+      "frame": 320000,
+      "type": "beat",
+      "name": "bar 3 beat 1"
+     },
+     {
+      "frame": 360000,
+      "type": "beat",
+      "name": "bar 3 beat 2"
+     },
+     {
+      "frame": 400000,
+      "type": "beat",
+      "name": "bar 3 beat 3"
+     },
+     {
+      "frame": 440000,
+      "type": "beat",
+      "name": "bar 3 beat 4"
+     },
+     {
+      "frame": 480000,
+      "type": "bar",
+      "name": "bar 4"
+     },
+     {
+      "frame": 480000,
+      "type": "beat",
+      "name": "bar 4 beat 1"
+     },
+     {
+      "frame": 520000,
+      "type": "beat",
+      "name": "bar 4 beat 2"
+     },
+     {
+      "frame": 560000,
+      "type": "beat",
+      "name": "bar 4 beat 3"
+     },
+     {
+      "frame": 600000,
+      "type": "beat",
+      "name": "bar 4 beat 4"
+     },
+     {
+      "frame": 640000,
+      "type": "bar",
+      "name": "bar 5"
+     },
+     {
+      "frame": 640000,
+      "type": "beat",
+      "name": "bar 5 beat 1"
+     },
+     {
+      "frame": 680000,
+      "type": "beat",
+      "name": "bar 5 beat 2"
+     },
+     {
+      "frame": 720000,
+      "type": "beat",
+      "name": "bar 5 beat 3"
+     },
+     {
+      "frame": 760000,
+      "type": "beat",
+      "name": "bar 5 beat 4"
+     },
+     {
+      "frame": 800000,
+      "type": "bar",
+      "name": "bar 6"
+     },
+     {
+      "frame": 800000,
+      "type": "beat",
+      "name": "bar 6 beat 1"
+     },
+     {
+      "frame": 840000,
+      "type": "beat",
+      "name": "bar 6 beat 2"
+     },
+     {
+      "frame": 880000,
+      "type": "beat",
+      "name": "bar 6 beat 3"
+     },
+     {
+      "frame": 920000,
+      "type": "beat",
+      "name": "bar 6 beat 4"
+     },
+     {
+      "frame": 960000,
+      "type": "bar",
+      "name": "bar 7"
+     },
+     {
+      "frame": 960000,
+      "type": "beat",
+      "name": "bar 7 beat 1"
+     },
+     {
+      "frame": 1000000,
+      "type": "beat",
+      "name": "bar 7 beat 2"
+     },
+     {
+      "frame": 1040000,
+      "type": "beat",
+      "name": "bar 7 beat 3"
+     },
+     {
+      "frame": 1080000,
+      "type": "beat",
+      "name": "bar 7 beat 4"
+     },
+     {
+      "frame": 1120000,
+      "type": "bar",
+      "name": "bar 8"
+     },
+     {
+      "frame": 1120000,
+      "type": "beat",
+      "name": "bar 8 beat 1"
+     },
+     {
+      "frame": 1160000,
+      "type": "beat",
+      "name": "bar 8 beat 2"
+     },
+     {
+      "frame": 1200000,
+      "type": "beat",
+      "name": "bar 8 beat 3"
+     },
+     {
+      "frame": 1240000,
+      "type": "beat",
+      "name": "bar 8 beat 4"
+     },
+     {
+      "frame": 1280000,
+      "type": "bar",
+      "name": "bar 9"
+     },
+     {
+      "frame": 1280000,
+      "type": "beat",
+      "name": "bar 9 beat 1"
+     },
+     {
+      "frame": 1280000,
+      "type": "transition",
+      "name": "section B"
+     },
+     {
+      "frame": 1320000,
+      "type": "beat",
+      "name": "bar 9 beat 2"
+     },
+     {
+      "frame": 1360000,
+      "type": "beat",
+      "name": "bar 9 beat 3"
+     },
+     {
+      "frame": 1400000,
+      "type": "beat",
+      "name": "bar 9 beat 4"
+     },
+     {
+      "frame": 1440000,
+      "type": "bar",
+      "name": "bar 10"
+     },
+     {
+      "frame": 1440000,
+      "type": "beat",
+      "name": "bar 10 beat 1"
+     },
+     {
+      "frame": 1480000,
+      "type": "beat",
+      "name": "bar 10 beat 2"
+     },
+     {
+      "frame": 1520000,
+      "type": "beat",
+      "name": "bar 10 beat 3"
+     },
+     {
+      "frame": 1560000,
+      "type": "beat",
+      "name": "bar 10 beat 4"
+     },
+     {
+      "frame": 1600000,
+      "type": "bar",
+      "name": "bar 11"
+     },
+     {
+      "frame": 1600000,
+      "type": "beat",
+      "name": "bar 11 beat 1"
+     },
+     {
+      "frame": 1640000,
+      "type": "beat",
+      "name": "bar 11 beat 2"
+     },
+     {
+      "frame": 1680000,
+      "type": "beat",
+      "name": "bar 11 beat 3"
+     },
+     {
+      "frame": 1720000,
+      "type": "beat",
+      "name": "bar 11 beat 4"
+     },
+     {
+      "frame": 1760000,
+      "type": "bar",
+      "name": "bar 12"
+     },
+     {
+      "frame": 1760000,
+      "type": "beat",
+      "name": "bar 12 beat 1"
+     },
+     {
+      "frame": 1800000,
+      "type": "beat",
+      "name": "bar 12 beat 2"
+     },
+     {
+      "frame": 1840000,
+      "type": "beat",
+      "name": "bar 12 beat 3"
+     },
+     {
+      "frame": 1880000,
+      "type": "beat",
+      "name": "bar 12 beat 4"
+     },
+     {
+      "frame": 1920000,
+      "type": "bar",
+      "name": "bar 13"
+     },
+     {
+      "frame": 1920000,
+      "type": "beat",
+      "name": "bar 13 beat 1"
+     },
+     {
+      "frame": 1960000,
+      "type": "beat",
+      "name": "bar 13 beat 2"
+     },
+     {
+      "frame": 2000000,
+      "type": "beat",
+      "name": "bar 13 beat 3"
+     },
+     {
+      "frame": 2040000,
+      "type": "beat",
+      "name": "bar 13 beat 4"
+     },
+     {
+      "frame": 2080000,
+      "type": "bar",
+      "name": "bar 14"
+     },
+     {
+      "frame": 2080000,
+      "type": "beat",
+      "name": "bar 14 beat 1"
+     },
+     {
+      "frame": 2120000,
+      "type": "beat",
+      "name": "bar 14 beat 2"
+     },
+     {
+      "frame": 2160000,
+      "type": "beat",
+      "name": "bar 14 beat 3"
+     },
+     {
+      "frame": 2200000,
+      "type": "beat",
+      "name": "bar 14 beat 4"
+     },
+     {
+      "frame": 2240000,
+      "type": "bar",
+      "name": "bar 15"
+     },
+     {
+      "frame": 2240000,
+      "type": "beat",
+      "name": "bar 15 beat 1"
+     },
+     {
+      "frame": 2280000,
+      "type": "beat",
+      "name": "bar 15 beat 2"
+     },
+     {
+      "frame": 2320000,
+      "type": "beat",
+      "name": "bar 15 beat 3"
+     },
+     {
+      "frame": 2360000,
+      "type": "beat",
+      "name": "bar 15 beat 4"
+     },
+     {
+      "frame": 2400000,
+      "type": "bar",
+      "name": "bar 16"
+     },
+     {
+      "frame": 2400000,
+      "type": "beat",
+      "name": "bar 16 beat 1"
+     },
+     {
+      "frame": 2440000,
+      "type": "beat",
+      "name": "bar 16 beat 2"
+     },
+     {
+      "frame": 2480000,
+      "type": "beat",
+      "name": "bar 16 beat 3"
+     },
+     {
+      "frame": 2520000,
+      "type": "beat",
+      "name": "bar 16 beat 4"
+     }
+    ]
+   },
+   "tracks": [
+    {
+     "id": "flute",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.lantern-water/50c486aae6d1/flute.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 2560000,
+      "bytes": 865803,
+      "sha256": "fee503bb64b5048cc380de1bb0b117f09ea9ede38571546257201a143dd35f45"
+     }
+    },
+    {
+     "id": "piano",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.lantern-water/50c486aae6d1/piano.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 2560000,
+      "bytes": 650130,
+      "sha256": "95fe3ba415ffc1eb4b7dc862f555d69c57f536a3d3e8b3ce1d6575727876ef9f"
+     }
+    },
+    {
+     "id": "strings",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.lantern-water/50c486aae6d1/strings.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 2560000,
+      "bytes": 1034709,
+      "sha256": "c9467db984746766da41a63a3902644b77df4514746eef4420490926e1a9f945"
+     }
+    },
+    {
+     "id": "cello",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.lantern-water/50c486aae6d1/cello.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 2560000,
+      "bytes": 767299,
+      "sha256": "ba3bbe6ed6b58c11816648e5938e5132ae9d55f70e2cc6e4bf6daa2ade7d1f25"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "962b60a7bce95c16",
+    "seedOffset": 0,
+    "parameters": {
+     "timeline": {
+      "type": "beats",
+      "bpm": 72,
+      "beatsPerBar": 4,
+      "entryBars": 0,
+      "loopBars": 16,
+      "endingBars": 0
+     },
+     "gainDb": 8.5,
+     "tracks": [
+      {
+       "id": "flute",
+       "type": "midi",
+       "gainDb": -4.437,
+       "program": 73,
+       "channel": 0
+      },
+      {
+       "id": "piano",
+       "type": "midi",
+       "gainDb": 5.105,
+       "program": 0,
+       "channel": 0
+      },
+      {
+       "id": "strings",
+       "type": "midi",
+       "gainDb": -1.938,
+       "program": 48,
+       "channel": 0
+      },
+      {
+       "id": "cello",
+       "type": "midi",
+       "gainDb": -2.499,
+       "program": 42,
+       "channel": 0
+      }
+     ]
+    },
+    "sources": [],
+    "samples": [
+     {
+      "id": "soundfont",
+      "version": "MuseScore_General 0.2.0",
+      "sha256": "ee51d2c4b1525e70f19a45909c4fd7a2e26d91d115fa89dbf5a6bc413d8b9bf3",
+      "license": "MIT"
+     }
+    ],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench",
+     "musescore-general"
+    ]
+   }
+  },
+  {
+   "id": "music.under-the-floor",
+   "title": "Under the Floor",
+   "playback": {
+    "type": "composition",
+    "loop": {
+     "start": 240000,
+     "end": 1200000
+    },
+    "sections": {
+     "entry": {
+      "start": 0,
+      "end": 240000
+     },
+     "loop": {
+      "start": 240000,
+      "end": 1200000
+     },
+     "ending": {
+      "start": 1200000,
+      "end": 1632000
+     }
+    },
+    "timeline": {
+     "bpm": 96,
+     "beatsPerBar": 4
+    },
+    "markers": [
+     {
+      "frame": 0,
+      "type": "bar",
+      "name": "bar 1"
+     },
+     {
+      "frame": 0,
+      "type": "beat",
+      "name": "bar 1 beat 1"
+     },
+     {
+      "frame": 30000,
+      "type": "beat",
+      "name": "bar 1 beat 2"
+     },
+     {
+      "frame": 60000,
+      "type": "beat",
+      "name": "bar 1 beat 3"
+     },
+     {
+      "frame": 90000,
+      "type": "beat",
+      "name": "bar 1 beat 4"
+     },
+     {
+      "frame": 120000,
+      "type": "bar",
+      "name": "bar 2"
+     },
+     {
+      "frame": 120000,
+      "type": "beat",
+      "name": "bar 2 beat 1"
+     },
+     {
+      "frame": 150000,
+      "type": "beat",
+      "name": "bar 2 beat 2"
+     },
+     {
+      "frame": 180000,
+      "type": "beat",
+      "name": "bar 2 beat 3"
+     },
+     {
+      "frame": 210000,
+      "type": "beat",
+      "name": "bar 2 beat 4"
+     },
+     {
+      "frame": 240000,
+      "type": "bar",
+      "name": "bar 3"
+     },
+     {
+      "frame": 240000,
+      "type": "beat",
+      "name": "bar 3 beat 1"
+     },
+     {
+      "frame": 240000,
+      "type": "transition",
+      "name": "loop start"
+     },
+     {
+      "frame": 270000,
+      "type": "beat",
+      "name": "bar 3 beat 2"
+     },
+     {
+      "frame": 300000,
+      "type": "beat",
+      "name": "bar 3 beat 3"
+     },
+     {
+      "frame": 330000,
+      "type": "beat",
+      "name": "bar 3 beat 4"
+     },
+     {
+      "frame": 360000,
+      "type": "bar",
+      "name": "bar 4"
+     },
+     {
+      "frame": 360000,
+      "type": "beat",
+      "name": "bar 4 beat 1"
+     },
+     {
+      "frame": 390000,
+      "type": "beat",
+      "name": "bar 4 beat 2"
+     },
+     {
+      "frame": 420000,
+      "type": "beat",
+      "name": "bar 4 beat 3"
+     },
+     {
+      "frame": 450000,
+      "type": "beat",
+      "name": "bar 4 beat 4"
+     },
+     {
+      "frame": 480000,
+      "type": "bar",
+      "name": "bar 5"
+     },
+     {
+      "frame": 480000,
+      "type": "beat",
+      "name": "bar 5 beat 1"
+     },
+     {
+      "frame": 510000,
+      "type": "beat",
+      "name": "bar 5 beat 2"
+     },
+     {
+      "frame": 540000,
+      "type": "beat",
+      "name": "bar 5 beat 3"
+     },
+     {
+      "frame": 570000,
+      "type": "beat",
+      "name": "bar 5 beat 4"
+     },
+     {
+      "frame": 600000,
+      "type": "bar",
+      "name": "bar 6"
+     },
+     {
+      "frame": 600000,
+      "type": "beat",
+      "name": "bar 6 beat 1"
+     },
+     {
+      "frame": 630000,
+      "type": "beat",
+      "name": "bar 6 beat 2"
+     },
+     {
+      "frame": 660000,
+      "type": "beat",
+      "name": "bar 6 beat 3"
+     },
+     {
+      "frame": 690000,
+      "type": "beat",
+      "name": "bar 6 beat 4"
+     },
+     {
+      "frame": 720000,
+      "type": "bar",
+      "name": "bar 7"
+     },
+     {
+      "frame": 720000,
+      "type": "beat",
+      "name": "bar 7 beat 1"
+     },
+     {
+      "frame": 720000,
+      "type": "transition",
+      "name": "half loop"
+     },
+     {
+      "frame": 750000,
+      "type": "beat",
+      "name": "bar 7 beat 2"
+     },
+     {
+      "frame": 780000,
+      "type": "beat",
+      "name": "bar 7 beat 3"
+     },
+     {
+      "frame": 810000,
+      "type": "beat",
+      "name": "bar 7 beat 4"
+     },
+     {
+      "frame": 840000,
+      "type": "bar",
+      "name": "bar 8"
+     },
+     {
+      "frame": 840000,
+      "type": "beat",
+      "name": "bar 8 beat 1"
+     },
+     {
+      "frame": 870000,
+      "type": "beat",
+      "name": "bar 8 beat 2"
+     },
+     {
+      "frame": 900000,
+      "type": "beat",
+      "name": "bar 8 beat 3"
+     },
+     {
+      "frame": 930000,
+      "type": "beat",
+      "name": "bar 8 beat 4"
+     },
+     {
+      "frame": 960000,
+      "type": "bar",
+      "name": "bar 9"
+     },
+     {
+      "frame": 960000,
+      "type": "beat",
+      "name": "bar 9 beat 1"
+     },
+     {
+      "frame": 990000,
+      "type": "beat",
+      "name": "bar 9 beat 2"
+     },
+     {
+      "frame": 1020000,
+      "type": "beat",
+      "name": "bar 9 beat 3"
+     },
+     {
+      "frame": 1050000,
+      "type": "beat",
+      "name": "bar 9 beat 4"
+     },
+     {
+      "frame": 1080000,
+      "type": "bar",
+      "name": "bar 10"
+     },
+     {
+      "frame": 1080000,
+      "type": "beat",
+      "name": "bar 10 beat 1"
+     },
+     {
+      "frame": 1110000,
+      "type": "beat",
+      "name": "bar 10 beat 2"
+     },
+     {
+      "frame": 1140000,
+      "type": "beat",
+      "name": "bar 10 beat 3"
+     },
+     {
+      "frame": 1170000,
+      "type": "beat",
+      "name": "bar 10 beat 4"
+     },
+     {
+      "frame": 1200000,
+      "type": "bar",
+      "name": "bar 11"
+     },
+     {
+      "frame": 1200000,
+      "type": "beat",
+      "name": "bar 11 beat 1"
+     },
+     {
+      "frame": 1200000,
+      "type": "transition",
+      "name": "ending"
+     },
+     {
+      "frame": 1230000,
+      "type": "beat",
+      "name": "bar 11 beat 2"
+     },
+     {
+      "frame": 1260000,
+      "type": "beat",
+      "name": "bar 11 beat 3"
+     },
+     {
+      "frame": 1290000,
+      "type": "beat",
+      "name": "bar 11 beat 4"
+     },
+     {
+      "frame": 1320000,
+      "type": "bar",
+      "name": "bar 12"
+     },
+     {
+      "frame": 1320000,
+      "type": "beat",
+      "name": "bar 12 beat 1"
+     },
+     {
+      "frame": 1350000,
+      "type": "beat",
+      "name": "bar 12 beat 2"
+     },
+     {
+      "frame": 1380000,
+      "type": "beat",
+      "name": "bar 12 beat 3"
+     },
+     {
+      "frame": 1410000,
+      "type": "beat",
+      "name": "bar 12 beat 4"
+     }
+    ],
+    "intensityLevels": [
+     [
+      "strings",
+      "dread"
+     ],
+     [
+      "ostinato"
+     ],
+     [
+      "pulse"
+     ],
+     [
+      "horn"
+     ]
+    ]
+   },
+   "tracks": [
+    {
+     "id": "strings",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.under-the-floor/e96032c29865/strings.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 1632000,
+      "bytes": 625543,
+      "sha256": "463b071b8758c6dcb60f156853507fc006da633059d329a09f7000cd84a6a051"
+     }
+    },
+    {
+     "id": "ostinato",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.under-the-floor/e96032c29865/ostinato.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 1632000,
+      "bytes": 386224,
+      "sha256": "58dc10915786b6465caf3fe768cacd7d25ccf16b001972d08d5e1d4fe4f329bb"
+     }
+    },
+    {
+     "id": "horn",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.under-the-floor/e96032c29865/horn.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 1632000,
+      "bytes": 310441,
+      "sha256": "c91cfe3f16e255628f37a50925f1d4bf55af96e8eaeecca4c7b159b5237f666f"
+     }
+    },
+    {
+     "id": "pulse",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.under-the-floor/e96032c29865/pulse.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 1632000,
+      "bytes": 89177,
+      "sha256": "fd2e4ea7964a4a25693993d30720e5f6e0c8202edec2b1f10a2dd0d63b013acc"
+     }
+    },
+    {
+     "id": "dread",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.under-the-floor/e96032c29865/dread.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 1632000,
+      "bytes": 302460,
+      "sha256": "2443eb267d28e6e6e63cf3b86ebb67d03ad7042708c042018a38135d3d6c0a38"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "714f8d2926757e13",
+    "seedOffset": 0,
+    "parameters": {
+     "timeline": {
+      "type": "beats",
+      "bpm": 96,
+      "beatsPerBar": 4,
+      "entryBars": 2,
+      "loopBars": 8,
+      "endingBars": 2
+     },
+     "gainDb": 7.9,
+     "tracks": [
+      {
+       "id": "strings",
+       "type": "midi",
+       "gainDb": 1.584,
+       "program": 44,
+       "channel": 0
+      },
+      {
+       "id": "ostinato",
+       "type": "midi",
+       "gainDb": 0,
+       "program": 42,
+       "channel": 0
+      },
+      {
+       "id": "horn",
+       "type": "midi",
+       "gainDb": -1.938,
+       "program": 60,
+       "channel": 0
+      },
+      {
+       "id": "pulse",
+       "type": "csound-notes",
+       "gainDb": -9.63,
+       "params": {},
+       "seed": 81
+      },
+      {
+       "id": "dread",
+       "type": "csound-notes",
+       "gainDb": 5.105,
+       "params": {},
+       "seed": 81
+      }
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/tension_layers.orc",
+      "sha256": "4227dde0451c638d9bc8178ee444dc3d1daff430122f16861f6efc68c573e2a0"
+     }
+    ],
+    "samples": [
+     {
+      "id": "soundfont",
+      "version": "MuseScore_General 0.2.0",
+      "sha256": "ee51d2c4b1525e70f19a45909c4fd7a2e26d91d115fa89dbf5a6bc413d8b9bf3",
+      "license": "MIT"
+     }
+    ],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench",
+     "musescore-general"
+    ]
+   }
+  },
+  {
+   "id": "sfx.footstep.wood.creak",
+   "title": "Creaking step on wood",
+   "playback": {
+    "type": "one-shot"
+   },
+   "variations": [
+    {
+     "id": "v01",
+     "seed": 101,
+     "file": {
+      "path": "audio/sfx.footstep.wood.creak/f2f00a8002c7/v01.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 12028,
+      "bytes": 48156,
+      "sha256": "d876407c94e1086a98739c3c6479cee2f8704b9e773b87dbba7d7667d9ba435f"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "b098e6ff17b088fc",
+    "seedOffset": 0,
+    "parameters": {
+     "params": {
+      "T60": 0.045,
+      "SLOPE": 0.75,
+      "TILT": -0.15,
+      "HARD": 4500,
+      "FLOOR": 0.8,
+      "BODY": 1,
+      "TICK": 1.5,
+      "SCUFF": 0.3,
+      "CREAK": 1,
+      "ROOM": 0.08
+     },
+     "gainDb": -10.827599,
+     "seeds": [
+      101
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/wood_floor.orc",
+      "sha256": "f411af2fbf94af6b3fd6846fa3c4c12d8e9679db66ccc514dc048fe79041f0a8"
+     }
+    ],
+    "samples": [],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench"
+    ]
+   }
+  },
+  {
+   "id": "sfx.footstep.wood.knock",
+   "title": "Footstep on wood, knock voicing",
+   "playback": {
+    "type": "one-shot"
+   },
+   "variations": [
+    {
+     "id": "v01",
+     "seed": 101,
+     "file": {
+      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v01.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 7983,
+      "bytes": 31976,
+      "sha256": "c2a90a1d7167217a175e7653c2938278914644770a0cb62c9c9c6e8765e6deb8"
+     }
+    },
+    {
+     "id": "v02",
+     "seed": 202,
+     "file": {
+      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v02.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 8132,
+      "bytes": 32572,
+      "sha256": "dbef488864775bc23db4772a7c79b17eb673bda2f1d81619f2b3018b1369a7ae"
+     }
+    },
+    {
+     "id": "v03",
+     "seed": 505,
+     "file": {
+      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v03.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 7864,
+      "bytes": 31500,
+      "sha256": "eb93489b8223ee8d6233d47196ca2c139ff12c3483295fab722550a9a90bb236"
+     }
+    },
+    {
+     "id": "v04",
+     "seed": 606,
+     "file": {
+      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v04.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 7229,
+      "bytes": 28960,
+      "sha256": "176dcaa07694d14bb7d34dac8b5a93b8fdfcf13d931978a6aa8756311810ea82"
+     }
+    },
+    {
+     "id": "v05",
+     "seed": 707,
+     "file": {
+      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v05.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 7525,
+      "bytes": 30144,
+      "sha256": "7a9b4e5c0899ad1e4b6f03d11c23a2c5b64ce000eb6a4212c09ace7c74422101"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "27186d45d202c13b",
+    "seedOffset": 0,
+    "parameters": {
+     "params": {
+      "T60": 0.045,
+      "SLOPE": 0.75,
+      "TILT": -0.15,
+      "HARD": 4500,
+      "FLOOR": 0.8,
+      "BODY": 1,
+      "TICK": 1.5,
+      "SCUFF": 0.3,
+      "CREAK": 0,
+      "ROOM": 0.08
+     },
+     "gainDb": -10.827599,
+     "seeds": [
+      101,
+      202,
+      505,
+      606,
+      707
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/wood_floor.orc",
+      "sha256": "f411af2fbf94af6b3fd6846fa3c4c12d8e9679db66ccc514dc048fe79041f0a8"
+     }
+    ],
+    "samples": [],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench"
+    ]
+   }
+  },
+  {
+   "id": "sfx.footstep.wood.soft",
+   "title": "Footstep on wood, soft voicing",
+   "playback": {
+    "type": "one-shot"
+   },
+   "variations": [
+    {
+     "id": "v01",
+     "seed": 101,
+     "file": {
+      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v01.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 8142,
+      "bytes": 32612,
+      "sha256": "b92457f6d42869f6c91251ed9922aa785c2a7b5b5bfb3d56047e155d55e1f02b"
+     }
+    },
+    {
+     "id": "v02",
+     "seed": 202,
+     "file": {
+      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v02.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 8163,
+      "bytes": 32696,
+      "sha256": "f6ff5d6ba99ea94ca7cf695dbbb5d6f11306f96cc13ae1db55de391591d5ab27"
+     }
+    },
+    {
+     "id": "v03",
+     "seed": 505,
+     "file": {
+      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v03.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 7953,
+      "bytes": 31856,
+      "sha256": "7975b9a4cb88d86cc1b4eca55c4682d05e2c8d58c9fd1dd4c478b700ac3e7262"
+     }
+    },
+    {
+     "id": "v04",
+     "seed": 606,
+     "file": {
+      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v04.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 7290,
+      "bytes": 29204,
+      "sha256": "0b4892245e3fd90a134609b7883a910432f446c06a3c8460fc11b1e09965312b"
+     }
+    },
+    {
+     "id": "v05",
+     "seed": 1111,
+     "file": {
+      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v05.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 9004,
+      "bytes": 36060,
+      "sha256": "417bb63ee6e477de1058f505e95e8ff824f0db797281fbd18237426a4a376d5e"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "74da64ad7c17314d",
+    "seedOffset": 0,
+    "parameters": {
+     "params": {
+      "T60": 0.038,
+      "SLOPE": 0.45,
+      "TILT": 0.35,
+      "HARD": 3200,
+      "FLOOR": 0.55,
+      "BODY": 1,
+      "TICK": 0.12,
+      "SCUFF": 0.25,
+      "CREAK": 0,
+      "ROOM": 0.08
+     },
+     "gainDb": -5.997488,
+     "seeds": [
+      101,
+      202,
+      505,
+      606,
+      1111
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/wood_floor.orc",
+      "sha256": "f411af2fbf94af6b3fd6846fa3c4c12d8e9679db66ccc514dc048fe79041f0a8"
+     }
+    ],
+    "samples": [],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench"
+    ]
+   }
+  },
+  {
+   "id": "sfx.water.drip",
+   "title": "Water drip in a cave",
+   "playback": {
+    "type": "one-shot"
+   },
+   "variations": [
+    {
+     "id": "v01",
+     "seed": 11,
+     "file": {
+      "path": "audio/sfx.water.drip/aab0be298e06/v01.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 43108,
+      "bytes": 172476,
+      "sha256": "c5fee7157cb4ded2d3d2d2967804ff8a59535c4d7bffb6dc262fc113830e6599"
+     }
+    },
+    {
+     "id": "v02",
+     "seed": 12,
+     "file": {
+      "path": "audio/sfx.water.drip/aab0be298e06/v02.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 42980,
+      "bytes": 171964,
+      "sha256": "625a03bc40c65803babf0cef6b6d2f522337dfb5b7b4d8978b62a5090a3c0aaa"
+     }
+    },
+    {
+     "id": "v03",
+     "seed": 13,
+     "file": {
+      "path": "audio/sfx.water.drip/aab0be298e06/v03.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 45143,
+      "bytes": 180616,
+      "sha256": "9906ba841e2a1bc39e4ce5e8f6accbf3bc610cd912465056974377fa33b65982"
+     }
+    },
+    {
+     "id": "v04",
+     "seed": 14,
+     "file": {
+      "path": "audio/sfx.water.drip/aab0be298e06/v04.wav",
+      "format": "wav",
+      "encoding": "pcm16",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 43082,
+      "bytes": 172372,
+      "sha256": "48541815d2cce84ba2245b0946e5d5879e5623dde58f9a418aa8d473fd27fdd5"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "1a53603fe03c62e5",
+    "seedOffset": 0,
+    "parameters": {
+     "params": {
+      "SWEEP": 1.6,
+      "SPLASH": 1,
+      "CAVE": 1,
+      "DECAY": 0.07
+     },
+     "gainDb": 0,
+     "seeds": [
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/water_drip.orc",
+      "sha256": "99e494a6a5834d5ded6957ccaacd1bf47c1828f23be612a560219da69561e806"
+     }
+    ],
+    "samples": [],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench"
+    ]
+   }
+  }
+ ],
+ "notices": [
+  {
+   "id": "bench",
+   "file": "notices/bench.txt",
+   "sha256": "5d225d7f179443c5de9d1013f13ef4cdc860f2a22c98c0245303c4d47131dd07"
+  },
+  {
+   "id": "musescore-general",
+   "file": "notices/musescore-general.txt",
+   "sha256": "e46eaadc332308afb789503a79ebca8764a1f3148cec1d91205dc8d22ad7e9be"
+  }
+ ]
+}

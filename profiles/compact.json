@@ -1,0 +1,8 @@
+{
+  "id": "compact",
+  "sampleRate": 44100,
+  "levelDb": -1,
+  "oneShot": { "format": "wav", "bitDepth": 16, "channels": 1 },
+  "loop": { "format": "ogg", "quality": 4, "channels": 2 },
+  "composition": { "format": "ogg", "quality": 4, "channels": 2 }
+}
