@@ -1,7 +1,7 @@
 # Milestone — Operational Audio Asset Bench
 
 **ID:** M0002
-**State:** draft
+**State:** ready
 **Type:** feature
 
 ## Implementation responsibility
@@ -58,9 +58,13 @@ Use real local tools and independently decode outputs. Focus on discriminating i
 - Exercise actual CLAP CPU worker on reference and candidate audio, repeated questions, changed audio at same path and explicit shutdown. Verify cache behavior and evidence, not similarity quality thresholds. Demonstrate contextual reasoning with DSP and a correction; no new owner listening gate. Verify tool cleanup on disposable installation and reuse without unnecessary downloads.
 - Open generated listening package locally, exercise individual and contextual playback, loop and stem controls and before/after comparisons. Report browser limitations honestly. Verify consumer artifacts can be read independently without authoring environment.
 
-Execution feasibility: configured autonomous AI executor on local Windows 11 with repository/shell access. M0001 checked Csound 6.18.1, FluidSynth 2.6.4, FFmpeg, Bun 1.4.5, Python/uv and pinned CPU CLAP on Windows; prior provisioning and cleanup succeeded. See experiments/README.md, experiments/a4/README.md, experiments/perception/ and evidence/m0001/a4/ for actual invocations and locks. Csound ANSI path limitation is known: preflight path compatibility and use an authorized compatible local staging path or report actionable failure. Current executor availability, disk capacity and provisioning authorization for this milestone must be confirmed before ready. Local tool downloads only, no admin/system changes or external publishing. No independent planner rerun.
+Execution feasibility: configured autonomous AI executor on local Windows 11 with repository/shell access. M0001 checked Csound 6.18.1, FluidSynth 2.6.4, FFmpeg, Bun 1.4.5, Python/uv and pinned CPU CLAP on Windows; prior provisioning and cleanup succeeded. See experiments/README.md, experiments/a4/README.md, experiments/perception/ and evidence/m0001/a4/ for actual invocations and locks. Csound ANSI path limitation is known: preflight path compatibility and use an authorized compatible local staging path or report actionable failure. Owner's established authorization covers repository-local provisioning, model downloads, rendering and local verification; reconfirmed in planning on 2026-12-29. Current tool availability and disk capacity are routine initial preflight checks: inspect available space and pinned tools, reuse or provision missing capability groups using the established local route; if a group cannot be provisioned, continue independent work and report the concrete blocker. Local tool downloads only, no admin/system changes or external publishing. No independent planner rerun.
 
 Deferred to release: actual SDL3 consumer synchronization/seeking/loop qualification, commercial SoundFont provenance resolution or replacement, broader platform qualification. Do not claim these verified.
+
+## Planner readiness review
+
+2026-12-29: reviewed against the pinned guide, existing M0001 ledger, experimental reproduction instructions and consolidated authority. The scope is one coherent operational capability; all 14 obligations have matching pending ledger rows. Real renderer/decoder checks, targeted replacement failure, dependency-sensitive acceptance, CLAP cache invalidation and production without approval cover consequential failure modes. Prior Windows execution establishes the provisioning route; current availability is a routine preflight, not a new authorization gate. Exact CLI/schema/layout remain reversible implementation choices. Actual consumer playback and commercial provenance qualification are deferred, not claimed verified. No mandatory owner listening gate. Ready.
 
 ## Completion note
 
