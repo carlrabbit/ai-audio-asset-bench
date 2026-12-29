@@ -1,10 +1,13 @@
 // Stage, verify, then publish. The manifest is replaced last and atomically, so a failure at any
 // point leaves the previously published package as it was.
-import { closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync, writeSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
-import { hashJson, type Loaded, loadAssets, loadProfile, parametersOf, revisionOf, samplesUsed, select, sourceDependencies } from "./assets.ts";
-import { type Audio, blendSeam, dbToGain, frames, gain, peak, resample, slice, toChannels, writeWav } from "./audio.ts";
+import { closeSync, existsSync, lstatSync, mkdirSync, openSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync, writeSync } from "node:fs";
+import { dirname, join, posix, resolve } from "node:path";
+import { type Loaded, loadAssets, loadProfile, parametersOf, revisionOf, samplesUsed, select, sourceDependencies } from "./assets.ts";
+import { type Audio, blendLead, blendSeam, dbToGain, frames, gain, peak, resample, slice, toChannels, writeWav } from "./audio.ts";
 import { BenchError, CODE_ROOT, log, ROOT, workDir } from "./env.ts";
+import { checkManifest, isBenchManifest } from "./contract.ts";
+import { directoryDigest, removeOwned } from "./ownership.ts";
+import { linkOnPath } from "./paths.ts";
 import type { Manifest, ManifestAsset, ManifestFile, Playback } from "./manifest.ts";
 import { run } from "./proc.ts";
 import { type Master, renderAsset } from "./render.ts";
@@ -80,22 +83,32 @@ async function exportAsset(asset: Asset, master: Master, profile: Profile, stage
   if (asset.kind !== "composition") throw new BenchError("internal: master does not match asset", 1);
   const { timeline } = master;
   const at = (seconds: number) => Math.round(seconds * rate);
-  const pre = at(asset.seamSeconds);
+  const linear = timeline.form === "linear";
+  const pre = at(asset.seamSeconds ?? 0);
   const total = at(timeline.totalSeconds);
   const loop = { start: at(timeline.entrySeconds), end: at(timeline.entrySeconds + timeline.loopSeconds) };
   const tracks: NonNullable<ManifestAsset["tracks"]> = [];
   for (const t of master.tracks) {
     const whole = resample(t.audio, rate, pre + total);
-    const source = asset.tracks.find((x) => x.id === t.id)!;
-    const lead = slice(whole, loop.start, loop.start + pre); // the audio just before the loop start
-    blendSeam(whole, pre + loop.end, lead, source.type === "csound-texture" ? source.law : "linear");
+    if (!linear) {
+      const source = asset.tracks.find((x) => x.id === t.id)!;
+      const law = source.type === "csound-texture" ? source.law : "linear";
+      const lead = slice(whole, loop.start, loop.start + pre); // the audio just before the loop start
+      // A texture is one continuous render, so its ending must also pick up from the loop start:
+      // the blended loop end then leads equally well into a repeat or into the ending.
+      if (source.type === "csound-texture" && total > loop.end) {
+        blendLead(whole, pre + loop.end, slice(whole, pre + loop.start, pre + loop.start + pre), law);
+      }
+      blendSeam(whole, pre + loop.end, lead, law);
+    }
     const file = await encode(finish(slice(whole, pre, pre + total)), format, stage, `audio/${asset.id}/${t.id}.${extension}`);
     tracks.push({ id: t.id, gainDb: 0, file });
   }
   const playback: Playback = {
     type: "composition",
-    loop,
-    ...(timeline.endingSeconds > 0
+    form: timeline.form,
+    ...(linear ? {} : { loop }),
+    ...(!linear && (loop.start > 0 || loop.end < total)
       ? { sections: { entry: { start: 0, end: loop.start }, loop, ending: { start: loop.end, end: total } } }
       : {}),
     ...(asset.timeline.type === "beats" ? { timeline: { bpm: asset.timeline.bpm, beatsPerBar: asset.timeline.beatsPerBar } } : {}),
@@ -106,6 +119,8 @@ async function exportAsset(asset: Asset, master: Master, profile: Profile, stage
   };
   return { playback, tracks };
 }
+
+const NOTICE_IDS = ["bench", "musescore-general"];
 
 function writeNotices(dir: string, needed: Set<string>): Manifest["notices"] {
   const sources: Record<string, () => string> = {
@@ -125,19 +140,28 @@ function writeNotices(dir: string, needed: Set<string>): Manifest["notices"] {
   });
 }
 
-function readManifest(out: string): Manifest | undefined {
+/**
+ * What is already at the destination. It is data from disk: `errors` must be empty before any of
+ * it is carried into a new manifest or used as a reason to delete.
+ */
+function readPrevious(out: string): { manifest?: Manifest; errors: string[] } {
   const path = join(out, "manifest.json");
-  if (!existsSync(path)) return undefined;
+  if (!existsSync(path)) return { errors: [] };
+  let data: unknown;
   try {
-    return JSON.parse(readFileSync(path, "utf8"));
+    data = JSON.parse(readFileSync(path, "utf8"));
   } catch {
     throw new BenchError(`existing ${path} is not valid JSON; remove it and run a complete production`, 1);
   }
+  if (!isBenchManifest(data)) throw new BenchError(`${path} was not written by this bench; choose another --out`, 1);
+  const errors = checkManifest(data);
+  return errors.length ? { errors } : { manifest: data as Manifest, errors };
 }
 
 function lock(out: string): () => void {
   mkdirSync(out, { recursive: true });
-  const path = join(out, ".lock");
+  const path = join(out, ".bench-lock");
+  const foreign = () => new BenchError(`${path} exists and is not a bench lock; remove it if it is safe to`, 1);
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       const fd = openSync(path, "wx");
@@ -145,21 +169,29 @@ function lock(out: string): () => void {
       closeSync(fd);
       return () => unlinkSync(path);
     } catch {
-      const pid = Number(readFileSync(path, "utf8"));
+      if (!lstatSync(path).isFile()) throw foreign();
+      const owner = readFileSync(path, "utf8");
+      if (!/^\d+$/.test(owner)) throw foreign();
       try {
-        process.kill(pid, 0);
+        process.kill(Number(owner), 0);
       } catch {
         unlinkSync(path); // the owner is gone
         continue;
       }
-      throw new BenchError(`another production (pid ${pid}) is publishing to ${out}`, 1);
+      throw new BenchError(`another production (pid ${owner}) is publishing to ${out}`, 1);
     }
   }
   throw new BenchError(`cannot lock ${out}`, 1);
 }
 
+/** Refuse to write through a junction or symlink below the destination. */
+function assertNoLink(out: string, path: string): void {
+  const link = linkOnPath(out, path);
+  if (link) throw new BenchError(`${link} is a link or junction; publication only writes real directories below ${out}`, 1);
+}
+
 const memberFiles = (a: ManifestAsset) => [...(a.variations ?? []), ...(a.tracks ?? [])].map((m) => m.file.path);
-const assetDirs = (m: Manifest | undefined) => new Set((m?.assets ?? []).flatMap(memberFiles).map((p) => dirname(p).replaceAll("\\", "/")));
+const assetDirs = (m: Manifest | undefined) => new Set((m?.assets ?? []).flatMap(memberFiles).map((p) => posix.dirname(p)));
 
 export async function produce(options: ProduceOptions) {
   const loaded = await loadAssets();
@@ -177,9 +209,13 @@ export async function produce(options: ProduceOptions) {
   const out = resolve(options.out);
   const seedOffset = options.seedOffset ?? 0;
   const stage = workDir("stage", `${process.pid}-${crypto.randomUUID().slice(0, 8)}`);
+  readPrevious(out); // refuse a foreign destination before creating anything in it
   const unlock = lock(out);
   try {
-    const previous = readManifest(out);
+    const { manifest: previous, errors: previousErrors } = readPrevious(out);
+    if (!complete && previousErrors.length) {
+      throw new BenchError(`the previous manifest in ${out} is invalid; run a complete production (no asset ids)`, 1, { errors: previousErrors });
+    }
     if (!complete && previous && previous.profile.hash !== profile.hash) {
       throw new BenchError(`${out} was produced with a different profile; run a complete production (no asset ids)`, 1);
     }
@@ -218,36 +254,55 @@ export async function produce(options: ProduceOptions) {
     const report = await validatePackage(stage);
     if (report.errors.length) throw new BenchError(`staged output failed validation: ${report.errors[0]}`, 1, { errors: report.errors });
 
-    // Publish: new files under content-derived directory names, then the manifest.
-    for (const asset of assets) {
-      const digest = hashJson(memberFiles(asset).map((p) => sha256File(join(stage, p)))).slice(0, 12);
-      const directory = `audio/${asset.id}/${digest}`;
-      for (const member of [...(asset.variations ?? []), ...(asset.tracks ?? [])]) {
-        const from = join(stage, member.file.path);
-        member.file.path = `${directory}/${member.file.path.split("/").at(-1)}`;
-        const to = join(out, member.file.path);
-        mkdirSync(dirname(to), { recursive: true });
-        if (!existsSync(to) || sha256File(to) !== member.file.sha256) renameSync(from, to);
-      }
-    }
+    // Entries carried over from an earlier run must still be what that run published.
     const produced = new Set(assets.map((a) => a.id));
     const kept = complete ? [] : (previous?.assets ?? []).filter((a) => !produced.has(a.id));
-    const all = [...kept, ...assets].sort((a, b) => a.id.localeCompare(b.id));
-    const manifest: Manifest = { ...header, assets: all, notices: writeNotices(out, new Set(all.flatMap((a) => a.provenance.notices))) };
-    writeFileSync(join(out, "manifest.json.tmp"), JSON.stringify(manifest, null, 1) + "\n");
-    renameSync(join(out, "manifest.json.tmp"), join(out, "manifest.json"));
-
-    // Only directories the previous manifest referenced and the new one does not are removed.
-    const referenced = assetDirs(manifest);
-    const removed = [...assetDirs(previous)].filter((d) => !referenced.has(d) && d.startsWith("audio/"));
-    for (const dir of removed) {
-      removeTree(join(out, dir));
-      const parent = dirname(join(out, dir));
-      if (existsSync(parent) && readdirSync(parent).length === 0) removeTree(parent);
+    for (const member of kept.flatMap((a) => [...(a.variations ?? []), ...(a.tracks ?? [])])) {
+      const full = join(out, member.file.path);
+      if (linkOnPath(out, member.file.path) || !existsSync(full) || sha256File(full) !== member.file.sha256) {
+        throw new BenchError(`published file ${member.file.path} is missing or changed; run a complete production`, 1);
+      }
     }
-    const stillNeeded = new Set(manifest.notices.map((n) => n.file));
+
+    // Publish: new files under content-derived directory names, then the manifest.
+    const moves: { from: string; path: string; sha256: string }[] = [];
+    for (const asset of assets) {
+      const members = [...(asset.variations ?? []), ...(asset.tracks ?? [])];
+      const name = (path: string) => path.split("/").at(-1)!;
+      const directory = `audio/${asset.id}/${directoryDigest(members.map((m) => ({ name: name(m.file.path), sha256: m.file.sha256 })))}`;
+      for (const member of members) {
+        const from = join(stage, member.file.path);
+        member.file.path = `${directory}/${name(member.file.path)}`;
+        moves.push({ from, path: member.file.path, sha256: member.file.sha256 });
+      }
+    }
+    const all = [...kept, ...assets].sort((a, b) => a.id.localeCompare(b.id));
+    const needed = new Set(all.flatMap((a) => a.provenance.notices));
+    for (const path of [...moves.map((m) => m.path), ...[...needed].map((id) => `notices/${id}.txt`)]) assertNoLink(out, path);
+    for (const move of moves) {
+      const to = join(out, move.path);
+      mkdirSync(dirname(to), { recursive: true });
+      if (!existsSync(to) || sha256File(to) !== move.sha256) renameSync(move.from, to);
+    }
+    const manifest: Manifest = { ...header, assets: all, notices: writeNotices(out, needed) };
+    const pending = join(out, `manifest.json.${crypto.randomUUID().slice(0, 8)}.tmp`);
+    writeFileSync(pending, JSON.stringify(manifest, null, 1) + "\n", { flag: "wx" });
+    renameSync(pending, join(out, "manifest.json"));
+
+    // Only what a valid previous manifest referenced, the new one does not, and that still verifies
+    // as this bench's own output is removed. An invalid previous manifest removes nothing.
+    const referenced = assetDirs(manifest);
+    const removed: string[] = [];
+    const retained: { path: string; reason: string }[] = [];
+    for (const directory of [...assetDirs(previous)].filter((d) => !referenced.has(d))) {
+      const result = removeOwned(out, directory);
+      if (result.removed) removed.push(directory);
+      else retained.push({ path: directory, reason: result.reason });
+    }
     for (const notice of previous?.notices ?? []) {
-      if (!stillNeeded.has(notice.file) && /^notices\/[\w-]+\.txt$/.test(notice.file)) removeTree(join(out, notice.file));
+      const path = join(out, notice.file);
+      const ours = NOTICE_IDS.includes(notice.id) && notice.file === `notices/${notice.id}.txt` && !needed.has(notice.id);
+      if (ours && !linkOnPath(out, notice.file) && existsSync(path) && sha256File(path) === notice.sha256) unlinkSync(path);
     }
     return {
       out,
@@ -256,6 +311,8 @@ export async function produce(options: ProduceOptions) {
       produced: assets.map((a) => ({ id: a.id, revision: a.provenance.revision, files: memberFiles(a).length })),
       kept: kept.map((a) => a.id),
       removedDirectories: removed,
+      retainedDirectories: retained,
+      ignoredPreviousManifest: previousErrors,
       observations: report.observations,
     };
   } finally {

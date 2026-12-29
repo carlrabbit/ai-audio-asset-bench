@@ -75,9 +75,10 @@ Deferred to release: actual SDL3 consumer synchronization/seeking/loop qualifica
 
 ### Delivered
 
-Eight assets: two wooden-footstep voicings and a creak, a quadcopter loop, a water drip, a nonmusical
-three-layer plant room, a four-stem music loop (Lantern Water) and a five-stem piece with entry, loop and
-ending (Under the Floor).
+Ten assets: two wooden-footstep voicings and a creak, a quadcopter loop, a water drip, a nonmusical
+three-layer plant room, a four-stem music loop (Lantern Water), a five-stem piece with entry, loop and
+ending (Under the Floor), a finite three-stem arrival cue and a nonmusical ventilation fan with entry,
+loop and ending (the last two added by the corrections below).
 
 ### Verification (Windows 11 x64, Bun 1.4.5, pinned tools)
 
@@ -88,7 +89,7 @@ ending (Under the Floor).
   markers equal `round(absolute seconds * rate)`; track balance within 0.3 dB.
 - Loop seams: step at the join is at or below the 99.5th percentile step for all loops except the plant hum
   (1.3 times). Transition clips were inspected numerically and as spectrograms, not by ear.
-- Listening page: variations, sequences, loops, stem and intensity controls, comparisons and leaving the
+- Listening page (first implementation): variations, sequences, loops, stem and intensity controls, comparisons and leaving the
   loop into the ending (34.2 s measured, 34 s expected) exercised in the desktop app's browser pane
   (Chromium), with no page errors. Not tried in other browsers or from a `file://` URL.
 - CLAP: cold start, repeat served from cache, changed content at the same path recomputed, explicit stop.
@@ -109,7 +110,39 @@ ending (Under the Floor).
   to record for the new revisions.
 - M0001 sources, provisioning script and evidence are unchanged.
 
+### Corrections after planner review of ec53e0a
+
+2026-12-29.
+
+- **F01, deletion safety.** Confirmed: cleanup trusted manifest paths behind a string prefix and deleted
+  recursively. Now only digest-verified bench output is removed, file by file (`src/ownership.ts`,
+  `src/paths.ts`). Adjacent fixes: an unrelated `.lock` file was deleted (the lock is now `.bench-lock` and
+  only a lock is taken over), a foreign `manifest.json` could be overwritten, notices were removed by name
+  alone, source containment used the same prefix test, and `listen` embedded whatever a manifest pointed at
+  and could overwrite an unrelated `index.html`.
+- **F02, consumer contract.** `src/contract.ts` validates the serialized manifest; used by `validate`,
+  `listen` and on the previous manifest during publication.
+- **F03, compositions.** Linear and repeating forms on beat or second timelines. New examples: Arrival cue
+  and Ventilation fan. Adjacent fix: an entry without an ending would have published no sections.
+- **F04, decoded levels.** Decoded samples above full scale fail publication and validation.
+
+Verification: `tests/safety.test.ts` (disposable directories, sentinels, real junctions; 10 of its 14 cases
+failed against ec53e0a), `tests/contract.test.ts`, `tests/composition.test.ts` (real render, encode and
+decode; includes a source that passes the pre-encoding check and overshoots after Vorbis). The 28 audio
+files delivered at ec53e0a are byte-identical after the corrections. All three profiles produce with no
+errors or observations. In the browser pane the cue played once, and the fan left its loop on the second
+pass into the ending (20.64 s measured, 20.6 s expected).
+
+Decisions: the manifest stays version 1.0 because 1.0 has not been released, although compositions now
+require `form`; packages built by ec53e0a are rejected and need reproducing. Any decoded overshoot is an
+error, without a tolerance. Ownership is proven from directory contents, so no marker file was added.
+
 ### Limitations
+
+- A process that changes the output directory between the link check and the write is not defended against.
+- Output left by an ec53e0a build in a `dist/` directory is not cleaned up automatically; delete that
+  directory once.
+- The arrival cue and fan have not been judged by ear.
 
 - Nothing new has been judged by ear: drip, plant room, both music pieces and their transitions.
 - The drip still competes with "bubble popping" and "cartoon bloop" in CLAP.

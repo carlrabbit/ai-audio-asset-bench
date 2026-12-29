@@ -2,6 +2,7 @@
 import { appendFileSync, existsSync, mkdirSync, openSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { BenchError, CODE_ROOT, rel, TOOLS, workDir } from "./env.ts";
+import { isInside } from "./paths.ts";
 import { manifest, pythonEnv, requirePython } from "./tools.ts";
 
 const queue = () => workDir("clap");
@@ -90,7 +91,7 @@ export async function inquire(q: Inquiry) {
   };
   rmSync(answer);
   if (r.error) throw new BenchError(`CLAP inquiry failed: ${r.error}`, 4);
-  const name = (path: string) => (resolve(path).startsWith(CODE_ROOT) ? rel(path) : path);
+  const name = (path: string) => (isInside(CODE_ROOT, path) ? rel(path) : path);
   const record = {
     why: q.why,
     model: r.model,

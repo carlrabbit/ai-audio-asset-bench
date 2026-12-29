@@ -3,10 +3,11 @@ import { existsSync, readFileSync, statSync } from "node:fs";
 import { isAbsolute, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { BenchError, CODE_ROOT, rel, ROOT } from "./env.ts";
+import { isInside } from "./paths.ts";
 import { defaultCount, effectiveSeeds } from "./render.ts";
-import { noteScore, textureScore, timelineOf, trackMidi } from "./timeline.ts";
+import { formOf, noteScore, sectionUnits, textureScore, timelineOf, trackMidi } from "./timeline.ts";
 import { artifact } from "./tools.ts";
-import type { Asset, CompositionAsset, CsoundSource, Note, Profile } from "./types.ts";
+import type { Asset, CompositionAsset, CsoundSource, Note, Profile, SectionNotes } from "./types.ts";
 
 export type Loaded = { asset: Asset; file: string };
 
@@ -33,7 +34,7 @@ function checkSource(source: CsoundSource | undefined, where: string, errors: st
   if (!source?.orchestra?.length) return void errors.push(`${where}: no orchestra source`);
   for (const path of source.orchestra) {
     const full = resolve(ROOT, path);
-    if (isAbsolute(path) || !full.startsWith(ROOT)) errors.push(`${where}: source must be inside the repository: ${path}`);
+    if (isAbsolute(path) || !isInside(ROOT, full)) errors.push(`${where}: source must be inside the repository: ${path}`);
     else if (!existsSync(full) || !statSync(full).isFile()) errors.push(`${where}: missing source file ${path}`);
     else if (/^\s*#include/m.test(readFileSync(full, "utf8"))) {
       errors.push(`${where}: ${path} uses #include; list every file in "orchestra" so review identity can see it`);
@@ -71,29 +72,42 @@ export function checkDefinitions(loaded: Loaded[]): string[] {
 
 function checkComposition(asset: CompositionAsset, where: string, errors: string[]): void {
   const t = asset.timeline;
-  let sections = { entry: 0, loop: 0, ending: 0 };
-  let total = 0;
-  if (t.type === "beats") {
-    const bars = [t.entryBars, t.loopBars, t.endingBars];
-    if (!(t.bpm > 0 && t.beatsPerBar > 0 && bars.every((b) => Number.isInteger(b) && b >= 0) && t.loopBars > 0)) {
-      return void errors.push(`${where}: malformed timeline boundaries`);
-    }
-    sections = { entry: t.entryBars * t.beatsPerBar, loop: t.loopBars * t.beatsPerBar, ending: t.endingBars * t.beatsPerBar };
-  } else if (!(t.loopSeconds > 0)) return void errors.push(`${where}: malformed timeline boundaries`);
+  if (t?.type !== "beats" && t?.type !== "seconds") return void errors.push(`${where}: timeline type must be "beats" or "seconds"`);
+  const form = formOf(t);
+  const given = t.type === "beats"
+    ? { entry: t.entryBars, loop: t.loopBars, ending: t.endingBars, linear: t.bars }
+    : { entry: t.entrySeconds, loop: t.loopSeconds, ending: t.endingSeconds, linear: t.seconds };
+  const valid = (n: number | undefined) => n === undefined || (Number.isFinite(n) && n >= 0 && (t.type === "seconds" || Number.isInteger(n)));
+  const lengths = form === "linear"
+    ? given.linear! > 0 && given.entry === undefined && given.loop === undefined && given.ending === undefined
+    : given.loop! > 0;
+  if (!Object.values(given).every(valid) || !lengths || (t.type === "beats" && !(t.bpm > 0 && t.beatsPerBar > 0))) {
+    return void errors.push(`${where}: malformed timeline boundaries (a loop length with optional entry and ending, or only a total length)`);
+  }
   if (!(asset.tailSeconds >= 0)) errors.push(`${where}: tailSeconds must not be negative`);
   const timeline = timelineOf(asset);
-  total = timeline.totalSeconds;
-  if (!(asset.seamSeconds > 0 && asset.seamSeconds < timeline.loopSeconds)) errors.push(`${where}: seamSeconds must be inside the loop`);
-  if (timeline.entrySeconds > 0 && asset.seamSeconds > timeline.entrySeconds) errors.push(`${where}: seamSeconds is longer than the entry`);
+  if (form === "linear") {
+    if (asset.seamSeconds !== undefined) errors.push(`${where}: a linear composition has no loop seam; remove seamSeconds`);
+  } else {
+    const seam = asset.seamSeconds!;
+    if (!(seam > 0 && seam < timeline.loopSeconds)) errors.push(`${where}: seamSeconds must be inside the loop`);
+    if (timeline.entrySeconds > 0 && seam > timeline.entrySeconds) errors.push(`${where}: seamSeconds is longer than the entry`);
+    if (timeline.endingSeconds > 0 && seam > timeline.endingSeconds) errors.push(`${where}: seamSeconds is longer than the ending`);
+  }
+  for (const p of asset.transitions ?? []) {
+    if ((t.type === "beats" ? p.bar : p.seconds) === undefined) errors.push(`${where}: transition "${p.name}" needs a ${t.type === "beats" ? "bar" : "time"}`);
+  }
   for (const m of timeline.markers) {
-    if (!(m.seconds >= 0 && m.seconds < total)) errors.push(`${where}: marker "${m.name}" is outside the timeline`);
+    if (!(m.seconds >= 0 && m.seconds < timeline.totalSeconds)) errors.push(`${where}: marker "${m.name}" is outside the timeline`);
   }
   const ids = asset.tracks?.map((track) => track.id) ?? [];
   if (!ids.length) return void errors.push(`${where}: no tracks`);
   if (new Set(ids).size !== ids.length) errors.push(`${where}: duplicate track id`);
+  if (asset.intensityLevels?.some((level) => !level.length)) errors.push(`${where}: empty intensity level`);
   for (const id of asset.intensityLevels?.flat() ?? []) {
     if (!ids.includes(id)) errors.push(`${where}: intensity level names unknown track ${id}`);
   }
+  const sections = sectionUnits(t);
   for (const track of asset.tracks) {
     const at = `${where} track ${track.id}`;
     if (!/^[a-z0-9]+([.-][a-z0-9]+)*$/.test(track.id)) errors.push(`${at}: invalid id`);
@@ -104,12 +118,19 @@ function checkComposition(asset: CompositionAsset, where: string, errors: string
       errors.push(`${at}: note tracks need a beat timeline`);
       continue;
     }
-    if (!track.notes?.loop?.length) errors.push(`${at}: no loop notes`);
-    for (const section of ["entry", "loop", "ending"] as const) {
-      const outside = (track.notes?.[section] ?? []).some(
-        (n: Note) => !(n.beat >= 0 && n.beats > 0 && n.beat + n.beats <= sections[section] + 1e-9 && n.pitch >= 0 && n.pitch < 128 && n.velocity > 0 && n.velocity < 128),
+    if (Array.isArray(track.notes) !== (form === "linear")) {
+      errors.push(`${at}: notes must be ${form === "linear" ? "a list" : "given per section"} in a ${form} composition`);
+      continue;
+    }
+    const groups: [string, Note[], number][] = Array.isArray(track.notes)
+      ? [["linear", track.notes, sections.linear]]
+      : (["entry", "loop", "ending"] as const).map((k) => [k, (track.notes as SectionNotes)[k] ?? [], sections[k]]);
+    if (!(Array.isArray(track.notes) ? track.notes.length : track.notes?.loop?.length)) errors.push(`${at}: no ${form === "linear" ? "" : "loop "}notes`);
+    for (const [section, notes, length] of groups) {
+      const outside = notes.some(
+        (n) => !(n.beat >= 0 && n.beats > 0 && n.beat + n.beats <= length + 1e-9 && n.pitch >= 0 && n.pitch < 128 && n.velocity > 0 && n.velocity < 128),
       );
-      if (outside) errors.push(`${at}: mismatched with the shared timeline: ${section} notes exceed the ${sections[section]}-beat section or are invalid`);
+      if (outside) errors.push(`${at}: mismatched with the shared timeline: ${section} notes exceed the ${length}-beat section or are invalid`);
     }
   }
 }

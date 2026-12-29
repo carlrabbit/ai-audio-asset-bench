@@ -93,6 +93,20 @@ export function blendSeam(a: Audio, end: number, lead: Audio, law: "linear" | "p
   });
 }
 
+/** Blend from `from`, material that continues what was just played, into the audio starting at `start`. */
+export function blendLead(a: Audio, start: number, from: Audio, law: "linear" | "power"): void {
+  const n = Math.min(frames(from), frames(a) - start);
+  a.channels.forEach((ch, c) => {
+    const source = from.channels[c]!;
+    for (let i = 0; i < n; i++) {
+      const t = i / n;
+      const up = law === "power" ? Math.sin((t * Math.PI) / 2) : t;
+      const down = law === "power" ? Math.cos((t * Math.PI) / 2) : 1 - t;
+      ch[start + i] = source[i]! * down + ch[start + i]! * up;
+    }
+  });
+}
+
 export function toChannels(a: Audio, channels: number): Audio {
   if (a.channels.length === channels) return a;
   if (channels === 1) {

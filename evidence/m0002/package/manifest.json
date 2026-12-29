@@ -23,7 +23,7 @@
      "id": "v01",
      "seed": 61,
      "file": {
-      "path": "audio/amb.drone.quadcopter/2d6605641cf4/v01.ogg",
+      "path": "audio/amb.drone.quadcopter/639bd01324bf/v01.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -35,7 +35,7 @@
     }
    ],
    "provenance": {
-    "revision": "eaf86f8d2770cd68",
+    "revision": "7c52b780998df54d",
     "seedOffset": 0,
     "parameters": {
      "params": {
@@ -74,6 +74,7 @@
    "title": "Plant room",
    "playback": {
     "type": "composition",
+    "form": "repeating",
     "loop": {
      "start": 0,
      "end": 576000
@@ -117,7 +118,7 @@
      "id": "hum",
      "gainDb": 0,
      "file": {
-      "path": "audio/amb.plant-room/4185b2a65c22/hum.ogg",
+      "path": "audio/amb.plant-room/0d0a76cd226f/hum.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -131,7 +132,7 @@
      "id": "air",
      "gainDb": 0,
      "file": {
-      "path": "audio/amb.plant-room/4185b2a65c22/air.ogg",
+      "path": "audio/amb.plant-room/0d0a76cd226f/air.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -145,7 +146,7 @@
      "id": "machine",
      "gainDb": 0,
      "file": {
-      "path": "audio/amb.plant-room/4185b2a65c22/machine.ogg",
+      "path": "audio/amb.plant-room/0d0a76cd226f/machine.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -157,7 +158,7 @@
     }
    ],
    "provenance": {
-    "revision": "bbdb998db424e962",
+    "revision": "969312a0442277f6",
     "seedOffset": 0,
     "parameters": {
      "timeline": {
@@ -227,10 +228,304 @@
    }
   },
   {
+   "id": "amb.vent-fan",
+   "title": "Ventilation fan",
+   "playback": {
+    "type": "composition",
+    "form": "repeating",
+    "loop": {
+     "start": 192000,
+     "end": 480000
+    },
+    "sections": {
+     "entry": {
+      "start": 0,
+      "end": 192000
+     },
+     "loop": {
+      "start": 192000,
+      "end": 480000
+     },
+     "ending": {
+      "start": 480000,
+      "end": 696000
+     }
+    },
+    "markers": [
+     {
+      "frame": 192000,
+      "type": "transition",
+      "name": "running"
+     },
+     {
+      "frame": 528000,
+      "type": "transition",
+      "name": "shutdown"
+     }
+    ]
+   },
+   "tracks": [
+    {
+     "id": "motor",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/amb.vent-fan/17a7facc4196/motor.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 696000,
+      "bytes": 59143,
+      "sha256": "75b11deb22e48842c7fe61097e6b549556c913f85833a6c9e20da03f987fc3fc"
+     }
+    },
+    {
+     "id": "air",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/amb.vent-fan/17a7facc4196/air.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 696000,
+      "bytes": 286577,
+      "sha256": "7d238eaf58d1a89466a1b55a99fd7ae12d5d6bd248e000a5e7612715ee926f65"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "d9a48efa194b997c",
+    "seedOffset": 0,
+    "parameters": {
+     "timeline": {
+      "type": "seconds",
+      "entrySeconds": 4,
+      "loopSeconds": 6,
+      "endingSeconds": 4,
+      "markers": [
+       {
+        "name": "running",
+        "seconds": 4
+       },
+       {
+        "name": "shutdown",
+        "seconds": 11
+       }
+      ]
+     },
+     "gainDb": 6,
+     "tracks": [
+      {
+       "id": "motor",
+       "type": "csound-texture",
+       "gainDb": 0,
+       "params": {},
+       "seed": 21
+      },
+      {
+       "id": "air",
+       "type": "csound-texture",
+       "gainDb": 0,
+       "params": {},
+       "seed": 22
+      }
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/vent_fan.orc",
+      "sha256": "d86b168c2e73ae59cf168bc6f9356fddaaf29ec54fae3832870c0bf6b26e2bc5"
+     }
+    ],
+    "samples": [],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench"
+    ]
+   }
+  },
+  {
+   "id": "music.arrival-cue",
+   "title": "Arrival cue",
+   "playback": {
+    "type": "composition",
+    "form": "linear",
+    "timeline": {
+     "bpm": 84,
+     "beatsPerBar": 4
+    },
+    "markers": [
+     {
+      "frame": 0,
+      "type": "bar",
+      "name": "bar 1"
+     },
+     {
+      "frame": 0,
+      "type": "beat",
+      "name": "bar 1 beat 1"
+     },
+     {
+      "frame": 34286,
+      "type": "beat",
+      "name": "bar 1 beat 2"
+     },
+     {
+      "frame": 68571,
+      "type": "beat",
+      "name": "bar 1 beat 3"
+     },
+     {
+      "frame": 102857,
+      "type": "beat",
+      "name": "bar 1 beat 4"
+     },
+     {
+      "frame": 137143,
+      "type": "bar",
+      "name": "bar 2"
+     },
+     {
+      "frame": 137143,
+      "type": "beat",
+      "name": "bar 2 beat 1"
+     },
+     {
+      "frame": 171429,
+      "type": "beat",
+      "name": "bar 2 beat 2"
+     },
+     {
+      "frame": 205714,
+      "type": "beat",
+      "name": "bar 2 beat 3"
+     },
+     {
+      "frame": 240000,
+      "type": "beat",
+      "name": "bar 2 beat 4"
+     }
+    ]
+   },
+   "tracks": [
+    {
+     "id": "strings",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.arrival-cue/7fc1a42cb8e9/strings.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 418286,
+      "bytes": 151867,
+      "sha256": "82bd26a25ef3569440f91780641d3560a5c1abde726b07a49498533b33c85c4f"
+     }
+    },
+    {
+     "id": "horn",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.arrival-cue/7fc1a42cb8e9/horn.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 418286,
+      "bytes": 101057,
+      "sha256": "5e07fa3d238bf9996fa86d1bead1585ec65805bde59d17581e942581e77f0211"
+     }
+    },
+    {
+     "id": "drum",
+     "gainDb": 0,
+     "file": {
+      "path": "audio/music.arrival-cue/7fc1a42cb8e9/drum.ogg",
+      "format": "ogg",
+      "encoding": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "frames": 418286,
+      "bytes": 7696,
+      "sha256": "491a27d00b1f89f0459971ba59a360fe4aa4e37e6b9083d2b5fbe0950bf1016b"
+     }
+    }
+   ],
+   "provenance": {
+    "revision": "d41a122a4e620ee0",
+    "seedOffset": 0,
+    "parameters": {
+     "timeline": {
+      "type": "beats",
+      "bpm": 84,
+      "beatsPerBar": 4,
+      "bars": 2
+     },
+     "gainDb": 6,
+     "tracks": [
+      {
+       "id": "strings",
+       "type": "midi",
+       "gainDb": 0,
+       "program": 48,
+       "channel": 0
+      },
+      {
+       "id": "horn",
+       "type": "midi",
+       "gainDb": -2,
+       "program": 60,
+       "channel": 0
+      },
+      {
+       "id": "drum",
+       "type": "csound-notes",
+       "gainDb": -10,
+       "params": {},
+       "seed": 81
+      }
+     ]
+    },
+    "sources": [
+     {
+      "path": "library/csound/tension_layers.orc",
+      "sha256": "4227dde0451c638d9bc8178ee444dc3d1daff430122f16861f6efc68c573e2a0"
+     }
+    ],
+    "samples": [
+     {
+      "id": "soundfont",
+      "version": "MuseScore_General 0.2.0",
+      "sha256": "ee51d2c4b1525e70f19a45909c4fd7a2e26d91d115fa89dbf5a6bc413d8b9bf3",
+      "license": "MIT"
+     }
+    ],
+    "tools": {
+     "bun": "1.4.5",
+     "csound": "6.18",
+     "fluidsynth": "2.6.4",
+     "ffmpeg": "n8.1.3-1018-g945159fc5b-20261130",
+     "soundfont": "MuseScore_General 0.2.0"
+    },
+    "notices": [
+     "bench",
+     "musescore-general"
+    ]
+   }
+  },
+  {
    "id": "music.lantern-water",
    "title": "Lantern Water",
    "playback": {
     "type": "composition",
+    "form": "repeating",
     "loop": {
      "start": 0,
      "end": 2560000
@@ -652,7 +947,7 @@
      "id": "flute",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.lantern-water/50c486aae6d1/flute.ogg",
+      "path": "audio/music.lantern-water/693efed75d27/flute.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -666,7 +961,7 @@
      "id": "piano",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.lantern-water/50c486aae6d1/piano.ogg",
+      "path": "audio/music.lantern-water/693efed75d27/piano.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -680,7 +975,7 @@
      "id": "strings",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.lantern-water/50c486aae6d1/strings.ogg",
+      "path": "audio/music.lantern-water/693efed75d27/strings.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -694,7 +989,7 @@
      "id": "cello",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.lantern-water/50c486aae6d1/cello.ogg",
+      "path": "audio/music.lantern-water/693efed75d27/cello.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -706,7 +1001,7 @@
     }
    ],
    "provenance": {
-    "revision": "962b60a7bce95c16",
+    "revision": "e6e8b1c07a70d9f8",
     "seedOffset": 0,
     "parameters": {
      "timeline": {
@@ -776,6 +1071,7 @@
    "title": "Under the Floor",
    "playback": {
     "type": "composition",
+    "form": "repeating",
     "loop": {
      "start": 240000,
      "end": 1200000
@@ -1136,7 +1432,7 @@
      "id": "strings",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.under-the-floor/e96032c29865/strings.ogg",
+      "path": "audio/music.under-the-floor/ee01cc41fd8b/strings.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -1150,7 +1446,7 @@
      "id": "ostinato",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.under-the-floor/e96032c29865/ostinato.ogg",
+      "path": "audio/music.under-the-floor/ee01cc41fd8b/ostinato.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -1164,7 +1460,7 @@
      "id": "horn",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.under-the-floor/e96032c29865/horn.ogg",
+      "path": "audio/music.under-the-floor/ee01cc41fd8b/horn.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -1178,7 +1474,7 @@
      "id": "pulse",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.under-the-floor/e96032c29865/pulse.ogg",
+      "path": "audio/music.under-the-floor/ee01cc41fd8b/pulse.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -1192,7 +1488,7 @@
      "id": "dread",
      "gainDb": 0,
      "file": {
-      "path": "audio/music.under-the-floor/e96032c29865/dread.ogg",
+      "path": "audio/music.under-the-floor/ee01cc41fd8b/dread.ogg",
       "format": "ogg",
       "encoding": "vorbis",
       "sampleRate": 48000,
@@ -1204,7 +1500,7 @@
     }
    ],
    "provenance": {
-    "revision": "714f8d2926757e13",
+    "revision": "aa6d937870ab26cb",
     "seedOffset": 0,
     "parameters": {
      "timeline": {
@@ -1292,7 +1588,7 @@
      "id": "v01",
      "seed": 101,
      "file": {
-      "path": "audio/sfx.footstep.wood.creak/f2f00a8002c7/v01.wav",
+      "path": "audio/sfx.footstep.wood.creak/a3137fa94747/v01.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1304,7 +1600,7 @@
     }
    ],
    "provenance": {
-    "revision": "b098e6ff17b088fc",
+    "revision": "597dd2cf98a62224",
     "seedOffset": 0,
     "parameters": {
      "params": {
@@ -1354,7 +1650,7 @@
      "id": "v01",
      "seed": 101,
      "file": {
-      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v01.wav",
+      "path": "audio/sfx.footstep.wood.knock/aac9840aecef/v01.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1368,7 +1664,7 @@
      "id": "v02",
      "seed": 202,
      "file": {
-      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v02.wav",
+      "path": "audio/sfx.footstep.wood.knock/aac9840aecef/v02.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1382,7 +1678,7 @@
      "id": "v03",
      "seed": 505,
      "file": {
-      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v03.wav",
+      "path": "audio/sfx.footstep.wood.knock/aac9840aecef/v03.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1396,7 +1692,7 @@
      "id": "v04",
      "seed": 606,
      "file": {
-      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v04.wav",
+      "path": "audio/sfx.footstep.wood.knock/aac9840aecef/v04.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1410,7 +1706,7 @@
      "id": "v05",
      "seed": 707,
      "file": {
-      "path": "audio/sfx.footstep.wood.knock/f9e6b7bc53b2/v05.wav",
+      "path": "audio/sfx.footstep.wood.knock/aac9840aecef/v05.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1422,7 +1718,7 @@
     }
    ],
    "provenance": {
-    "revision": "27186d45d202c13b",
+    "revision": "767bb1fcb2ccffda",
     "seedOffset": 0,
     "parameters": {
      "params": {
@@ -1476,7 +1772,7 @@
      "id": "v01",
      "seed": 101,
      "file": {
-      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v01.wav",
+      "path": "audio/sfx.footstep.wood.soft/cbb5a60c9132/v01.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1490,7 +1786,7 @@
      "id": "v02",
      "seed": 202,
      "file": {
-      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v02.wav",
+      "path": "audio/sfx.footstep.wood.soft/cbb5a60c9132/v02.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1504,7 +1800,7 @@
      "id": "v03",
      "seed": 505,
      "file": {
-      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v03.wav",
+      "path": "audio/sfx.footstep.wood.soft/cbb5a60c9132/v03.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1518,7 +1814,7 @@
      "id": "v04",
      "seed": 606,
      "file": {
-      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v04.wav",
+      "path": "audio/sfx.footstep.wood.soft/cbb5a60c9132/v04.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1532,7 +1828,7 @@
      "id": "v05",
      "seed": 1111,
      "file": {
-      "path": "audio/sfx.footstep.wood.soft/254df227e26d/v05.wav",
+      "path": "audio/sfx.footstep.wood.soft/cbb5a60c9132/v05.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1544,7 +1840,7 @@
     }
    ],
    "provenance": {
-    "revision": "74da64ad7c17314d",
+    "revision": "b923f7a049b7dad9",
     "seedOffset": 0,
     "parameters": {
      "params": {
@@ -1598,7 +1894,7 @@
      "id": "v01",
      "seed": 11,
      "file": {
-      "path": "audio/sfx.water.drip/aab0be298e06/v01.wav",
+      "path": "audio/sfx.water.drip/be07f3cee6cf/v01.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1612,7 +1908,7 @@
      "id": "v02",
      "seed": 12,
      "file": {
-      "path": "audio/sfx.water.drip/aab0be298e06/v02.wav",
+      "path": "audio/sfx.water.drip/be07f3cee6cf/v02.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1626,7 +1922,7 @@
      "id": "v03",
      "seed": 13,
      "file": {
-      "path": "audio/sfx.water.drip/aab0be298e06/v03.wav",
+      "path": "audio/sfx.water.drip/be07f3cee6cf/v03.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1640,7 +1936,7 @@
      "id": "v04",
      "seed": 14,
      "file": {
-      "path": "audio/sfx.water.drip/aab0be298e06/v04.wav",
+      "path": "audio/sfx.water.drip/be07f3cee6cf/v04.wav",
       "format": "wav",
       "encoding": "pcm16",
       "sampleRate": 48000,
@@ -1652,7 +1948,7 @@
     }
    ],
    "provenance": {
-    "revision": "1a53603fe03c62e5",
+    "revision": "f0b19288c4f3ff1b",
     "seedOffset": 0,
     "parameters": {
      "params": {

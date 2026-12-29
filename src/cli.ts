@@ -95,7 +95,7 @@ async function renderMasters(ids: string[]) {
   const out = [];
   for (const { asset } of assets) {
     const master = await renderAsset(asset, { count: number("variations"), seedOffset: number("seed-offset") });
-    const seam = asset.kind === "composition" ? Math.round(asset.seamSeconds * RATE) : 0;
+    const seam = asset.kind === "composition" ? Math.round((asset.seamSeconds ?? 0) * RATE) : 0;
     out.push({ id: asset.id, kind: asset.kind, revision: revisionOf(asset, number("seed-offset") ?? 0), files: writeMasters(asset.id, master, seam) });
   }
   return out;

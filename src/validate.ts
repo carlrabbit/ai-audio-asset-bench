@@ -1,6 +1,8 @@
 // Consumer-side verification: only the manifest and the files it references are read.
 import { existsSync, readFileSync } from "node:fs";
-import { isAbsolute, join, resolve } from "node:path";
+import { join, resolve } from "node:path";
+import { checkManifest, isBenchManifest } from "./contract.ts";
+import { isPackagePath, linkOnPath } from "./paths.ts";
 import { type Audio, frames, fromInterleavedF32, gainToDb, peak } from "./audio.ts";
 import { BenchError, CODE_ROOT, workDir } from "./env.ts";
 import { type Observation, observe } from "./inspect.ts";
@@ -30,6 +32,23 @@ export async function decode(paths: string[], samples = false): Promise<{ libsnd
   return result;
 }
 
+/**
+ * Judged on what a consumer decodes, not on what was rendered. A lossy codec may overshoot a source
+ * that was in range: anything above 0 dBFS would clip on integer playback. Integer PCM cannot exceed
+ * full scale, so there a sample on the top or bottom code is the trace of clipping. Levels that are
+ * merely close to full scale are advisory observations (see inspect.ts).
+ */
+function overFullScale(audio: Audio, subtype: string): string | undefined {
+  const top = subtype === "PCM_16" ? 32767 / 32768 : subtype === "PCM_24" ? 8388607 / 8388608 : undefined;
+  let count = 0;
+  for (const channel of audio.channels) for (const x of channel) if (top === undefined ? Math.abs(x) > 1 : x >= top || x <= -1) count++;
+  if (!count) return undefined;
+  if (top !== undefined) return `${count} samples at integer full scale (clipped); lower gainDb or the profile levelDb`;
+  const db = 20 * Math.log10(peak(audio));
+  return `decoded audio exceeds full scale after ${subtype.toLowerCase()} encoding: peak +${db.toFixed(2)} dBFS, ${count} samples over; ` +
+    `lower gainDb or the profile levelDb by at least ${(Math.ceil(db * 10) / 10 || 0.1).toFixed(1)} dB, or export this kind as WAV`;
+}
+
 export type Report = { errors: string[]; observations: (Observation & { file: string })[]; files: number };
 
 export async function validatePackage(dir: string): Promise<Report> {
@@ -43,41 +62,29 @@ export async function validatePackage(dir: string): Promise<Report> {
   } catch (error) {
     throw new BenchError(`manifest is not valid JSON: ${(error as Error).message}`, 1);
   }
-  if (manifest.schema !== "ai-audio-asset-bench/manifest" || !/^1\./.test(manifest.version ?? "")) {
-    throw new BenchError(`unsupported manifest schema ${manifest.schema} ${manifest.version}`, 1);
-  }
+  if (!isBenchManifest(manifest)) throw new BenchError(`unsupported manifest schema ${manifest?.schema} ${manifest?.version}`, 1);
+  errors.push(...checkManifest(manifest));
   const root = resolve(dir);
-  const safe = (path: string) => !isAbsolute(path) && !path.includes("\\") && resolve(root, path).startsWith(root);
-  const notices = new Set<string>();
-  for (const notice of manifest.notices) {
-    notices.add(notice.id);
-    const path = resolve(root, notice.file);
-    if (!safe(notice.file) || !existsSync(path)) errors.push(`notice ${notice.id}: missing file ${notice.file}`);
-    else if (sha256File(path) !== notice.sha256) errors.push(`notice ${notice.id}: content differs from the manifest`);
+  /** A reference that may be read: well formed, below the package, not reached through a link. */
+  const readable = (path: unknown): path is string => isPackagePath(path) && !linkOnPath(root, path) && existsSync(join(root, path));
+  const list = <T>(value: T[] | undefined): T[] => (Array.isArray(value) ? value.filter((x) => typeof x === "object" && x !== null) : []);
+  for (const notice of list(manifest.notices)) {
+    if (!readable(notice.file)) errors.push(`notice ${notice.id}: missing or unsafe file ${notice.file}`);
+    else if (sha256File(join(root, notice.file)) !== notice.sha256) errors.push(`notice ${notice.id}: content differs from the manifest`);
   }
 
+  // The structure may be wrong; keep checking whatever can still be read safely.
   type Item = { asset: Manifest["assets"][number]; label: string; file: ManifestFile };
   const items: Item[] = [];
-  const ids = new Set<string>();
-  for (const asset of manifest.assets) {
-    if (ids.has(asset.id)) errors.push(`duplicate asset id ${asset.id}`);
-    ids.add(asset.id);
-    for (const id of asset.provenance.notices) if (!notices.has(id)) errors.push(`${asset.id}: required notice "${id}" is not in the package`);
-    const members = asset.playback.type === "composition" ? asset.tracks : asset.variations;
-    if (!members?.length) {
-      errors.push(`${asset.id}: no ${asset.playback.type === "composition" ? "tracks" : "variations"}`);
-      continue;
-    }
-    if (new Set(members.map((m) => m.id)).size !== members.length) errors.push(`${asset.id}: duplicate member id`);
-    for (const m of members) items.push({ asset, label: `${asset.id}/${m.id}`, file: m.file });
-    if (asset.playback.type === "composition" && new Set(members.map((m) => `${m.file.frames}/${m.file.sampleRate}`)).size !== 1) {
-      errors.push(`${asset.id}: synchronized tracks differ in length or sample rate`);
+  const assets = list(manifest.assets).filter((a) => typeof a.playback === "object" && a.playback !== null);
+  for (const asset of assets) {
+    for (const m of list<{ id: string; file: ManifestFile }>(asset.playback.type === "composition" ? asset.tracks : asset.variations)) {
+      if (typeof m.file === "object" && m.file !== null) items.push({ asset, label: `${asset.id}/${m.id}`, file: m.file });
     }
   }
 
   const present = items.filter((item) => {
-    const path = resolve(root, item.file.path);
-    if (safe(item.file.path) && existsSync(path)) return true;
+    if (readable(item.file.path)) return true;
     errors.push(`${item.label}: missing or unsafe file reference ${item.file.path}`);
     return false;
   });
@@ -96,30 +103,21 @@ export async function validatePackage(dir: string): Promise<Report> {
     ] as const) {
       if (actual !== stated) errors.push(`${label}: decoded ${name} is ${actual}, manifest says ${stated}`);
     }
-    if (file.sampleRate !== manifest.profile.sampleRate) errors.push(`${label}: sample rate differs from the profile`);
     if (sha256File(resolve(root, file.path)) !== file.sha256) errors.push(`${label}: content differs from the manifest`);
     if (!got.finite) errors.push(`${label}: non-finite samples`);
     const audio = got.audio!;
     if (peak(audio) === 0) errors.push(`${label}: file is silent`);
+    const over = overFullScale(audio, got.subtype);
+    if (over) errors.push(`${label}: ${over}`);
 
     const { playback } = asset;
     const inside = (s: { start: number; end: number }) =>
       Number.isInteger(s.start) && Number.isInteger(s.end) && s.start >= 0 && s.start <= s.end && s.end <= got.frames;
-    if (playback.loop && !(inside(playback.loop) && playback.loop.end > playback.loop.start)) errors.push(`${label}: malformed loop interval`);
-    if (playback.sections) {
-      const { entry, loop, ending } = playback.sections;
-      const ok = [entry, loop, ending].every(inside) && entry.start === 0 && entry.end === loop.start && loop.end === ending.start &&
-        ending.end === got.frames && loop.start === playback.loop?.start && loop.end === playback.loop?.end;
-      if (!ok) errors.push(`${label}: sections do not partition the file around the loop`);
-    }
-    for (const marker of playback.markers ?? []) {
-      if (!(Number.isInteger(marker.frame) && marker.frame >= 0 && marker.frame < got.frames)) errors.push(`${label}: marker "${marker.name}" is outside the file`);
-    }
     const loop = playback.loop && inside(playback.loop) && playback.loop.end <= got.frames ? playback.loop : undefined;
     for (const o of observe(audio, playback.type, loop)) observations.push({ file: label, ...o });
   });
   // the authored balance is in the samples, so a consumer sums tracks at unity: report what that sum does
-  for (const asset of manifest.assets) {
+  for (const asset of assets) {
     if (asset.playback.type !== "composition") continue;
     const tracks = present.flatMap((item, i) => (item.asset === asset && decoded[i]!.audio ? [decoded[i]!.audio!] : []));
     if (!tracks.length) continue;

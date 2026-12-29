@@ -1,7 +1,5 @@
 // Authored asset definitions. Acoustic design only: nothing here chooses an export format or rate.
 
-export type Section = { entry: [number, number]; loop: [number, number]; ending: [number, number] };
-
 /** A Csound source: orchestra files (instruments only) plus macro values. */
 export type CsoundSource = {
   /** Repo-relative orchestra files, concatenated in order. These are the declared source dependencies. */
@@ -46,12 +44,15 @@ export type Note = { beat: number; beats: number; pitch: number; velocity: numbe
 
 export type SectionNotes = { entry?: Note[]; loop: Note[]; ending?: Note[] };
 
+/** A repeating composition has notes per section; a linear one is a single list. */
+export type TrackNotes = SectionNotes | Note[];
+
 export type MidiTrack = {
   id: string;
   type: "midi";
   program: number;
   channel: number;
-  notes: SectionNotes;
+  notes: TrackNotes;
   /** Fixed balance of this stem against the others. */
   gainDb: number;
 };
@@ -61,36 +62,48 @@ export type CsoundNoteTrack = {
   type: "csound-notes";
   source: CsoundSource;
   seed: number;
-  notes: SectionNotes;
+  notes: TrackNotes;
   /** Turns one note (absolute seconds) into Csound score lines. */
   line: (note: { start: number; duration: number; pitch: number; velocity: number }) => string;
   gainDb: number;
 };
+
+/** Render-time positions in seconds. `start` is file time zero; the others are section lengths. */
+export type TextureLayout = { start: number; entry: number; loop: number; ending: number; linear: number; tail: number };
 
 export type TextureTrack = {
   id: string;
   type: "csound-texture";
   source: CsoundSource;
   seed: number;
-  /** Score for a continuous layer covering [0, seconds) of render time. */
-  score: (seconds: number) => string;
+  /**
+   * Score for a continuous layer covering [0, seconds) of render time. `layout` says where the file
+   * and its sections fall in that time, so an entry or ending can be authored.
+   */
+  score: (seconds: number, layout: TextureLayout) => string;
   law: "linear" | "power";
   gainDb: number;
 };
 
 export type Track = MidiTrack | CsoundNoteTrack | TextureTrack;
 
+/**
+ * The unit (beats or seconds) is independent of the form. Give the loop length for a repeating
+ * composition, with optional entry and ending; give `bars` / `seconds` instead for a finite one.
+ */
+export type CompositionTimeline =
+  | { type: "beats"; bpm: number; beatsPerBar: number; entryBars?: number; loopBars?: number; endingBars?: number; bars?: number }
+  | { type: "seconds"; entrySeconds?: number; loopSeconds?: number; endingSeconds?: number; seconds?: number; markers?: { name: string; seconds: number }[] };
+
 export type CompositionAsset = {
   kind: "composition";
   id: string;
   title: string;
-  timeline:
-    | { type: "beats"; bpm: number; beatsPerBar: number; entryBars: number; loopBars: number; endingBars: number }
-    | { type: "seconds"; loopSeconds: number; markers?: { name: string; seconds: number }[] };
+  timeline: CompositionTimeline;
   /** Decay rendered after the last note or section. */
   tailSeconds: number;
-  /** Sample-continuity blend at the loop point. */
-  seamSeconds: number;
+  /** Sample-continuity blend at the loop point. Required when repeating, absent when linear. */
+  seamSeconds?: number;
   tracks: Track[];
   /** Common gain applied to every track, so their balance is preserved. */
   gainDb: number;

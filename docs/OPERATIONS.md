@@ -63,12 +63,26 @@ An asset file default-exports one asset or an array. Kinds:
 - `one-shot`: orchestra files, macro parameters, a score, curated `seeds`, a family `gainDb` and optional
   per-seed `trimDb`. Variations beyond the listed seeds use `max(seeds) + 101 * n`.
 - `loop`: additionally `seconds` and a `crossfade`. The score must render at least length plus crossfade.
-- `composition`: a shared timeline (`beats` with entry, loop and ending bars, or `seconds`) and tracks:
-  `midi` (FluidSynth), `csound-notes` (Csound from the same kind of note data) or `csound-texture`.
+- `composition`: a shared timeline and tracks: `midi` (FluidSynth), `csound-notes` (Csound from the same
+  kind of note data) or `csound-texture`. See below for the forms.
 
 Ids are stable and independent of file names. Orchestra files must be listed in `source.orchestra`
 (`#include` is rejected) so that review identity sees them. Levels are authored; production never
 normalizes. To give a one-shot a different voicing, define another asset.
+
+Composition forms. The timeline's unit and its form are independent:
+
+| Form | `beats` timeline | `seconds` timeline | Note tracks' `notes` |
+|---|---|---|---|
+| repeating | `loopBars`, optional `entryBars`, `endingBars` | `loopSeconds`, optional `entrySeconds`, `endingSeconds` | `{ entry?, loop, ending? }` |
+| linear (plays once) | `bars` | `seconds` | a list |
+
+A repeating composition needs `seamSeconds` (no longer than the loop, or than a given entry or ending); a
+linear one must not have it. `tailSeconds` of decay follows the last section, except in a pure loop. Note
+tracks need a beat timeline. A texture's `score(seconds, layout)` receives where file time zero and the
+sections fall in render time, to author an entry or exit (`assets/fan/vent-fan.asset.ts`). Where a texture
+track has an ending, its first `seamSeconds` are blended from the loop's own start, so author changes of
+state after that.
 
 Entry and ending: note tracks are rendered as entry, loop, loop, ending. The package holds entry, the
 first loop pass and the ending that follows the second pass, so each carries true preceding sound. That
@@ -131,7 +145,19 @@ Without asset ids, production is complete: the manifest lists exactly the define
 those entries and their files are replaced. Everything is rendered and decoded in a staging directory
 first; files are then placed in content-named directories and the manifest is swapped last, so a failed
 run leaves the published package unchanged. A targeted run into a package made with a different profile
-is refused. Only directories that the previous manifest referenced are ever removed.
+is refused.
+
+What publication may remove: an output directory that a valid previous manifest referenced, that the new
+one does not, and whose name is still the digest of exactly the files in it. Removal is file by file, never
+recursive. A directory with an added, changed or linked entry is kept and listed in `retainedDirectories`.
+If the previous manifest fails validation, a complete production replaces it and removes nothing
+(`ignoredPreviousManifest`), and a targeted one is refused. A `manifest.json` this bench did not write is
+never overwritten, and junctions or symlinks below the destination stop publication.
+
+Levels are checked twice: the rendered signal before encoding, and the decoded file afterwards. A lossy
+codec can overshoot a signal that was in range; any decoded sample above 0 dBFS fails production, with the
+reduction needed. Nothing is normalized for you. Integer WAV with samples at full scale is rejected as
+clipped. A peak above -0.1 dBFS is only an observation.
 
 | Profile | Rate | One-shot | Loop and composition |
 |---|---|---|---|
@@ -160,15 +186,18 @@ counts do not. Production never reads it.
 
 ## Manifest 1.0
 
-`manifest.json` plus `audio/` and `notices/` is the whole consumer package. Types: `src/manifest.ts`.
+`manifest.json` plus `audio/` and `notices/` is the whole consumer package. Types: `src/manifest.ts`; the
+rules `validate` enforces on the serialized file: `src/contract.ts`.
 
 - Positions are decoded sample frames; intervals are half-open `[start, end)`.
-- `playback.type`: `one-shot`, `loop` or `composition`.
+- `playback.type`: `one-shot`, `loop` or `composition`. A composition has `playback.form`: `linear`
+  (play once; no `loop`) or `repeating` (has `loop`). Compositions' tracks share length and channel count.
 - One-shots and loops list `variations` (alternatives); compositions list `tracks` (played together).
   Track balance is in the samples, `gainDb` is 0; summing all tracks at unity needs no extra gain unless
   `validate` reports `mix-over`.
-- Loops: play from 0 and repeat `playback.loop`. With `sections`: play from 0 (entry), repeat `loop`, and
-  to leave, let playback run past `loop.end` into `ending`.
+- Loops and repeating compositions: play from 0 and repeat `playback.loop`. With `sections`: `entry` comes
+  first (it may be empty) and, to leave, playback runs past `loop.end` into `ending` (it may be empty).
+  `timeline` (tempo, bar length) is present only for musical compositions.
 - `markers` carry bar, beat and transition frames, each derived from the absolute timeline at the export
   rate. Gain ramps and the moment of switching are the consumer's job.
 - `file.frames` is authoritative. It equals the Ogg stream's final granule position, as libvorbisfile and

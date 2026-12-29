@@ -18,8 +18,11 @@ export type ManifestFile = {
 
 export type Playback = {
   type: "one-shot" | "loop" | "composition";
+  /** Compositions only: "linear" plays once and has no loop. */
+  form?: "linear" | "repeating";
+  /** Loop assets and repeating compositions. */
   loop?: Interval;
-  /** Compositions with an authored entry or ending. */
+  /** Repeating compositions with anything before or after the loop. */
   sections?: { entry: Interval; loop: Interval; ending: Interval };
   timeline?: { bpm: number; beatsPerBar: number };
   markers?: { frame: number; type: "bar" | "beat" | "transition"; name: string }[];

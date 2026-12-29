@@ -199,8 +199,17 @@ function composition(section, asset) {
     });
   };
   const row = element("div", undefined, section);
-  button(row, sections ? "play entry, then loop" : "play loop", () =>
-    play(sections ? "entry then loop" : "loop", (data, options, t0) => start(data, { ...options, when: t0, loop })));
+  const transitions = markers.filter((m) => m.type === "transition");
+  const listTransitions = () => {
+    if (transitions.length) element("small", "Authored transition points: " + transitions.map((m) => `${m.name} @ ${m.frame}`).join(", "), element("div", undefined, section));
+  };
+  if (!loop) { // finite: plays once and stops
+    button(row, "play", () => play("once", (data, options, t0) => start(data, { ...options, when: t0 })));
+    return listTransitions();
+  }
+  const first = !sections ? "loop" : sections.entry.end > 0 ? "entry then loop" : "loop";
+  button(row, "play " + first.replace(" then", ", then"), () =>
+    play(first, (data, options, t0) => start(data, { ...options, when: t0, loop })));
   if (sections && sections.ending.end > sections.ending.start) {
     button(row, "leave loop after this pass (into ending)", async () => {
       for (const p of playing) p.source.loop = false; // playback runs on past loopEnd into the ending
@@ -220,8 +229,7 @@ function composition(section, asset) {
   if (sections && sections.ending.end > sections.ending.start) {
     clip("transition: loop → ending", [[Math.max(loop.start, loop.end - span), Math.min(sections.ending.end, loop.end + span)]]);
   }
-  const transitions = markers.filter((m) => m.type === "transition");
-  if (transitions.length) element("small", "Authored transition points: " + transitions.map((m) => `${m.name} @ ${m.frame}`).join(", "), element("div", undefined, section));
+  listTransitions();
 }
 
 document.getElementById("intro").textContent =
@@ -245,7 +253,7 @@ for (const asset of manifest.assets) {
   const section = element("section", undefined, main);
   section.id = asset.id;
   element("h2", `${asset.title} `, section);
-  element("small", `${asset.id} · ${asset.playback.type} · revision ${asset.provenance.revision}`, section);
+  element("small", `${asset.id} · ${asset.playback.form ? asset.playback.form + " " : ""}${asset.playback.type} · revision ${asset.provenance.revision}`, section);
   ({ "one-shot": oneShot, loop: loopAsset, composition })[asset.playback.type](section, asset);
 }
 </script>

@@ -56,3 +56,33 @@ export function fakeTool(root: string, name: string, lines: string[]): string {
 }
 
 export const realCsound = () => toolPath("csound");
+
+const TONE_ORC = `sr = 48000
+ksmps = 1
+nchnls = 2
+0dbfs = 1
+seed $SEED
+instr Tone
+  asig poscil $LEVEL, 440
+  outs asig, asig
+endin
+`;
+
+/** A sandbox with one tiny procedural asset, for tests about publication rather than sound. */
+export function toneSandbox(name: string): string {
+  const root = sandbox(name, false);
+  cpSync(join(REPO, "profiles"), join(root, "profiles"), { recursive: true });
+  mkdirSync(join(root, "assets"));
+  writeFileSync(join(root, "tone.orc"), TONE_ORC);
+  writeTone(root, 0.25);
+  return root;
+}
+
+export function writeTone(root: string, level: number): void {
+  writeFileSync(
+    join(root, "assets", "tone.asset.ts"),
+    `export default { kind: "one-shot", id: "sfx.tone", title: "Tone",
+  source: { orchestra: ["tone.orc"], params: { LEVEL: ${level} } }, score: 'i "Tone" 0 0.2',
+  seeds: [1, 2], gainDb: 0, trim: { floorDb: -60, fadeSeconds: 0.01 } };\n`,
+  );
+}

@@ -107,7 +107,8 @@ function shapeLoop(asset: LoopAsset, raw: Audio): Audio {
 async function renderComposition(asset: CompositionAsset, dir: string, offset: number): Promise<CompositionMaster> {
   const timeline = timelineOf(asset);
   const at = (seconds: number) => Math.round(seconds * RATE);
-  const pre = at(asset.seamSeconds);
+  const linear = timeline.form === "linear";
+  const pre = at(asset.seamSeconds ?? 0);
   const E = timeline.entrySeconds;
   const L = timeline.loopSeconds;
   const tracks: CompositionMaster["tracks"] = [];
@@ -126,14 +127,17 @@ async function renderComposition(asset: CompositionAsset, dir: string, offset: n
         seed = track.seed + offset;
         full = await renderCsound(track.source, noteScore(asset, track), seed, out);
       }
-      // entry + first pass (or, with no entry, the second pass plus its predecessor's end) ...
-      const head = E > 0 ? concat([slice(full, -pre, 0), slice(full, 0, at(E + L))]) : slice(full, at(L) - pre, at(2 * L));
-      // ... then whatever follows the second pass
-      const rest = timeline.endingSeconds > 0 ? [slice(full, at(E + 2 * L), at(E + 2 * L) + at(timeline.endingSeconds))] : [];
-      audio = concat([head, ...rest]);
+      if (linear) audio = slice(full, 0, at(timeline.totalSeconds));
+      else {
+        // entry + first pass (or, with no entry, the second pass plus its predecessor's end) ...
+        const head = E > 0 ? concat([slice(full, -pre, 0), slice(full, 0, at(E + L))]) : slice(full, at(L) - pre, at(2 * L));
+        // ... then whatever follows the second pass
+        const rest = timeline.endingSeconds > 0 ? [slice(full, at(E + 2 * L), at(E + 2 * L) + at(timeline.endingSeconds))] : [];
+        audio = concat([head, ...rest]);
+      }
     }
     audio = gain(audio, dbToGain(track.gainDb + asset.gainDb));
-    if (timeline.endingSeconds > 0) fadeOut(audio, at(0.05));
+    if (linear || timeline.endingSeconds > 0) fadeOut(audio, at(0.05));
     tracks.push({ id: track.id, type: track.type, seed, audio });
   }
   return { timeline, tracks };
