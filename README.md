@@ -4,6 +4,7 @@ AI-first authoring and offline production of game-ready sound effects, ambience 
 structured sources, with technical validation and optional human listening review.
 
 ```powershell
+bun install --frozen-lockfile
 bun run bench tools provision
 ```
 
